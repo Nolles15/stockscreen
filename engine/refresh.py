@@ -442,6 +442,38 @@ def refresh_fundamentals_batch(limit: int = 100, config: dict | None = None) -> 
 #
 # Het aantal pogingen blijft er als ondergrens naast staan, zodat één enkele
 # hapering vlak voor de dertigste dag niet meteen tot suspenderen leidt.
+# Vanaf welke leeftijd de verversing stilstaat in plaats van gewoon tussen twee
+# rondes te zitten. Gemeten op 2026-11-28 bij een gezond systeem: koersen 13,0
+# uur oud, jaarcijfers 4,4 uur.
+#
+# De koersronde loopt elke avond rond 19:00, dus vlak ervoor is 24 uur normaal.
+# 30 geeft daar zes uur marge op, genoeg voor een late ronde en de overgang naar
+# wintertijd. Jaarcijfers draaien 's nachts; op 48 uur slaat één gemiste nacht
+# de volgende nacht alarm.
+#
+# `scheduler_alive` doet hier bewust **niet** mee. Die eist een tik binnen een
+# half uur, en sinds 2026-11-07 staat de machine juist de meeste tijd uit; vlak
+# na het wekken kan de tik nog niet geschreven zijn. Als alarm zou hij vrijwel
+# altijd afgaan.
+KOERSEN_STIL_UREN = 30
+JAARCIJFERS_STIL_UREN = 48
+
+def stilstand(price_age: float | None, fund_age: float | None) -> list[str]:
+    """Waarom de verversing stilstaat, of een lege lijst als alles loopt."""
+    redenen = []
+    if price_age is None:
+        redenen.append("nog geen koersronde gedraaid")
+    elif price_age > KOERSEN_STIL_UREN:
+        redenen.append(f"koersen {price_age:.0f} uur oud "
+                       f"(grens {KOERSEN_STIL_UREN})")
+    if fund_age is None:
+        redenen.append("nog geen jaarcijferronde gedraaid")
+    elif fund_age > JAARCIJFERS_STIL_UREN:
+        redenen.append(f"jaarcijfers {fund_age:.0f} uur oud "
+                       f"(grens {JAARCIJFERS_STIL_UREN})")
+    return redenen
+
+
 SUSPEND_MIN_DAYS = 30
 SUSPEND_MIN_FAILURES = 2
 DELISTED_AFTER_DAYS = 45
