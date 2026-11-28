@@ -3075,6 +3075,21 @@ def api_health():
     Het draait om de vraag die eerder onbeantwoord bleef: draait de motor nog,
     en hoe vers is wat ik zie? Zes weken stilstand hoort hier onmiddellijk
     zichtbaar te zijn.
+
+    **`?alarm=1` mag falen.** Zonder die vlag antwoordt dit endpoint altijd met
+    200, want twee dingen rekenen daarop: `base.html` haalt de gezondheidsbanner
+    en de dekkingsregel hier op (`r.ok ? r.json() : null` — bij een foutstatus
+    verdwijnt de hele regel, juist als er iets mis is), en `deploy.yml` eist een
+    200 na elke deploy.
+
+    Mét de vlag komt er een 503 zodra de verversing stilstaat. Dat is de URL voor
+    de wekker (cron-job.org, elke minuut in de uren 3, 4, 18 en 19): die mailt
+    bij een foutstatus, dus het alarmkanaal bestond al — dit endpoint moest
+    alleen durven falen. Zie `_stilstand` voor de grenzen.
+
+    **Wat dit niet dekt:** valt de wekker zelf stil, dan vraagt niemand iets en
+    gaat er ook geen alarm af. Een pull-wachter kan zijn eigen afwezigheid niet
+    melden; dat vergt een tweede partij die de wekker bewaakt.
     """
     state = db.get_all_refresh_state()
     now = datetime.now(timezone.utc)
@@ -3152,7 +3167,9 @@ def api_health():
     fund_age = _age_hours("last_fundamentals_refresh_at")
     tick_age = _age_hours("last_scheduler_tick_at")
 
-    return jsonify({
+    stil = refresh.stilstand(price_age, fund_age)
+
+    antwoord = jsonify({
         "last_price_refresh":        state.get("last_price_refresh_at"),
         "last_fundamentals_refresh": state.get("last_fundamentals_refresh_at"),
         "last_reprobe":              state.get("last_reprobe_at"),
@@ -3186,7 +3203,15 @@ def api_health():
         # de treffers de missers ver te overtreffen. Doen ze dat niet, dan wordt
         # de cache ergens te vaak geleegd en betaal je alsnog per query.
         "cache":                     cache.dashboard.stand(),
+        # Staat de verversing stil? Altijd zichtbaar in de respons; alleen met
+        # ?alarm=1 wordt het ook een foutstatus.
+        "verouderd":                 bool(stil),
+        "verouderd_waarom":          stil,
     })
+    if stil and request.args.get("alarm") == "1":
+        log.warning("Verversing staat stil: %s", "; ".join(stil))
+        return antwoord, 503
+    return antwoord
 
 
 @app.route("/api/gaps-report")
