@@ -238,6 +238,34 @@ def _parse_scenarios(execsum: str, valuta: str | None) -> dict[str, float]:
     return uit
 
 
+def _parse_scenario_kansen(execsum: str) -> dict[str, float]:
+    """Kans per scenario uit dezelfde tabel in de executive summary.
+
+    Alleen voor de weergave op de analysepagina; geen regel rekent ermee. De
+    kolom heet 'Kans %' of 'Kans', en wordt net als de fair value uit de kop
+    bepaald. Geen kolom, dan een lege dict.
+    """
+    kolom = None
+    uit: dict[str, float] = {}
+    for regel in execsum.splitlines():
+        cellen = _tabelrij(regel)
+        if not cellen:
+            continue
+        if cellen[0].lower() == "scenario":
+            kolom = next((i for i, cel in enumerate(cellen)
+                          if cel.lower().startswith("kans")), None)
+            uit = {}
+            continue
+        if kolom is None or len(cellen) <= kolom:
+            continue
+        naam = cellen[0].lower().strip("*")
+        if naam in _SCENARIO_NAMEN and naam not in uit:
+            getal = _parse_getal(cellen[kolom].rstrip("%").strip())
+            if getal is not None:
+                uit[naam] = getal
+    return uit
+
+
 _VALUTA_TEKENS = {"€": "EUR", "$": "USD", "£": "GBP"}
 
 
@@ -334,6 +362,7 @@ def _parse_bestand(pad: str) -> dict:
         "fair_value_kansgewogen": _parse_getal(_bullet(execsum, "Fair value kansgewogen")),
         "epv": _parse_getal(_bullet(execsum, "EPV per aandeel")),
         "scenarios": _parse_scenarios(execsum, valuta),
+        "scenario_kansen": _parse_scenario_kansen(execsum),
         "koers_getal": _parse_getal(koers),
         "yahoo_symbol": _bullet(meta_tekst, "Yahoo symbol"),
         "score": _parse_score(tekst),

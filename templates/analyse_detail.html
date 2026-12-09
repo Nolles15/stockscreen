@@ -143,7 +143,93 @@
   }
   .analyse-body tr:hover { background: #F7F7F5 !important; }
 
+  /* ─── Wat de koers al weet ─── */
+  .lezing {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 24px; margin-bottom: 20px;
+  }
+  .lezing-titel {
+    font-size: 10px; font-weight: 700; color: var(--text-2);
+    text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 4px;
+  }
+  .lezing-bron { font-size: 11px; color: var(--text-3); margin-bottom: 18px; }
+  .lezing-deel + .lezing-deel { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--border); }
+  .lezing-kop { font-size: 15px; font-weight: 800; color: var(--text-1); letter-spacing: -0.2px; margin-bottom: 8px; }
+  .lezing-tekst { font-size: 14px; line-height: 1.65; color: var(--text-1); margin: 0 0 14px; }
+  .lezing-voet { font-size: 11px; line-height: 1.55; color: var(--text-2); margin-top: 10px; }
+
+  /* De koers in twee stukken: één balk, links wat er nu staat, rechts groei. */
+  .balk { display: flex; height: 34px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+  .balk-deel {
+    display: flex; align-items: center; padding: 0 10px; min-width: 0;
+    font-size: 12px; font-weight: 700; white-space: nowrap; overflow: hidden;
+  }
+  .balk-nu       { background: var(--text-1); color: #fff; }
+  .balk-toekomst { background: var(--hold-bg); color: var(--hold); }
+  .balk-korting  {
+    background: repeating-linear-gradient(135deg, var(--buy-bg) 0 6px, #fff 6px 12px);
+    color: var(--buy);
+  }
+  .balk-legenda { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px;
+                  font-size: 11.5px; color: var(--text-2); }
+
+  /* De koers op de scenariolijn. Posities komen uit engine/koers_lezen.py. */
+  .lijn-wrap { position: relative; height: 128px; margin: 6px 4px 0; }
+  .lijn-baan {
+    position: absolute; left: 0; right: 0; top: 66px; height: 4px;
+    background: var(--surface-2); border-radius: 2px;
+  }
+  .lijn-band {
+    position: absolute; top: 66px; height: 4px; border-radius: 2px;
+    background: var(--text-3);
+  }
+  .lijn-stip {
+    position: absolute; top: 61px; width: 14px; height: 14px; margin-left: -7px;
+    border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--border);
+  }
+  .stip-pessimistisch { background: var(--pass); }
+  .stip-basis         { background: var(--text-2); }
+  .stip-optimistisch  { background: var(--buy); }
+  .lijn-label {
+    position: absolute; transform: translateX(-50%); text-align: center;
+    font-size: 11px; line-height: 1.3; color: var(--text-2); white-space: nowrap;
+  }
+  .lijn-label b { display: block; font-size: 12.5px; color: var(--text-1); }
+  .lijn-label.rij-0 { top: 22px; }
+  /* Aan de randen loopt een gecentreerd label over de kaart heen. */
+  .lijn-label.rand-links, .lijn-koers.rand-links  { transform: translateX(-14px); text-align: left; }
+  .lijn-label.rand-rechts, .lijn-koers.rand-rechts { transform: translateX(calc(-100% + 14px)); text-align: right; }
+  .lijn-koers.rand-links .pijl  { margin-left: 7px; }
+  .lijn-koers.rand-rechts .pijl { margin-right: 7px; }
+  .lijn-label.rij-1 { top: -6px; }
+  .lijn-gewogen {
+    position: absolute; top: 62px; width: 10px; height: 10px; margin-left: -5px;
+    transform: rotate(45deg); background: #fff; border: 2px solid var(--text-1);
+  }
+  .lijn-koers {
+    position: absolute; top: 76px; transform: translateX(-50%); text-align: center;
+    font-size: 11px; color: var(--text-1); white-space: nowrap;
+  }
+  .lijn-koers .pijl {
+    width: 0; height: 0; margin: 0 auto 2px;
+    border-left: 7px solid transparent; border-right: 7px solid transparent;
+    border-bottom: 10px solid var(--text-1);
+  }
+  .lijn-koers b { font-size: 12.5px; }
+  .lijn-legenda { display: flex; gap: 16px; flex-wrap: wrap; font-size: 11px; color: var(--text-2); margin-top: 4px; }
+  .lijn-legenda span { display: inline-flex; align-items: center; gap: 6px; }
+  .mini-ruit { width: 8px; height: 8px; transform: rotate(45deg); border: 2px solid var(--text-1); background: #fff; }
+
   @media (max-width: 700px) {
+    .lezing { padding: 18px; }
+    /* Te smal voor labels boven de lijn; de bedragen staan in de legenda. */
+    .lijn-label { display: none; }
+    .lijn-wrap { height: 80px; margin-top: 0; }
+    .lijn-baan, .lijn-band { top: 22px; }
+    .lijn-stip { top: 17px; }
+    .lijn-gewogen { top: 18px; }
+    .lijn-koers { top: 32px; }
+    .lijn-legenda { flex-direction: column; gap: 6px; }
     .wrap { padding: 20px 16px 60px; }
     .cijfers { grid-template-columns: repeat(2, 1fr); gap: 14px; }
     .nu-cijfers { grid-template-columns: repeat(2, 1fr); gap: 14px; }
@@ -233,6 +319,130 @@
       Peildatum {{ a.peildatum or 'onbekend' }}{% if a.marktkap %} · Marktkapitalisatie {{ a.marktkap }}{% endif %}{% if a.land %} · {{ a.land }}{% endif %}
     </div>
   </div>
+
+  {% if lezing %}
+  {% set V = a.valuta or '' %}
+  <div class="lezing">
+    <div class="lezing-titel">Wat de koers al weet</div>
+    <div class="lezing-bron">
+      {% if lezing.bron == 'nu' %}
+        Gerekend met de koers van nu ({{ V }} {{ lezing.koers|bedrag }}). De EPV en de scenario's komen uit het rapport van {{ a.peildatum or 'de peildatum' }}.
+      {% else %}
+        Gerekend met de koers op de peildatum ({{ V }} {{ lezing.koers|bedrag }}, {{ a.peildatum or 'datum onbekend' }}).
+      {% endif %}
+    </div>
+
+    {% if lezing.stukken %}
+    {% set s = lezing.stukken %}
+    <div class="lezing-deel">
+      <div class="lezing-kop">Waar je met de koers voor betaalt</div>
+      {% if s.geval == 'groei' %}
+      <p class="lezing-tekst">
+        Van de {{ V }} {{ lezing.koers|bedrag }} betaal je <strong>{{ V }} {{ s.nu|bedrag }}</strong> voor het bedrijf
+        zoals het nu is: wat het waard is als het nooit meer groeit. De andere
+        <strong>{{ V }} {{ s.toekomst|bedrag }}</strong> ({{ '%.0f'|format(s.pct_toekomst) }}% van de koers) betaal je
+        voor groei die nog moet komen.
+        {% if s.pct_toekomst < 25 %}
+          Er zit weinig toekomst in de koers. Valt de groei tegen, dan staat het grootste deel van wat je betaalt er al.
+        {% elif s.pct_toekomst > 60 %}
+          Het grootste deel van de koers is toekomst. Of dit een goede koop is, hangt bijna helemaal af van of die groei komt.
+        {% endif %}
+      </p>
+      <div class="balk" role="img"
+           aria-label="{{ '%.0f'|format(s.pct_nu) }} procent van de koers is het bedrijf zoals het nu is, {{ '%.0f'|format(s.pct_toekomst) }} procent is groei">
+        <div class="balk-deel balk-nu" style="width: {{ s.pct_nu }}%;">nu {{ '%.0f'|format(s.pct_nu) }}%</div>
+        <div class="balk-deel balk-toekomst" style="width: {{ s.pct_toekomst }}%;">groei {{ '%.0f'|format(s.pct_toekomst) }}%</div>
+      </div>
+      <div class="balk-legenda">
+        <span>het bedrijf zoals het nu is · {{ V }} {{ s.nu|bedrag }}</span>
+        <span>groei · {{ V }} {{ s.toekomst|bedrag }}</span>
+      </div>
+      {% else %}
+      {% set deel_koers = 100 - s.onder_nu_pct %}
+      <p class="lezing-tekst">
+        De koers van {{ V }} {{ lezing.koers|bedrag }} ligt <strong>{{ '%.0f'|format(s.onder_nu_pct) }}% onder</strong> wat
+        het bedrijf zoals het nu is waard is ({{ V }} {{ s.nu|bedrag }}). In de koers zit dus geen groei, maar
+        krimp: je betaalt minder dan wat het bedrijf zonder groei al oplevert. Dat is een kans, of de markt
+        verwacht dat de winst gaat dalen. De risico's verderop zeggen welke van de twee.
+      </p>
+      <div class="balk" role="img"
+           aria-label="De koers is {{ '%.0f'|format(deel_koers) }} procent van de waarde zonder groei">
+        <div class="balk-deel balk-nu" style="width: {{ deel_koers }}%;">koers</div>
+        <div class="balk-deel balk-korting" style="width: {{ s.onder_nu_pct }}%;" title="{{ '%.0f'|format(s.onder_nu_pct) }}% onder het bedrijf zoals het nu is">−{{ '%.0f'|format(s.onder_nu_pct) }}%</div>
+      </div>
+      <div class="balk-legenda">
+        <span>de koers · {{ V }} {{ lezing.koers|bedrag }}</span>
+        <span>het bedrijf zoals het nu is · {{ V }} {{ s.nu|bedrag }}</span>
+      </div>
+      {% endif %}
+      <div class="lezing-voet">
+        "Het bedrijf zoals het nu is" is de EPV uit het rapport (sectie 12): de winst die het bedrijf nu
+        normaal maakt, zonder groei, teruggerekend naar vandaag.
+      </div>
+    </div>
+    {% endif %}
+
+    {% if lezing.lijn %}
+    {% set l = lezing.lijn %}
+    <div class="lezing-deel">
+      <div class="lezing-kop">Waar de koers staat tussen de scenario's</div>
+      <p class="lezing-tekst">
+        {% if l.positie == 'onder_laag' %}
+          De koers ligt <strong>onder het pessimistische scenario</strong> ({{ V }} {{ l.laag|bedrag }}). De markt is
+          somberder dan het somberste wat het rapport bedacht. Dat is een kans, of het pessimistische scenario is
+          niet somber genoeg. Lees de risico's met die vraag: wat moet er gebeuren om op deze koers uit te komen,
+          en hoe groot is die kans?
+        {% elif l.positie == 'laag_basis' %}
+          De koers ligt <strong>tussen het pessimistische en het basisscenario</strong>. De markt rekent op minder dan
+          het rapport het waarschijnlijkst vindt, maar niet op het slechtste.
+        {% elif l.positie == 'basis_hoog' %}
+          De koers ligt <strong>tussen het basisscenario en het optimistische</strong>. De markt rekent al op meer dan
+          het rapport het waarschijnlijkst vindt. Om te kopen moet je geloven dat het meevalt.
+        {% else %}
+          De koers ligt <strong>boven het optimistische scenario</strong> ({{ V }} {{ l.hoog|bedrag }}). De markt betaalt
+          meer dan het rapport in het beste geval waard vindt. Om dit aandeel te kopen moet je geloven dat het
+          rapport te voorzichtig is, en kunnen zeggen waarom.
+        {% endif %}
+        {% if l.kansgewogen %}
+          Gewogen naar de kansen in het rapport is het aandeel {{ V }} {{ l.kansgewogen|bedrag }} waard,
+          {{ '%.0f'|format(l.kansgewogen_vs_koers_pct|abs) }}% {{ 'boven' if l.kansgewogen_vs_koers_pct >= 0 else 'onder' }} de koers.
+        {% endif %}
+      </p>
+
+      {% set p0 = l.punten[0].pos %}{% set p2 = l.punten[2].pos %}
+      <div class="lijn-wrap" role="img"
+           aria-label="Scenario's: {% for p in l.punten %}{{ p.label }} {{ p.waarde|bedrag }}{% if not loop.last %}, {% endif %}{% endfor %}. Koers {{ lezing.koers|bedrag }}.">
+        <div class="lijn-baan"></div>
+        <div class="lijn-band" style="left: {{ p0 }}%; width: {{ p2 - p0 }}%;"></div>
+        {% for p in l.punten %}
+        <div class="lijn-label rij-{{ p.rij }}{% if p.pos < 18 %} rand-links{% elif p.pos > 82 %} rand-rechts{% endif %}" style="left: {{ p.pos }}%;">
+          {{ p.label }}{% if p.kans %} · {{ '%.0f'|format(p.kans) }}%{% endif %}
+          <b>{{ V }} {{ p.waarde|bedrag }}</b>
+        </div>
+        <div class="lijn-stip stip-{{ p.sleutel }}" style="left: {{ p.pos }}%;"></div>
+        {% endfor %}
+        {% if l.kansgewogen_pos is not none %}
+        <div class="lijn-gewogen" style="left: {{ l.kansgewogen_pos }}%;" title="Kansgewogen: {{ V }} {{ l.kansgewogen|bedrag }}"></div>
+        {% endif %}
+        <div class="lijn-koers{% if l.koers_pos < 18 %} rand-links{% elif l.koers_pos > 82 %} rand-rechts{% endif %}" style="left: {{ l.koers_pos }}%;">
+          <div class="pijl"></div>
+          koers <b>{{ V }} {{ lezing.koers|bedrag }}</b>
+        </div>
+      </div>
+      <div class="lijn-legenda">
+        {% for p in l.punten %}
+        <span><span class="lijn-stip stip-{{ p.sleutel }}" style="position: static; margin: 0;"></span>{{ p.sleutel }}{% if p.kans %} ({{ '%.0f'|format(p.kans) }}% kans){% endif %} · {{ V }} {{ p.waarde|bedrag }}</span>
+        {% endfor %}
+        {% if l.kansgewogen %}<span><span class="mini-ruit"></span>kansgewogen · {{ V }} {{ l.kansgewogen|bedrag }}</span>{% endif %}
+      </div>
+      <div class="lezing-voet">
+        Welke kansen de markt zelf gebruikt, valt niet uit de koers te halen: veel verdelingen komen op dezelfde
+        koers uit. De lijn laat wel zien of de koers binnen de verwachtingen van het rapport valt, of erbuiten.
+      </div>
+    </div>
+    {% endif %}
+  </div>
+  {% endif %}
 
   <nav class="sectienav" id="sectienav">
     {% for s in a.secties %}
