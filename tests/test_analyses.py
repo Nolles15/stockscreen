@@ -261,13 +261,14 @@ def test_ticker_lookup_is_hoofdletterongevoelig_en_veilig():
 
 
 def test_actuele_koers_naast_peildatum_koers():
-    c = _app({"WKL.AS": {"price": 61.20}}).test_client()
+    # WKL versie 3.0, peildatum 2026-12-08: koers 93,30, basis-FV 139,67.
+    c = _app({"WKL.AS": {"price": 99.00}}).test_client()
     html = c.get("/analyses/WKL").get_data(as_text=True)
-    assert "EUR 57,56" in html, "koers van de peildatum blijft staan"
-    assert "EUR 61,20" in html, "actuele koers erbij"
-    assert "+6,3%" in html, "verschil sinds de peildatum"
-    assert "+195,3%" in html, "upside van het rapport wordt niet herrekend"
-    assert "+177,8%" in html, "upside op de actuele koers"
+    assert "EUR 93,30" in html, "koers van de peildatum blijft staan"
+    assert "EUR 99,00" in html, "actuele koers erbij"
+    assert "+6,1%" in html, "verschil sinds de peildatum"
+    assert "+49,7%" in html, "upside van het rapport wordt niet herrekend"
+    assert "+41,1%" in html, "upside op de actuele koers"
 
 
 def test_zonder_screener_koers_blijft_de_pagina_werken():
@@ -348,6 +349,22 @@ def test_geen_nieuwe_globals_in_de_gedeelde_js_scope():
     for script in eigen:
         assert "(function ()" in script, "hoort in een IIFE te staan"
         assert not re.search(r"^\s*function\s+\w+", script, re.M), "globale functiedeclaratie"
+
+
+def test_britse_tussencheckkoers_staat_in_ponden():
+    """Londen noteert in pence; de screener rekent naar ponden (data_fetcher).
+
+    De tussenchecks schrijven het op drie manieren. Werd '128,5p (1,285 GBP)'
+    als 128,5 pond gelezen, dan gaf de koersvergelijking een verschil van
+    honderd keer; '81,88 pence' (JD, 9 dec 2026) had helemaal geen valuta.
+    """
+    k = analyses_mod._tussencheck_koers
+    assert k("43,50 GBP (4.350p)") == (43.5, "GBP")
+    assert k("128,5p (1,285 GBP)") == (1.285, "GBP")
+    assert k("81,88 pence") == (0.8188, "GBP")
+    assert k("1,306 GBP (130,6 pence)") == (1.306, "GBP")
+    assert k("4,49 PLN") == (4.49, "PLN")
+    assert k("420,80 CHF (toonderaandeel RO.SW)") == (420.8, "CHF")
 
 
 if __name__ == "__main__":

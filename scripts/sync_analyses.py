@@ -33,8 +33,17 @@ STANDAARD_BRON = Path(r"C:\Users\janco\aandelenanalyse\research")
 REPO = Path(__file__).resolve().parent.parent
 
 # Niet-analyses in research/: methodiek, sjablonen, prompts, transparantierapporten.
-EXCLUDE_NAMEN = {"TEMPLATE.md", "METHODE.md", "README.md", "_PROMPT_COWORK.md"}
-EXCLUDE_PREFIX = ("TRANSPARANTIE_",)
+# Een naam met een liggend streepje vooraan is intern (_PROMPT_COWORK.md,
+# _VOORSTEL_beta_en_scorekaart_2026-10-13.md); de submap _tussencheck is een
+# map, geen bestand, en valt hier dus niet onder.
+EXCLUDE_NAMEN = {"TEMPLATE.md", "METHODE.md", "README.md"}
+EXCLUDE_PREFIX = ("TRANSPARANTIE_", "_")
+
+# Een document dat zegt dat het niet voor de website is, blijft van de
+# openbare pagina af. Gezocht in het begin van het bestand. Gezien op 9 dec 2026:
+#   SOF.md  "Dit is geen pipeline-analyse: geen website"
+#   BOAT.md "Opgesteld volgens METHODE.md (stage 1), niet bedoeld voor de website."
+NIET_VOOR_SITE = ("geen pipeline-analyse", "niet bedoeld voor de website")
 
 # (submap in research/, doelmap in de repo, omschrijving)
 SETS = [
@@ -44,11 +53,13 @@ SETS = [
 
 
 def is_document(pad: Path) -> bool:
-    return (
-        pad.suffix == ".md"
-        and pad.name not in EXCLUDE_NAMEN
-        and not pad.name.startswith(EXCLUDE_PREFIX)
-    )
+    if (pad.suffix != ".md" or pad.name in EXCLUDE_NAMEN
+            or pad.name.startswith(EXCLUDE_PREFIX)):
+        return False
+    with open(pad, encoding="utf-8", errors="replace") as f:
+        begin = f.read(2000)
+    begin = begin.lower()
+    return not any(zin in begin for zin in NIET_VOOR_SITE)
 
 
 def gewijzigd(bron: Path, doel: Path) -> bool:
