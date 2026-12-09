@@ -2,8 +2,10 @@
 
 > **Stage 1 output van cowork.** Claude Code neemt het over voor JSON-injectie, validator en deploy.
 > Methode: `research/METHODE.md`. Structuur: `research/TEMPLATE.md`.
-> Deze versie vervangt de analyse van 2026-04-28 volledig: peildatum geactualiseerd (koers €57,56),
-> financiële historie nu 2015-2025 volledig HOOG-gedekt via officiële full-year persberichten.
+> Versie 3.0 (peildatum 2026-12-08, koers €93,30) is een update van versie 2.0 (2026-07-02, koers €57,56).
+> Nieuw verwerkt: halfjaarcijfers 2026, negenmaandsupdate 2026, cyberincident van 29 november 2026,
+> nieuwe rente, ERP en koers, en de cascade-leesregel voor de scorekaart (vastgesteld na ACN, aug 2026).
+> De historie 2015-2025 is ongewijzigd overgenomen uit versie 2.0.
 
 ---
 
@@ -122,6 +124,43 @@ Q1/H1 2026 — HOOG (context, geen jaartabel)
                        aandelen uitstaand 224,5 mln, buyback 2026 tot 500 (164 gedaan per 4 mei,
                        2,3 mln à €71,71), guidance herbevestigd, kalender (HY 5-8-2026, 9M 4-11-2026)
 
+H1 2026 — HOOG (TTM-rij en kapitaalstructuur)
+  Bron: Wolters Kluwer 2026 Half-Year Report (05-08-2026), GlobeNewswire
+  URL:  https://www.globenewswire.com/news-release/2026/08/05/3339046/0/en/Wolters-Kluwer-2026-Half-Year-Report.html
+  Daadwerkelijk geopend: ja (eerste 100.000 tekens; de toelichtingen per aandeel achteraan niet)
+  Cijfers overgenomen: omzet 3.033 (H1'25 3.052; +4% CC, +5% org.), recurring 85% (+7% org.),
+                       cloud 24% (+14% org.), adj. OP 893 (865), marge 29,4% (28,4%), adj. NP 637 (631),
+                       dil. adj. EPS 2,83 (2,70), IFRS OP 820 (765), IFRS NW 580 (553), IFRS EPS 2,57 (2,36),
+                       CFO 694 (670), netto capex 143 (147), adj. FCF 533 (505), betaalde winstbelasting
+                       220 (192), benchmark tax 23,8%, adj. financieringslasten 56 (38), nettoschuld 4.024,
+                       ND/EBITDA 2,0x, ROIC 18,2%, bruto schuld 5.548, beschikbare kas 1.211, aandelen
+                       uitstaand 223,2 mln, gew. verwaterd 225,3 mln, interimdividend 1,01, buyback H1 215,
+                       divisiecijfers H1, guidance 2026 incl. alle onderliggende aannames, obligatie
+                       €500 mln 3,625% (22-06-2026), vervroegde aflossing obligatie sep-2026 (02-07-2026),
+                       overname Marosa (EV €112 mln), AI-adoptiecijfers
+  Cijfers NIET overgenomen: balanstotaal en eigen vermogen per 30-06 (niet in het geopende deel)
+
+9M 2026 — HOOG (context, geen jaartabel)
+  Bron: Wolters Kluwer 2026 Nine-Month Trading Update (04-11-2026), via Ritzau/GlobeNewswire
+  URL:  https://via.ritzau.dk/pressemeddelelse/15269032/wolters-kluwer-nv
+        (zelfde bericht op https://www.wolterskluwer.com/en/news/wolters-kluwer-2026-nine-month-trading-update)
+  Daadwerkelijk geopend: ja
+  Cijfers overgenomen: organische groei 9M 6% (H1 5%), recurring 85% (+7%), cloud 24% (+15%), print 4%
+                       (-100 bp op groepsgroei), adj. OP +10% CC, adj. FCF +3% CC, nettoschuld 4.070
+                       (30-09), ND/EBITDA 2,0x, dividend betaald 9M 547, netto acquisities 145, FX -2%
+                       (€/$ 1,16), divisie- en regiogroei, intrekking 7,8 mln eigen aandelen (18-09),
+                       uitstaand 222,4 mln (30-09), buyback 2026 264 t/m 03-11, mandaat 2027 tot €75 mln,
+                       verkoop Duitse consumentenfiscaal-activiteit (€40 mln), guidance herbevestigd,
+                       financiële kalender 2027
+  Cijfers NIET overgenomen: absolute omzet en winst 9M (niet gepubliceerd in een trading update)
+
+Q4 2026 tot peildatum — HOOG (beursmeldingen)
+  Bron: Share buyback transaction details 26-11 t/m 02-12-2026 (03-12-2026)
+  URL:  https://www.wolterskluwer.com/en/news/share-buyback-transaction-details-november-26-december-2-2026
+  Cijfers overgenomen: cumulatief 2026: 4.018.152 aandelen voor €275,6 mln, gem. €68,59
+  Cyberincident (29-11-2026): bedrijfsverklaring zoals weergegeven door De Belegger en Cybernews;
+  de claim van DireWolf (17,92 TB) via Lawyers Weekly / Accountants Daily (zie sectie 13)
+
 AGGREGATOR-bronnen (aanvullend, expliciet gelabeld):
   - StockAnalysis.com (https://stockanalysis.com/quote/ams/WKL/statistics/ en /financials/):
     koers/marktkap-snapshot, aandelen 223,88 mln, institutioneel eigendom 57,2%, insiders 0,25%,
@@ -129,11 +168,22 @@ AGGREGATOR-bronnen (aanvullend, expliciet gelabeld):
     (EUR), DPS 2021 1,57, consensus 3j omzet +4,4%/EPS +9,0%, koersdoel ~€103-104
   - MacroTrends WTKWY (USD, ADR — alleen ter indicatie eigen vermogen/activa 2015-2020, NIET
     in EUR-tabellen opgenomen): https://www.macrotrends.net/stocks/charts/WTKWY/wolters-kluwer/
-  - Trading Economics (NL 10-jaars rente 3,03%, 02-07-2026):
+  - Trading Economics (NL 10-jaars rente 3,30%, 08-12-2026; was 3,03% op 02-07-2026):
     https://tradingeconomics.com/netherlands/government-bond-yield
-  - Damodaran (ERP 4,23% per 01-01-2026; Europa-betas jan 2026 — betaEurope.xls daadwerkelijk
-    geopend en uitgelezen: Information Services levered beta 0,82, unlevered cash-corrected 0,44):
+  - Damodaran implied ERP 4,62% per 01-12-2026 (homepage, "Trailing 12 month, with adjusted payout"):
+    https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm
+    Europa-betas jan 2026 (betaEurope.xls, in versie 2.0 geopend en uitgelezen: Information Services
+    levered beta 0,82, unlevered cash-corrected 0,44; volgende update januari 2027):
     https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html
+  - Koers 08-12-2026 €93,30 (slot, De Belegger, artikel cyberincident); kruiscontrole InvestSmart/
+    Morningstar-data: slot 04-12 €91,94, slot 07-12 €92,50:
+    https://www.debelegger.nl/post/wolters-kluwer-onderzoekt-cyberincident-datadiefstal-18-terabyte
+    https://www.investsmart.com.au/security/ams/wkl/wolters-kluwer/share-price
+  - StockAnalysis statistieken (stand 23-10-2026): koersdoel gemiddeld €91,22 (16 analisten, Buy),
+    consensusgroei 3 jaar omzet 4,61% en EPS 9,08%, beta 5j 0,18, institutioneel 56,25%, insiders 0,25%
+  - Trivano (analistenadviezen per bank, jul-okt 2026): https://www.trivano.com/aandeel/wolters-kluwer.508-55.beleggingsadvies
+  - Hargreaves Lansdown director deals (insidertransacties feb 2026, volumes en koersen):
+    https://www.hl.co.uk/shares/shares-search-results/w/wolters-kluwer-cva-eur0.12-5671519/director-deals
   - InsiderScreener (insider-transacties, met gemarkeerde parsingfouten):
     https://www.insiderscreener.com/en/company/wolters-kluwer-nv
   - Morningstar (moat-downgrade naar Narrow):
@@ -156,11 +206,11 @@ onder ontbrekende data.
 - **Sector (GICS-achtig):** Industrie / Professionele diensten (Information Services)
 - **Industrie:** Professionele informatie, software en services (health, tax, legal, finance, compliance)
 - **Land:** Nederland (Alphen aan den Rijn)
-- **Peildatum analyse:** 2026-07-02
-- **Koers op peildatum:** 57,56
+- **Peildatum analyse:** 2026-12-08
+- **Koers op peildatum:** 93,30
 - **Valuta:** EUR
-- **Marktkapitalisatie:** EUR 12,9 mld
-- **Marktkap in mln (lokale valuta):** 12922
+- **Marktkapitalisatie:** EUR 20,8 mld
+- **Marktkap in mln (lokale valuta):** 20750
 - **Free float pct:** ~99% (insiders 0,25%; geen controlerende aandeelhouder)
 - **Indexlidmaatschap:** AEX, Stoxx Europe 600
 - **Domein:** wolterskluwer.com
@@ -169,37 +219,39 @@ onder ontbrekende data.
 
 ## 1. Executive summary
 
-- **Kernthese:** Wolters Kluwer is een wereldwijde leverancier van professionele informatie, software en diensten voor artsen, accountants, juristen, banken en compliance-afdelingen — domeinen waar regelgeving complex is en fouten duur zijn. Ruim 83% van de omzet is terugkerend (abonnementen en cloudsoftware), de organische groei ligt al vijf jaar stabiel op 6% en de aangepaste operationele marge steeg van 21,4% (2015) naar 27,5% (2025), met een ROIC van 18%. Het aandeel is in twaalf maanden echter met bijna 60% gedaald — niet door slechte cijfers (de guidance werd in mei 2026 juist herbevestigd), maar door de vrees dat generatieve AI juridisch en fiscaal onderzoek commoditiseert; de hele informatiesector (RELX, Thomson Reuters) is mee gederate en Morningstar verlaagde de moat-rating naar Narrow. Daardoor noteert een structurele compounder nu tegen circa 11 keer de aangepaste winst en een vrije-kasstroomrendement van ruim 10%, terwijl de markt in een omgekeerde DCF feitelijk een eeuwige krimp van circa 2% per jaar inprijst. De centrale vraag is dus niet óf WKL goedkoop is op de huidige cijfers, maar of die cijfers de komende tien jaar door AI worden uitgehold. Wie gelooft dat geverifieerde content plus workflow-integratie verdedigbaar blijft, kijkt naar een uitzonderlijke discrepantie tussen prijs en verdienkracht; wie gelooft in structurele disruptie ziet een value trap in wording.
+- **Kernthese:** Wolters Kluwer verkoopt vakinformatie en software aan artsen, accountants, juristen en compliance-afdelingen, waar fouten duur zijn. Bijna 85% van de omzet is terugkerend en de organische groei ligt al jaren rond 6%. In 2025 en begin 2026 halveerde de koers op de angst dat generatieve AI dit werk overneemt. Sinds juli is de koers met ruim 60% hersteld: de halfjaarcijfers en de negenmaandsupdate lieten geen AI-schade zien, de groei versnelde in het derde kwartaal en de eigen AI-producten worden breed afgenomen (UpToDate Expert AI bij meer dan 95% van de grote Amerikaanse zorgklanten). Het aandeel is daarmee geen extreem koopje meer; de markt rekent nu met bescheiden groei in plaats van met krimp. De open vraag blijft of AI de prijsmacht op lange termijn aantast. Daarbij komt sinds eind november een onopgehelderd cyberincident.
 - **Oordeel** (enum): **HOLD**
-- **Fair value basis** (lokale valuta): 170
-- **Fair value kansgewogen**: 152
-- **EPV per aandeel** (Earnings Power Value, zonder groeipremie): 63
-- **Upside pct**: 195,3
+- **Fair value basis** (lokale valuta): 139,67
+- **Fair value kansgewogen**: 124,64
+- **EPV per aandeel** (Earnings Power Value, zonder groeipremie): 52,71
+- **Upside pct**: 49,7
 - **Fair value scenarios**:
 
 | Scenario | Fair value | Upside % | FCF groei % | WACC % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | 58 | 0,8 | -2,0 | 7,37 | 30 |
-| Basis | 170 | 195,3 | 5,0 | 6,37 | 50 |
-| Optimistisch | 250 | 334,3 | 7,5 | 5,87 | 20 |
+| Pessimistisch | 50,67 | -45,7 | -2,0 | 8,17 | 30 |
+| Basis | 139,67 | 49,7 | 5,0 | 7,17 | 50 |
+| Optimistisch | 198,00 | 112,2 | 7,5 | 6,67 | 20 |
 
-- **Reverse-DCF impliciete groei pct**: -2 (bij WACC 6,37% en mid-year convention moet de FCF tien jaar lang én in de terminal met ~2% per jaar KRIMPEN om de huidige koers van €57,56 te rechtvaardigen; historische FCF-CAGR was +7,6%)
-- **Grootste kans:** De markt prijst permanente AI-disruptie in terwijl de operationele cijfers (organisch +5-6%, marge-expansie, herbevestigde guidance) daar vooralsnog niets van laten zien — elke bevestiging van veerkracht kan een forse herwaardering triggeren.
-- **Grootste risico:** Generatieve AI commoditiseert juridische, fiscale en medische content en workflow-tools sneller dan WKL zijn eigen AI-producten kan monetariseren, waardoor groei en pricing power structureel eroderen en het pessimistische scenario werkelijkheid wordt.
+- **Reverse-DCF impliciete groei pct**: 1,3 (constante groei van de vrije kasstroom over tien jaar en in de eindwaarde, bij WACC 7,17% en kasstromen halverwege het jaar; in juli was dit -2%)
+- **Grootste kans:** De eigen AI-producten slaan aan (UpToDate Expert AI, agentische modules in CCH Axcess, 17.000 Libra-licenties) en kunnen de prijs per klant verhogen, waardoor de groei boven de 6% uitkomt.
+- **Grootste risico:** Generatieve AI drukt op termijn de prijzen en het aantal gebruikers per klant, terwijl het cyberincident van november het vertrouwen in de omgang met gevoelige klantdata kan schaden.
+- **IPO-correctie van toepassing?** Nee (genoteerd sinds 1987).
+- **Wat is er veranderd sinds versie 2.0 (juli 2026):** de koers steeg van €57,56 naar €93,30; de risicovrije rente steeg van 3,03% naar 3,30% en de ERP van 4,23% naar 4,62%, waardoor de WACC in het basisscenario steeg van 6,37% naar 7,17%; de basis-fair-value daalde daardoor van €170 naar €139,67; de scorekaart staat op 32/45 (was 31). Het oordeel blijft HOLD, maar om een andere reden: in juli zat het in de rubric-telling (met de cascade-leesregel van augustus was het toen 33 en KOOP geweest), nu in de waardering (PEG 1,90).
 
 ---
 
 ## 2. Bedrijfsprofiel
 
 - **Beschrijving:** Wolters Kluwer levert vakinformatie, software en diensten aan professionals die geen fouten mogen maken: artsen en verpleegkundigen (klinische beslisondersteuning via UpToDate), accountants en fiscalisten (CCH Axcess, TeamMate), juristen en bedrijfsjuristen (Kluwer/Legisway, Brightflag), banken en verzekeraars (OneSumX, Wiz-producten voor compliance) en corporate-afdelingen (CT Corporation voor entity management, Enablon en TeamMate voor risk en ESG). Het bedrijf zit aan het eind van de waardeketen van kennis: het combineert geredigeerde, geverifieerde domeincontent met workflowsoftware die diep in de dagelijkse processen van de klant is geïntegreerd. Het probleem dat WKL oplost is regulatoire en professionele complexiteit: wetten, jurisprudentie, medische literatuur en boekhoudregels veranderen continu, en professionals hebben gevalideerde, actuele en aansprakelijkheidsbestendige antwoorden nodig. De omzet komt voor 83% uit terugkerende bronnen — abonnementen, cloudsoftware (21% van de omzet in 2025, +15% organisch) en onderhoudscontracten — aangevuld met transactionele omzet en een krimpend printsegment. Het unieke ten opzichte van generieke software- of contentaanbieders is de combinatie van beide: content zonder software is vervangbaar, software zonder gezaghebbende content ook, maar de integratie van de twee in gecertificeerde workflows is dat veel minder.
-- **Geschiedenis:** De wortels gaan terug tot 1836, toen Jan-Berend Wolters in Groningen een schoolboekenuitgeverij begon; Æbele Kluwer startte zijn uitgeverij in 1889 in Deventer. Na een reeks fusies in het Nederlandse uitgeefwezen (Wolters-Noordhoff 1968, ICU 1972, Wolters-Samsom 1983) ontstond Wolters Kluwer in 1987, toen Kluwer fuseerde met Wolters-Samsom om een vijandige overname door Elsevier af te weren; het gecombineerde bedrijf werd genoteerd aan de Amsterdamse beurs. In de jaren negentig groeide het via acquisities uit tot een internationale juridisch-fiscale uitgever (o.a. CCH in de VS, 1995). Begin jaren 2000 volgde onder de in 2003 aangetreden CEO Nancy McKinstry de strategische pivot die het huidige bedrijf definieert: van print naar digitaal en van content naar geïntegreerde software. Print daalde van de meerderheid van de omzet naar een marginaal restsegment; digitale producten en diensten vormen nu ruim 90%. Grote mijlpalen waren de uitbouw van UpToDate in gezondheidszorg, CCH Axcess als cloudplatform voor accountants, en de verkoop van niet-kernactiviteiten (onderwijsuitgeverijen, transportmedia). De financiële crisis van 2008-2009 en de coronapandemie (organische groei zakte in 2020 slechts naar +2%) toonden de defensieve aard van het abonnementsmodel. Recente jaren: versnelling van cloudmigratie, overnames in compliance en legal software (Isabel Group 2024; RASi, Brightflag en Libra in 2025, samen circa €900 mln), verkoop van Finance, Risk & Regulatory Reporting (FRR, 2025, netto €399 mln met €232 mln boekwinst), en in februari 2026 de leiderschapswissel: Stacey Caywood volgde Nancy McKinstry op na 23 jaar CEO-schap. In 2025-2026 halveerde de beurskoers op AI-disruptievrees — de scherpste derating sinds de dotcom-periode, terwijl de operationele resultaten op koers bleven.
+- **Geschiedenis:** De wortels gaan terug tot 1836, toen Jan-Berend Wolters in Groningen een schoolboekenuitgeverij begon; Æbele Kluwer startte zijn uitgeverij in 1889 in Deventer. Na een reeks fusies in het Nederlandse uitgeefwezen (Wolters-Noordhoff 1968, ICU 1972, Wolters-Samsom 1983) ontstond Wolters Kluwer in 1987, toen Kluwer fuseerde met Wolters-Samsom om een vijandige overname door Elsevier af te weren; het gecombineerde bedrijf werd genoteerd aan de Amsterdamse beurs. In de jaren negentig groeide het via acquisities uit tot een internationale juridisch-fiscale uitgever (o.a. CCH in de VS, 1995). Begin jaren 2000 volgde onder de in 2003 aangetreden CEO Nancy McKinstry de strategische pivot die het huidige bedrijf definieert: van print naar digitaal en van content naar geïntegreerde software. Print daalde van de meerderheid van de omzet naar een marginaal restsegment; digitale producten en diensten vormen nu ruim 90%. Grote mijlpalen waren de uitbouw van UpToDate in gezondheidszorg, CCH Axcess als cloudplatform voor accountants, en de verkoop van niet-kernactiviteiten (onderwijsuitgeverijen, transportmedia). De financiële crisis van 2008-2009 en de coronapandemie (organische groei zakte in 2020 slechts naar +2%) toonden de defensieve aard van het abonnementsmodel. Recente jaren: versnelling van cloudmigratie, overnames in compliance en legal software (Isabel Group 2024; RASi, Brightflag en Libra in 2025, samen circa €900 mln), verkoop van Finance, Risk & Regulatory Reporting (FRR, 2025, netto €399 mln met €232 mln boekwinst), en in februari 2026 de leiderschapswissel: Stacey Caywood volgde Nancy McKinstry op na 23 jaar CEO-schap. In 2025-2026 halveerde de beurskoers op AI-disruptievrees — de scherpste derating sinds de dotcom-periode, terwijl de operationele resultaten op koers bleven. Na de halfjaarcijfers van augustus 2026 en de negenmaandsupdate van november herstelde de koers van circa €57 naar boven de €90. In november 2026 vierde het bedrijf 190 jaar bestaan met de openingsgong op Euronext Amsterdam; eind november volgde een cyberincident waarbij een criminele groep claimt bijna 18 terabyte aan gegevens te hebben buitgemaakt (in onderzoek).
 - **Bedrijfsmodel:** WKL verdient geld met abonnementen op digitale informatieproducten en software (recurring, 83% van omzet in 2025), aangevuld met transactionele diensten (bijvoorbeeld incorporations bij CT Corporation), licenties on-premise, implementatiediensten en een krimpende printtak. Cloudsoftware is de groeimotor: 21% van de omzet, +15% organisch. Prijszetting is per gebruiker of per module met jaarlijkse indexatie; retentie is hoog omdat producten in de kernprocessen van klanten zitten (een accountantskantoor stapt niet zomaar over van CCH Axcess, een ziekenhuis niet van UpToDate). De vijf divisies (2025-omzet): Health (€1.596 mln, 26%), Tax & Accounting (€1.660 mln, 27%), Financial & Corporate Compliance (€1.239 mln, 20%), Legal & Regulatory (€1.005 mln, 16%) en Corporate Performance & ESG (€625 mln, 10%). De marges verschillen sterk per divisie: T&A en FCC ruim 35%, L&R 18%, CP&ESG 7,5% (nog in investeringsfase).
 - **IPO-context:** Wolters Kluwer is sinds de fusie van 1987 genoteerd aan (de voorloper van) Euronext Amsterdam — een beursleeftijd van bijna veertig jaar. Er is dus geen recente IPO, geen lock-up-problematiek en geen pre-IPO-financial-engineering-risico. De kapitaalstructuur is in de afgelopen tien jaar bewust geoptimaliseerd richting aandeelhoudersrendement: het aantal uitstaande aandelen daalde van circa 288 mln (gewogen verwaterd, 2017) naar 224,5 mln (maart 2026) door jaarlijkse inkoopprogramma's, terwijl de nettoschuld beheerst bleef (1,3x-2,0x EBITDA).
 - **Klantprofiel:** Vrijwel volledig B2B en B2P (business-to-professional): ziekenhuizen, artsen, accountants- en belastingadvieskantoren (van Big Four tot mkb-kantoren), advocatenkantoren, bedrijfsjuridische afdelingen, banken, verzekeraars en corporates. De klantenbase is zeer gefragmenteerd — honderdduizenden instellingen en kantoren wereldwijd — waardoor geen enkele klant materieel is voor de omzet. Retentie op recurring omzet is structureel hoog (het persbericht 2025 meldt recurring groei van +7% organisch, boven de groepsgroei, wat op lage churn duidt). De klantconcentratie is daarmee een sterk punt: WKL heeft geen top-10-klantenrisico zoals veel enterprise-softwarebedrijven.
 - **Oprichtingsjaar**: 1836 (J.B. Wolters; huidige vennootschap door fusie 1987)
 - **IPO-datum**: 1987 (notering na fusie Wolters-Samsom/Kluwer; geen klassieke IPO)
 - **IPO-koers** (lokale valuta): — (niet verifieerbaar binnen deze run; 1987-fusienotering)
-- **Personeel** (FTE): ~21.900 (bron: wolterskluwer.com/en/about-us, "approximately 21,900 employees"; AGGREGATOR-niveau, niet uit jaarverslag-PDF geverifieerd in deze run)
+- **Personeel** (FTE): ~21.100 (bedrijfsprofiel onder de halfjaar- en negenmaandsberichten 2026: "approximately 21,100 people"; in versie 2.0 stond ~21.900 volgens de about-us-pagina)
 - **Landen actief**: 40+ landen, klanten in 180+ landen (bedrijfsopgave about-us; zelfde voorbehoud)
 - **Klantconcentratie**: Geen materiële klantconcentratie; honderdduizenden professionele klanten, grootste klanten zijn Big Four-kantoren en grote ziekenhuisketens maar geen enkele klant is individueel materieel (geen concentratie-disclosure in persberichten — wat op zichzelf al aangeeft dat er geen meldingsplichtige concentratie is).
 
@@ -210,7 +262,7 @@ onder ontbrekende data.
 | Europa | 29 | EUR (deels GBP) |
 | Azië-Pacific & rest van wereld | 8 | divers |
 
-**Toelichting geografie:** De dominantie van Noord-Amerika (63% van de omzet in 2025) maakt WKL in de kern een dollarbedrijf met een euronotering: een verzwakkende dollar drukt de gerapporteerde cijfers fors. Dat was in Q1 2026 direct zichtbaar — de omzet daalde 3% gerapporteerd bij +4% in constante valuta, puur door een euro/dollar-beweging van 1,05 naar 1,17. De guidance 2026 hanteert €/$ 1,175 voor de marge en 1,13 voor de FCF. Kosten vallen deels in dezelfde valuta (natural hedge via Amerikaanse organisatie), maar de translatie-exposure op winst en waardering blijft de grootste valutafactor. Bron: FY2025- en Q1 2026-persberichten.
+**Toelichting geografie:** De dominantie van Noord-Amerika (63% van de omzet in 2025) maakt WKL in de kern een dollarbedrijf met een euronotering: een verzwakkende dollar drukt de gerapporteerde cijfers fors. Dat was in Q1 2026 direct zichtbaar — de omzet daalde 3% gerapporteerd bij +4% in constante valuta, puur door een euro/dollar-beweging van 1,05 naar 1,17. De guidance 2026 hanteert €/$ 1,175 voor de marge en 1,13 voor de FCF. Kosten vallen deels in dezelfde valuta (natural hedge via Amerikaanse organisatie), maar de translatie-exposure op winst en waardering blijft de grootste valutafactor. Bron: FY2025- en Q1 2026-persberichten. Update december 2026: over de eerste negen maanden van 2026 kwam 63% van de omzet uit Noord-Amerika (+5% organisch), 29% uit Europa (+7%) en 8% uit Azië-Pacific en de rest van de wereld (+7%). Valuta kostte 2 procentpunt omzetgroei bij een gemiddelde koers van €/$ 1,16. Het bedrijf rekent voor: elke dollarcent beweging in de jaargemiddelde koers verandert de verwaterde aangepaste winst per aandeel met circa 4,5 eurocent, in tegengestelde richting.
 
 ### Segmenten
 | Naam | Omzet % | Beschrijving |
@@ -220,6 +272,8 @@ onder ontbrekende data.
 | Financial & Corporate Compliance | 20 | Compliance-oplossingen voor banken, verzekeraars en corporates (CT Corporation, Wiz, Isabel); adj. marge 35,2%; deels transactioneel (incorporations). |
 | Legal & Regulatory | 16 | Juridische informatie en legal-tech (Kluwer, Legisway, Brightflag) voor advocatuur en bedrijfsjuristen; adj. marge 18,2%; meest blootgesteld aan AI-substitutievrees. |
 | Corporate Performance & ESG | 10 | EHS/ESG-, audit- en performance-software (Enablon, TeamMate+, CCH Tagetik); adj. marge 7,5%; investeringsfase met hoogste groeipotentieel. |
+
+Update H1 2026 (omzet, organische groei, aangepaste marge; tussen haakjes de marge H1 2025): Health 774, +5%, 34,1% (33,0%); Tax & Accounting 847, +6%, 36,3% (36,8%); Financial & Corporate Compliance 569, +4%, 39,3% (33,3%, hoger door verkoop van FRR); Legal & Regulatory 523, +5%, 19,9% (20,1%); Corporate Performance & ESG 320, +7%, 9,7% (6,0%). Over negen maanden groeide Tax & Accounting Noord-Amerika nog 5% organisch tegen 7% een jaar eerder, door krimp in print en uitbestede dienstverlening; dat is het enige deelsegment met een duidelijke vertraging.
 
 ### Aandeelhouders (top 5)
 | Naam | Belang % | Type (oprichter / PE / institutioneel / retail) |
@@ -251,9 +305,10 @@ Alle bedragen in EUR mln tenzij anders vermeld. "Adj." = benchmark-cijfers zoals
 | 2023 | 5.584 | +6 | 1.476 | 26,4 | 1.323 | 1.007 | 1.119 | 4,55 | 4,09 | 246,0 |
 | 2024 | 5.916 | +6 | 1.600 | 27,1 | 1.441 | 1.079 | 1.185 | 4,97 | 4,52 | 238,4 |
 | 2025 | 6.125 | +6 | 1.687 | 27,5 | 1.735 | 1.308 | 1.225 | 5,29 | 5,64 | 231,8 |
-| TTM/Q1'26 | — (Q1: +5% org, +4% CC) | +5 | — (+11% CC) | — | — | — | — | — | — | 224,5 (ultimo mrt) |
+| TTM t/m H1'26 | 6.106 | +5 (H1) | 1.715 | 28,1 | 1.790 | 1.335 | 1.231 | 5,42 | 5,85 | 225,3 (H1, gew. dil.) |
+| 9M'26 | — (+4% CC, +2% gerapp.) | +6 | — (+10% CC) | — | — | — | — | — | — | 222,4 (uitstaand 30-09) |
 
-EBITDA waar beschikbaar: 2021: 1.485 (AGGREGATOR) | 2022: 1.799 (AGGREGATOR) | 2023: 1.775 adj. / 1.768 IFRS | 2024: 1.930 adj. / 1.920 IFRS | 2025: 2.007 adj. / 2.212 IFRS (incl. FRR-boekwinst). Kanttekeningen: 2017 IFRS 15-restated; 2018 pre-IFRS 16 (restated: omzet 4.259, adj. OP 986); 2024-marge bevat eenmalige pensioenbate van €27 mln (excl. 26,6%); 2025 IFRS-cijfers bevatten €232 mln boekwinst op FRR-divestment.
+TTM t/m H1 2026 = FY2025 − H1 2025 + H1 2026, alle drie HOOG (FY2025- en H1 2026-persberichten); de aangepaste marge van 28,1% ligt boven de jaarguidance van circa 28,0% omdat de uitgaven aan productontwikkeling naar het vierde kwartaal schuiven. EBITDA waar beschikbaar: 2021: 1.485 (AGGREGATOR) | 2022: 1.799 (AGGREGATOR) | 2023: 1.775 adj. / 1.768 IFRS | 2024: 1.930 adj. / 1.920 IFRS | 2025: 2.007 adj. / 2.212 IFRS (incl. FRR-boekwinst). Kanttekeningen: 2017 IFRS 15-restated; 2018 pre-IFRS 16 (restated: omzet 4.259, adj. OP 986); 2024-marge bevat eenmalige pensioenbate van €27 mln (excl. 26,6%); 2025 IFRS-cijfers bevatten €232 mln boekwinst op FRR-divestment.
 
 - **Toelichting resultaten:** Het patroon over tien jaar is een schoolvoorbeeld van een kwaliteitscompounder in transitie: de omzet groeide bescheiden met 3,8% per jaar (CAGR 2015-2025, deels gedrukt door desinvesteringen en print-krimp), maar de organische groei versnelde van +3% naar een stabiele +6% vanaf 2021, en de aangepaste operationele marge steeg elf jaar op rij, van 21,4% naar 27,5% — ruim 600 basispunten. Die combinatie van bescheiden groei, structurele marge-expansie en agressieve aandeleninkoop (van ~288 mln naar ~225 mln aandelen) leverde een aangepaste EPS-CAGR van 10,4% op. Er zijn geen verliesjaren, geen omzetimplosies en zelfs in coronajaar 2020 bleef de organische groei positief (+2%). De kwaliteit van de groei is bovendien verbeterd: cloudsoftware groeit 14-15% en recurring omzet groeit boven het groepsgemiddelde. De uitschieter in IFRS-cijfers 2025 (nettowinst €1.308 mln) komt door de eenmalige FRR-boekwinst en zegt niets over de onderliggende trend; de aangepaste reeks is de betere maatstaf voor verdienkracht.
 - **Omzet-CAGR (2015-2025):** 3,8% (gerapporteerd, incl. FX en portfolio-effecten); organisch de laatste vijf jaar consistent +6%.
@@ -273,9 +328,11 @@ EBITDA waar beschikbaar: 2021: 1.485 (AGGREGATOR) | 2022: 1.799 (AGGREGATOR) | 2
 | 2023 | 1.545 | 323 | 1.164 | 4,73 | 20,8 | -4,6 | 104 | — | 500 | 1.000 |
 | 2024 | 1.654 | 313 | 1.276 | 5,35 | 21,6 | +9,6 | 108 | — | 545 | 1.000 |
 | 2025 | 1.668 | 303 | 1.348 | 5,82 | 22,0 | +5,6 | 110 | — | ~570** | 1.100 |
+| TTM t/m H1'26 | 1.692 | 299 | 1.376 | 6,11 | 22,5 | — | 112 | — | — | 806 |
 
 \* FCF-conversie = adjusted FCF / adjusted nettowinst (beide zoals gerapporteerd). \** Dividend 2025: €2,52 per aandeel voorgesteld; cash-uitbetaling deels in 2026 (finaal €1,59 betaald 17 juni 2026). SBC wordt in de persberichten niet apart vermeld — zie sectie 13, ontbrekende data.
 
+- **Update 2026:** in H1 steeg de aangepaste vrije kasstroom 14% in constante valuta naar €533 mln, maar over negen maanden nog maar 3%. De jaarguidance is €1.300-1.350 mln (in constante valuta tegen €/$ 1,13) bij een kasconversie van 95-100% (2025: 103%), door hogere investeringen en een kleinere instroom uit werkkapitaal. 2026 wordt dus een jaar met een vlakke vrije kasstroom, terwijl de winst per aandeel hoog enkelcijferig groeit.
 - **Toelichting kasstromen:** De vrije kasstroom is over tien jaar meer dan verdubbeld, van €647 mln naar €1.348 mln (CAGR 7,6%), met een FCF-marge die opliep van 15,4% naar 22,0% — het bewijs dat de softwaretransitie niet alleen boekhoudkundige marges maar ook echte cash oplevert. De FCF-conversie ligt structureel boven 100% van de aangepaste nettowinst (102-117%), een kenmerk van het abonnementsmodel: klanten betalen vooruit, waardoor het werkkapitaal negatief is en groei cash genereert in plaats van absorbeert. De enige daling in de reeks (2023, -4,6%) had een timing-oorzaak in werkkapitaal en hogere capex (5,8% van omzet), geen structurele; 2024 en 2025 herstelden direct. Capex is bescheiden (5,0-5,8% van omzet) en verschuift naar productontwikkeling. De kasstroom werd vrijwel volledig teruggegeven: sinds 2022 jaarlijks €1,0-1,1 mld buybacks plus een groeiend dividend. Kanttekening bij de buyback-timing: de inkopen van 2022-2024 gebeurden tegen €98-149 per aandeel, fors boven de huidige koers — achteraf dure inkopen (zie H5).
 
 ### Balans-ratio's (10 jaar)
@@ -294,18 +351,21 @@ EBITDA waar beschikbaar: 2021: 1.485 (AGGREGATOR) | 2022: 1.799 (AGGREGATOR) | 2
 | 2024 | 3.134 | 4.090 | 1,6 | 1.545 | 9.498 | 4.710 | 18,1 |
 | 2025 | 4.024 | 4.972 | 2,0 | 798 | 9.584 | 4.787 | 18,0 |
 | Q1'26 | 3.788 | — | 1,9 | — | — | — | — |
+| H1'26 | 4.024 | 5.548 | 2,0 | — | — | — | 18,2 (12 mnd) |
+| 30-09-26 | 4.070 | — | 2,0 | — | — | — | — |
 
 Eigen vermogen en totale activa 2015-2020 zijn in de geopende persberichten niet in EUR opgenomen; MacroTrends heeft alleen USD-waarden voor het ADR (niet in de tabel opgenomen om valutavermenging te voorkomen — zie sectie 13). Current/quick ratio: niet in persberichten gedetailleerd; —.
 
 - **Toelichting balans:** Let bij deze balans op het onderscheid tussen bruto en netto: de bruto schuld steeg in 2025 naar €4.972 mln (mede door twee nieuwe eurobonds van elk €500 mln tegen 3,0% en 3,375%), en de nettoschuld naar €4.024 mln (2,0x EBITDA) — maar per eind maart 2026 was de nettopositie alweer verbeterd naar €3.788 mln (1,9x). De stijging van de leverage is een bewuste keuze: circa €900 mln aan overnames plus €1,1 mld buybacks in één jaar. Zorgwekkender oogt het eigen vermogen, dat door de jarenlange inkopen boven boekwaarde is uitgehold tot €798 mln — boekwaarde per aandeel is daarmee €3,53 en de P/B-ratio een betekenisloze 16x. Dat is geen solvabiliteitsprobleem (rente-dekking: adj. operationele winst €1.687 mln tegenover €86 mln financieringslasten, bijna 20x), maar het maakt boekwaarde-gebaseerde maatstaven zoals het Graham-raamwerk voor dit aandeel structureel onbruikbaar. Goodwill van €4.787 mln (50% van de activa) weerspiegelt de acquisitiestrategie; er zijn in de geopende bronnen geen impairments in de reeks gemeld.
 
 ### Kapitaalstructuur huidig
-- **Nettoschuld (huidig)**: 3.788 (31-03-2026)
-- **Bruto schuld**: 4.972 (31-12-2025)
-- **Cash & equivalents**: 932 (31-12-2025)
-- **Lease-verplichtingen (IFRS-16)**: inbegrepen in schuld sinds 2019; aparte specificatie niet in persberichten
-- **Gemiddelde rente %**: ~1,7% effectief op bestaande schuld (adj. netto financieringslasten €86 mln / bruto schuld €4.972 mln); nieuwe emissies 3,0-3,375%
-- **Rente-dekking (adj. op. winst/financieringslasten)**: ~19,6x
+- **Nettoschuld (huidig)**: 4.070 (30-09-2026)
+- **Bruto schuld**: 5.548 (30-06-2026; inclusief de obligatie van €500 mln met looptijd tot september 2026, die op 2 juli 2026 vervroegd is afgelost. Op 22 juni 2026 werd een nieuwe 7-jarige obligatie van €500 mln tegen 3,625% uitgegeven.)
+- **Cash & equivalents**: 1.211 beschikbare kas (30-06-2026)
+- **Lease-verplichtingen (IFRS-16)**: inbegrepen in schuld; aparte specificatie niet in de geopende persberichten
+- **Gemiddelde rente %**: ~1,9% effectief (guidance aangepaste netto financieringslasten 2026 circa €105 mln op bruto schuld €5.548 mln); nieuwe obligaties 3,0-3,625%
+- **Rente-dekking (adj. op. winst/financieringslasten)**: ~16,5x (TTM adj. operationele winst 1.715 / TTM adj. netto financieringslasten 104)
+- **Kredietfaciliteit**: €600 mln, onbenut, verlengd tot 2031
 
 ### Non-GAAP / aanpassingen
 - **Gebruikt?**: true
@@ -313,7 +373,7 @@ Eigen vermogen en totale activa 2015-2020 zijn in de geopende persberichten niet
 - **Waarom**: de adjusted reeks geeft het beste beeld van de onderliggende verdienkracht over tijd; de uitsluitingen zijn overwegend non-cash (acquisitie-amortisatie) of werkelijk eenmalig (FRR-boekwinst). Let op: acquisitie-amortisatie is elk jaar aanwezig — wie het streng bekijkt, rekent met IFRS-EPS die circa 5-12% lager ligt. De DCF is op kasstromen gebaseerd en heeft hier geen last van.
 
 ### Earnings quality
-Accruals ratio ((IFRS-nettowinst − CFO) / gem. totale activa): 2023: −5,8% | 2024: −6,2% | 2025: −3,8%. De ratio is diep negatief — de kasstroom is structureel groter dan de winst — wat op conservatieve winstverantwoording duidt; de minder negatieve 2025-waarde komt door de (non-cash meegetelde) FRR-boekwinst in de IFRS-winst, niet door verslechterende cash-generatie. Het verschil adjusted vs. IFRS nettowinst was +11% (2023), +10% (2024) en −6% (2025, IFRS hoger door FRR); de aanpassingen zijn transparant gespecificeerd in de persberichten en jaar-op-jaar consistent van aard. SBC kon niet apart worden gekwantificeerd uit de geopende bronnen (zie sectie 13) — de verwatering wordt in de praktijk ruimschoots overgecompenseerd door buybacks (aandelenaantal −22% in tien jaar), maar een expliciete FCF-na-SBC-reeks ontbreekt daardoor.
+Accruals ratio ((IFRS-nettowinst − CFO) / gem. totale activa): 2023: −5,8% | 2024: −6,2% | 2025: −3,8%. De ratio is diep negatief — de kasstroom is structureel groter dan de winst — wat op conservatieve winstverantwoording duidt; de minder negatieve 2025-waarde komt door de (non-cash meegetelde) FRR-boekwinst in de IFRS-winst, niet door verslechterende cash-generatie. Het verschil adjusted vs. IFRS nettowinst was +11% (2023), +10% (2024) en −6% (2025, IFRS hoger door FRR); de aanpassingen zijn transparant gespecificeerd in de persberichten en jaar-op-jaar consistent van aard. Controle kasbelasting (METHODE REGEL 5): in H1 2026 betaalde WKL €220 mln winstbelasting (H1 2025: €192 mln), tegenover een aangepaste nettowinst van €637 mln bij een benchmark-tarief van 23,8%. Dat komt neer op circa €199 mln belasting over de aangepaste winst; de betaalde belasting ligt daar iets boven. Er is dus geen belastingvakantie die de vrije kasstroom opblaast en geen correctie nodig. SBC kon niet apart worden gekwantificeerd uit de geopende bronnen (zie sectie 13) — de verwatering wordt in de praktijk ruimschoots overgecompenseerd door buybacks (aandelenaantal −22% in tien jaar), maar een expliciete FCF-na-SBC-reeks ontbreekt daardoor.
 
 ### Dividend
 
@@ -332,22 +392,22 @@ Accruals ratio ((IFRS-nettowinst − CFO) / gem. totale activa): 2023: −5,8% |
 | 2025 | 2,52 | +8,2 | 48 | ~2,4 | regulier |
 
 - **Dividend-CAGR 2015-2025:** 12,9%. Geen enkele verlaging of overslag in de reeks — ook niet in 2020 — en sinds 2007 een progressief beleid (persberichten spreken consistent van dividendverhogingen). Speciale of stockdividenden komen niet voor; keuzedividend evenmin in de recente jaren.
-- **Huidig rendement:** 2,52 / 57,56 = 4,4% — historisch uitzonderlijk hoog voor WKL (bij koersen van €120-160 was het 1,6-2,1%) en ruim boven de Nederlandse 10-jaarsrente van 3,03%. Dat hoge rendement is een koerseffect, geen beleidswijziging: de payout (48% van adj. EPS; ~42% van FCF) is comfortabel en de FCF-dekking van 2,4x ruim.
-- **Eerstvolgend besluit:** interimdividend 2026 (~40% van het totaal 2025 = ca. €1,01), ex-datum 1 september 2026. Gegeven guidance (high single-digit EPS-groei) en de dekkingsratio's is een verdere verhoging aannemelijk; dat is een verwachting, geen toezegging.
+- **Huidig rendement:** 2,52 / 93,30 = 2,7% (in juli bij €57,56 was dat 4,4%). Dat ligt nu onder de Nederlandse 10-jaarsrente van 3,30%. De payout (48% van adj. EPS; ~42% van FCF) is comfortabel en de FCF-dekking van 2,4x ruim.
+- **Eerstvolgend besluit:** het interimdividend 2026 van €1,01 (40% van het totaal over 2025) is uitbetaald na ex-datum 1 september 2026. Het slotdividend over 2026 wordt voorgesteld bij de jaarcijfers op 24 februari 2027; ex-datum 24 mei 2027, betaling 16 juni 2027. Gegeven de guidance (hoog enkelcijferige groei van de aangepaste winst per aandeel) is een verdere verhoging aannemelijk; dat is een verwachting, geen toezegging.
 - **Oordeel houdbaarheid:** Conservatief gefinancierd dividend: minder dan de helft van winst en kasstroom, dekking 2,4x, progressief beleid dat door de kredietcrisis noch corona is onderbroken. Zelfs in het pessimistische AI-scenario (FCF −2% per jaar) blijft het huidige dividend jaren houdbaar; het risico zit in groei, niet in continuïteit.
 
 ### Sector-KPI's (informatie/software)
 
-| KPI | Eenheid | 2021 | 2022 | 2023 | 2024 | 2025 |
-|---|---|---|---|---|---|---|
-| Organische omzetgroei | % | 6 | 6 | 6 | 6 | 6 |
-| Adjusted operating margin | % | 25,3 | 26,1 | 26,4 | 27,1 | 27,5 |
-| Recurring omzet als % totaal | % | — | — | — | — | 83 (Q1'26: 85) |
-| Cloudsoftware als % omzet | % | — | — | — | — | 21 (Q1'26: 23; +15% org) |
-| ROIC (gerapporteerd) | % | 13,7 | 15,5 | 16,8 | 18,1 | 18,0 |
-| FCF-conversie (FCF/adj. winst) | % | 114 | 115 | 104 | 108 | 110 |
+| KPI | Eenheid | 2021 | 2022 | 2023 | 2024 | 2025 | 9M 2026 |
+|---|---|---|---|---|---|---|---|
+| Organische omzetgroei | % | 6 | 6 | 6 | 6 | 6 | 6 |
+| Adjusted operating margin | % | 25,3 | 26,1 | 26,4 | 27,1 | 27,5 | 29,4 (H1) |
+| Recurring omzet als % totaal | % | — | — | — | — | 83 | 85 (+7% org.) |
+| Cloudsoftware als % omzet | % | — | — | — | — | 21 | 24 (+15% org.) |
+| ROIC (gerapporteerd) | % | 13,7 | 15,5 | 16,8 | 18,1 | 18,0 | 18,2 (H1, 12 mnd) |
+| FCF-conversie (FCF/adj. winst) | % | 114 | 115 | 104 | 108 | 110 | — (guidance kasconversie 95-100) |
 
-Toelichting: de KPI-set laat precies zien waarom dit bedrijfsmodel wordt gewaardeerd zoals SaaS-bedrijven wórden gewaardeerd — behalve nu bij WKL zelf. Vijf jaar lang exact 6% organische groei is een zeldzaam consistentieniveau; de recurring-ratio van 85% (Q1 2026) en cloudgroei van 14-15% wijzen op een gezond migratiepad; ROIC bijna verdubbelde sinds 2015. Churn-, ARR- en netto-retentiecijfers publiceert WKL niet — de recurring-groei van +7% organisch is de beste beschikbare proxy en impliceert lage churn plus prijsverhogingen. De vraag die deze KPI's niet kunnen beantwoorden: of AI-substitutie de komende jaren in deze cijfers gaat verschijnen. Tot en met Q1 2026 is daarvan niets zichtbaar.
+Toelichting: de KPI-set laat precies zien waarom dit bedrijfsmodel wordt gewaardeerd zoals SaaS-bedrijven wórden gewaardeerd — behalve nu bij WKL zelf. Vijf jaar lang exact 6% organische groei is een zeldzaam consistentieniveau; de recurring-ratio van 85% (Q1 2026) en cloudgroei van 14-15% wijzen op een gezond migratiepad; ROIC bijna verdubbelde sinds 2015. Churn-, ARR- en netto-retentiecijfers publiceert WKL niet — de recurring-groei van +7% organisch is de beste beschikbare proxy en impliceert lage churn plus prijsverhogingen. De vraag die deze KPI's niet kunnen beantwoorden: of AI-substitutie de komende jaren in deze cijfers gaat verschijnen. Tot en met september 2026 is daarvan niets zichtbaar: de organische groei versnelde in het derde kwartaal en de terugkerende omzet groeide opnieuw 7%. Volgens het bedrijf drukte de krimp van print (nog 4% van de omzet) de organische groepsgroei over negen maanden met 1 procentpunt.
 
 ---
 
@@ -364,7 +424,7 @@ Toelichting: de KPI-set laat precies zien waarom dit bedrijfsmodel wordt gewaard
 | Kostenvoordeel | middel | Schaalvoordelen in contentproductie en productontwikkeling: de kosten van het actueel houden van wet- en regelgevingsdatabases spreiden zich over honderdduizenden abonnees. Een nieuwkomer moet die vaste kosten dragen bij nul omzet. AI verlaagt echter de reproductiekosten van content, wat dit voordeel geleidelijk kan verdunnen. |
 | Efficiënte schaal | middel | In niches als klinische beslisondersteuning en bank-compliance is ruimte voor twee à drie spelers; de markt is te specialistisch voor generieke techreuzen om er vol op in te zetten, maar groot genoeg voor WKL om er schaal te hebben. AI-native startups (aangejaagd door goedkoop kapitaal richting legal-AI) testen deze barrière momenteel actief. |
 
-- **Kwantitatief bewijs:** ROIC steeg van 9,3% (2015) naar 18,0-18,1% (2024-2025) — bij een WACC van 6,4% een spread van ruim 11 procentpunten, vijf jaar op rij boven de 7 punten. De aangepaste marge steeg elf jaar op rij. Prijszettingsmacht blijkt uit organische groei van 6% bij volwassen eindmarkten die zelf 2-4% groeien. Dit is het cijferprofiel van een moat; de onzekerheid zit uitsluitend in de houdbaarheid ervan.
+- **Kwantitatief bewijs:** ROIC steeg van 9,3% (2015) naar 18,0-18,2% (2024 tot H1 2026). Tegen de WACC van het basisscenario (7,17%) is de spread 11,0 procentpunt; de ROIC ligt al vijf jaar ruim boven de kapitaalkosten. De aangepaste marge steeg elf jaar op rij. Prijszettingsmacht blijkt uit organische groei van 6% bij volwassen eindmarkten die zelf 2-4% groeien. Dit is het cijferprofiel van een moat; de onzekerheid zit uitsluitend in de houdbaarheid ervan.
 - **Duurzaamheid:** 5-10 jaar mits WKL de AI-transitie zelf leidt. Morningstar verlaagde in 2025/2026 de rating van Wide naar Narrow precies op dit punt: het risico is niet dat de huidige klanten morgen vertrekken, maar dat de volgende generatie professionals (en hun software-stack) om de gevestigde content-plus-workflow heen wordt gebouwd. Deze analyse volgt dat oordeel: NARROW MOAT met twee sterke categorieën.
 - **Erosierisico's:** (1) Generatieve AI die "goed genoeg" juridisch/fiscaal onderzoek levert tegen een fractie van de prijs, met name in het L&R-segment; (2) AI-native concurrenten die workflow plus AI bouwen zonder legacy-content-kosten; (3) grote klanten (Big Four, ziekenhuisketens) die eigen AI-oplossingen op eigen data trainen; (4) druk op prijs-per-seat-modellen als AI het aantal benodigde professionals per kantoor verlaagt — een tweede-orde-effect dat zelden wordt ingeprijsd.
 
@@ -384,10 +444,12 @@ Toelichting: de KPI-set laat precies zien waarom dit bedrijfsmodel wordt gewaard
 | 2023 | 500 | 1.000 | — | 323 |
 | 2024 | 545 | 1.000 | 342 (o.a. Isabel) | 313 |
 | 2025 | ~570 | 1.100 | 896 (RASi, Brightflag, Libra) | 303 |
+| 2026 (t/m sep/dec) | 547 (9M) | 275,6 (t/m 02-12) | 145 netto (9M; o.a. StandardFusion, Marosa) | 143 (H1) |
 
-- **M&A-track-record**: Consequent bolt-on-beleid: kleinere software-overnames die in bestaande divisies worden geïntegreerd (Isabel Group 2024; RASi €386 mln, Brightflag €436 mln, Libra tot €90 mln in 2025; StandardFusion ~€32 mln in januari 2026), gecombineerd met discipline aan de verkoopkant (FRR-divestment 2025 voor netto €399 mln mét €232 mln boekwinst). Geen megadeals, geen gerapporteerde goodwill-impairments in de geopende bronnen. De stijgende ROIC (9,3% → 18,0%) ondanks €4,8 mld goodwill is het beste bewijs dat de acquisities per saldo waarde toevoegen.
+- **M&A-track-record**: Update 2026: Marosa (Europese belastingautomatisering) gekocht op 4 augustus 2026 voor een ondernemingswaarde van €112 mln bij circa €10 mln omzet; de Duitse consumentenfiscaal-activiteit eind oktober verkocht voor €40 mln. Volgens de CEO presteren RASi, Brightflag en Libra beter dan gepland. Consequent bolt-on-beleid: kleinere software-overnames die in bestaande divisies worden geïntegreerd (Isabel Group 2024; RASi €386 mln, Brightflag €436 mln, Libra tot €90 mln in 2025; StandardFusion ~€32 mln in januari 2026), gecombineerd met discipline aan de verkoopkant (FRR-divestment 2025 voor netto €399 mln mét €232 mln boekwinst). Geen megadeals, geen gerapporteerde goodwill-impairments in de geopende bronnen. De stijgende ROIC (9,3% → 18,0%) ondanks €4,8 mld goodwill is het beste bewijs dat de acquisities per saldo waarde toevoegen.
 - **Beloning**: Details van de remuneratiestructuur (bonusdoelen, LTI-KPI's, pay ratio) staan in het remuneratierapport binnen het jaarverslag, dat in deze run niet als PDF is doorgenomen — zie sectie 13. Bekend uit de persberichten: guidance stuurt op adjusted EPS-groei, marge, FCF en ROIC — precies de maatstaven waarop ook de LTI's historisch zijn geënt. Geen beloningscontroverses gevonden in het nieuws van de afgelopen 24 maanden.
-- **Insider-transacties (24 maanden):** Opvallend eenduidig patroon sinds de koersval: uitsluitend aankopen. Caywood (toen CEO-designate) kocht 15-08-2025 3.775 aandelen à €112,92 (~€426k); CFO Entricken kocht 27-08-2025 2.700 à €111,30 (~€301k); commissaris Sides kocht 18-08-2025 1.875 ADR's à $131,52; commissarissen De Kreij (25-02-2026) en Vogelzang (26-02-2026, à €61,79) kochten na de jaarcijfers — de exacte volumes van die laatste twee bevatten parsingfouten in de bron (InsiderScreener) en zijn niet exact geverifieerd, de richting (KOOP) wel. Laatste verkopen dateren van februari 2024 (à €147). Netto-oordeel: NETTO KOPER — het management koopt op de daling met eigen geld.
+- **Insider-transacties (24 maanden):** Sinds de koersval vrijwel alleen aankopen. Caywood (toen beoogd CEO) kocht 15-08-2025 3.775 aandelen à €112,92 (~€426k); CFO Entricken kocht 27-08-2025 2.700 à €111,30 (~€301k); commissaris Sides kocht 18-08-2025 1.875 ADR's à $131,52; De Kreij (commissaris) kocht 07-11-2025 3.000 à €97,49. Na de jaarcijfers van februari 2026 kochten De Kreij 3.000 à €62,50 (25-02), Vogelzang 780 à €64,12 en voorzitter van de raad van commissarissen Ziegler 1.285 ADR's à $78,16 (beide 26-02). Op 26-02-2026 verkochten Entricken (3.457 à €64,79) en Caywood (1.533 à €64,79) aandelen om belasting te betalen over vrijgevallen prestatieaandelen; dat zijn geen beleggingsbeslissingen. Bron: Hargreaves Lansdown director deals en het AFM-register; de volumes van februari 2026 die in versie 2.0 nog onzeker waren, zijn hiermee vastgesteld. InsiderScreener meldt geen transacties in de drie maanden voor de peildatum, dus ook geen verkopen na het koersherstel. Netto-oordeel: NETTO KOPER.
+- **Aandeleninkoop 2026, uitvoering:** van het programma van maximaal €500 mln was op 4 augustus €244 mln uitgevoerd (gemiddeld €67,79) en op 2 december €275,6 mln (4,0 mln aandelen, gemiddeld €68,59). Na de halfjaarcijfers is in vier maanden dus maar circa €32 mln ingekocht, terwijl een derde partij tot 28 december tot €256 mln mocht inkopen. De koers steeg in die periode van circa €70 naar €90. Of het programma bewust prijsgevoelig wordt uitgevoerd, staat niet in de geopende bronnen; de guidance gaat uit van €500 mln. Voor 2027 is een eerste mandaat van tot €75 mln getekend (4 januari tot 22 februari 2027). Op 18 september 2026 zijn 7,8 mln eigen aandelen ingetrokken.
 - **Oordeel management** (enum): **STERK**
 - **Toelichting**: Het managementoordeel steunt op vier poten. Eén: een capital-allocation-track-record van meer dan tien jaar waarin ROIC verdubbelde, marges elf jaar op rij stegen en desinvesteringen op het juiste moment gebeurden. Twee: prikkels die aan langetermijn-KPI's (EPS, ROIC, FCF) zijn gekoppeld en een bestuur dat sinds augustus 2025 consequent eigen geld in het aandeel steekt. Drie: transparantie — guidance wordt gegeven, gehaald en in mei 2026 ondanks de koersval onverkort herbevestigd; tegenvallers zoals valuta-effecten worden expliciet gekwantificeerd. Vier: een ordelijke CEO-successie met een interne opvolger en een blijvende CFO. Kritiekpunten zijn er ook: de buybacks van 2022-2024 (à €98-149) waren achteraf duur — hoewel dat deels hindsight-bias is — en het insider-belang van 0,25% is te klein om van echte skin-in-the-game te spreken. Per saldo: STERK, maar zonder de owner-operator-premie.
 
@@ -414,7 +476,7 @@ Toelichting: de KPI-set laat precies zien waarom dit bedrijfsmodel wordt gewaard
 
 Betrouwbare marktaandeelcijfers per niche zijn niet uit een verifieerbare bron beschikbaar — weggelaten (zie sectie 13).
 
-- **Positie van het bedrijf**: Leider of nummer twee in elk van zijn vijf divisies, met de hoogste recurring-ratio van de peer-groep en — na de derating — de laagste waardering van de kwaliteitsnamen: WKL doet fwd P/E ~10 tegen RELX ~17 en Thomson Reuters ~21, bij vergelijkbare of betere organische groei. De korting ten opzichte van RELX is deels te verklaren (RELX heeft met exhibitions en risk-analytics een bredere mix en toonde +8% groei), maar de omvang van de korting — bijna een halvering van de multiple — impliceert dat de markt WKL het hardst afstraft voor hetzelfde sectorrisico. Binnen de sectortrends (AI, cloud, compliance-groei) is WKL eerder koploper dan volger: 21-23% van de omzet is al cloud en het bedrijf verhoogt de productontwikkelingsuitgaven naar 12-13% van de omzet in 2026 — de facto een verdedigingsinvestering tegen disruptie.
+- **Positie van het bedrijf**: Leider of nummer twee in elk van zijn vijf divisies, met de hoogste recurring-ratio van de peer-groep en — na de derating — de laagste waardering van de kwaliteitsnamen: WKL deed in juli fwd P/E ~10 tegen RELX ~17 en Thomson Reuters ~21, bij vergelijkbare of betere organische groei. Na het koersherstel staat WKL op 17,2 keer de aangepaste winst over de laatste twaalf maanden (peildatum december); de peer-multiples in de tabel hierboven zijn niet ververst en dateren van juni/juli 2026. De korting ten opzichte van RELX is deels te verklaren (RELX heeft met exhibitions en risk-analytics een bredere mix en toonde +8% groei), maar de omvang van de korting — bijna een halvering van de multiple — impliceert dat de markt WKL het hardst afstraft voor hetzelfde sectorrisico. Binnen de sectortrends (AI, cloud, compliance-groei) is WKL eerder koploper dan volger: 21-23% van de omzet is al cloud en het bedrijf verhoogt de productontwikkelingsuitgaven naar 12-13% van de omzet in 2026 — de facto een verdedigingsinvestering tegen disruptie.
 
 ### TAM/SAM/SOM
 - **TAM (mln lokale valuta)**: — (geen verifieerbare recente bron geopend in deze run)
@@ -429,59 +491,59 @@ Betrouwbare marktaandeelcijfers per niche zijn niet uit een verifieerbare bron b
 
 ---
 
-## 7. Analyse-frameworks (9 frameworks, SCORES 0-5)
+## 7. Analyse-frameworks (9 frameworks, SCORES 1-5)
 
-Scores volgen de deterministische rubrics uit METHODE.md H9; kwantitatieve inputs: P/E 10,9 (adj., trailing), P/B 16,3, P/FCF 9,6, PEG 1,21, ROIC 18,0%, WACC 6,37%, earnings yield 10,1%, moat NARROW (2 categorieën sterk), management STERK, DCF-upside +195%.
+Scores volgen de deterministische rubrics uit METHODE.md H9, gelezen als cascade: van score 5 naar beneden, de eerste regel die klopt telt (leesregel vastgesteld in augustus 2026, na versie 2.0 van deze analyse). Kwantitatieve invoer op peildatum 2026-12-08: P/E 17,2 (koers 93,30 / aangepaste winst per aandeel over de laatste twaalf maanden 5,42), P/B 26,4 (boekwaarde per aandeel 3,53 ultimo 2025), P/FCF 15,1, PEG 1,90 (consensusgroei winst per aandeel 9,08%), ROIC 18,2%, WACC 6,17% (componenten) en 7,17% (basisscenario), earnings yield 6,91%, moat NARROW (2 categorieën sterk), management STERK, DCF-upside +49,7%.
 
 ### Graham
-- **Oordeel**: VOLDOET NIET
-- **Graham number**: 20,5 (√(22,5 × adj. EPS 5,29 × boekwaarde p.a. 3,53))
-- **Margin of safety %** (koers t.o.v. Graham number): −64
-- **Toelichting**: Voor Graham draait alles om tastbare zekerheid, en die meetlat past fundamenteel niet op WKL. De P/E van 10,9 zou Graham juist aanspreken, maar de boekwaarde per aandeel is door twintig jaar aandeleninkoop boven boekwaarde uitgehold tot €3,53, waardoor P/B op 16,3 staat en het Graham-getal (€20,5) ver onder de koers ligt. Dit zegt meer over de beperkingen van boekwaarde bij asset-light softwarebedrijven dan over WKL — vrijwel de hele waarde zit in niet-geactiveerde content, klantrelaties en merken. Toch is de rubric hier terecht streng: wie uitsluitend Graham-criteria hanteert, heeft bij dit aandeel geen vangnet van tastbare activa. Score volgt hard uit P/B > 3,0.
-- **Score (0-5)**: 1
+- **Oordeel**: GEDEELTELIJK
+- **Graham number**: 20,7 (√(22,5 × aangepaste winst per aandeel 5,42 × boekwaarde per aandeel 3,53))
+- **Margin of safety %** (koers t.o.v. Graham number): −77,8
+- **Toelichting**: Graham zoekt tastbare zekerheid: een lage koers-winstverhouding én een lage koers ten opzichte van het eigen vermogen. Na het koersherstel staat de koers op 17,2 keer de winst, binnen Grahams grens van 20, maar het eigen vermogen is door jarenlange inkoop van eigen aandelen uitgehold tot €3,53 per aandeel. De koers ligt daardoor 26 keer boven de boekwaarde en ver boven het Graham-getal van €20,7. Er botsen twee regels: score 3 (P/E ≤ 20, waar) en score 1 (P/B > 3,0, ook waar). Volgens de cascade-leesregel telt de eerste: score 3. In versie 2.0 werd hier 1 gegeven; met dezelfde leesregel was dat toen ook 3 geweest.
+- **Score (1-5)**: 3
 
 ### Buffett / Munger
 - **Oordeel**: GEDEELTELIJK
 - **ROIC structureel boven WACC?**: true
-- **Toelichting**: Veel Buffett-boxen worden afgevinkt: een begrijpelijk bedrijf (abonnementen op onmisbare vakinformatie), voorspelbare kasstromen (vijf jaar exact 6% organische groei, FCF-conversie boven 100%), ROIC van 18% tegen een WACC van 6,4% — bijna drie keer de kapitaalkosten — en een prijs van minder dan tien keer de vrije kasstroom. Waarom dan geen volmondig VOLDOET? Omdat het cruciale Buffett-criterium — een moat waarvan je zeker weet dat hij er over tien jaar nog is — precies het punt is dat de markt betwist en dat ook deze analyse met NARROW beoordeelt. Buffett koopt zekerheid over duurzaamheid; die zekerheid is hier verlaagd, hoe goedkoop het aandeel ook is. Score 3 volgt uit de rubric (ROIC > WACC structureel, moat NARROW, P/FCF ≤ 30).
-- **Score (0-5)**: 3
+- **Toelichting**: Het bedrijf is begrijpelijk, de kasstromen zijn voorspelbaar en het rendement op geïnvesteerd kapitaal (ROIC, 18,2%) ligt al vijf jaar ruim boven twee keer de kapitaalkosten van 6,17%. Ook de prijs is met 15 keer de vrije kasstroom redelijk. Wat ontbreekt voor een hogere score is zekerheid over de duurzaamheid van het concurrentievoordeel: AI kan juist het gezag van betaalde vakinformatie aantasten, en daarom beoordeelt deze analyse de moat als NARROW. Score 4 en 5 vereisen WIDE. De eerste regel die klopt is score 3: ROIC structureel boven WACC, moat NARROW en P/FCF onder 30.
+- **Score (1-5)**: 3
 
 ### Peter Lynch
 - **Categorie**: Stalwart
-- **Oordeel**: INTERESSANT
-- **PEG-ratio**: 1,21
-- **Toelichting**: WKL is een klassieke stalwart: een grote, gevestigde onderneming met bescheiden maar betrouwbare winstgroei (consensus EPS +9% per jaar) waar je volgens Lynch op moet inzetten wanneer het sentiment tegenzit — en dat doet het nu uitzonderlijk hard. De PEG van 1,21 (P/E 10,9 gedeeld door 9% groei) is voor een bedrijf van deze kwaliteit historisch laag; begin 2025 stond dezelfde PEG boven de 3. Het verhaal is bovendien in twee zinnen uitlegbaar: professionals betalen jaarlijks voor informatie en software waar hun beroepsaansprakelijkheid van afhangt, en het bedrijf verhoogt al tien jaar marges en koopt aandelen in. De Lynch-vraag "is het verhaal intact?" is tegelijk de AI-vraag — vandaar interessant, geen tafelspringer. Score 3 volgt uit PEG ≤ 1,5 met helder verhaal.
-- **Score (0-5)**: 3
+- **Oordeel**: NEUTRAAL
+- **PEG-ratio**: 1,90
+- **Toelichting**: WKL is een stalwart: een groot, solide bedrijf met betrouwbare maar geen spectaculaire winstgroei (analisten verwachten 9,08% per jaar over drie jaar). In juli was de PEG 1,21 en daarmee aantrekkelijk; na de koersstijging van ruim 60% is de PEG 1,90 (koers-winstverhouding 17,2 gedeeld door 9,08). Dat is voor Lynch een redelijke maar geen goedkope prijs voor een stalwart. Het verhaal blijft helder en de laatste kwartalen bevestigen het. Score 3 vereist een PEG van maximaal 1,5, wat bij de huidige winstverwachting overeenkomt met een koers van circa €73,8. De eerste regel die klopt is score 2: PEG ≤ 2,0.
+- **Score (1-5)**: 2
 
 ### Phil Fisher
 - **Oordeel**: STERK
-- **Toelichting**: Fisher zou van de vijftien punten er veel afvinken: producten met langjarig groeipotentieel (compliance en zorgdigitalisering groeien autonoom), een organisatie die consequent in productontwikkeling investeert (opgevoerd naar 12-13% van de omzet in 2026 — de facto het R&D-antwoord op AI), bewezen margediscipline (elf jaar expansie op rij) en een management met lange interne loopbanen, transparante communicatie en insider-aankopen op de daling. Wat ontbreekt voor de topscore: een geverifieerde vergelijking van R&D-intensiteit versus sectorgemiddelde (niet beschikbaar uit geopende bronnen) en de Fisher-achtige zekerheid dat verkooporganisatie en innovatie de disruptiegolf vóórblijven in plaats van volgen. Twee van de drie rubric-criteria (margebescherming door moat, integriteit STERK) zijn hard aantoonbaar; dat geeft score 4.
-- **Score (0-5)**: 4
+- **Toelichting**: Fisher kijkt naar producten met lang groeipotentieel, investeringen in vernieuwing, bescherming van de winstmarge en een integer management. Alle vier zijn aantoonbaar: de uitgaven aan productontwikkeling gaan in 2026 naar 12-13% van de omzet, de aangepaste marge steeg in H1 2026 met nog eens 1 procentpunt naar 29,4%, en het management communiceert open en haalt zijn guidance. De eigen AI-producten worden breed afgenomen: UpToDate Expert AI bij meer dan 95% van de grote Amerikaanse zorgklanten, de agentische modules van CCH Axcess bij meer dan 400 kantoren. Wat ontbreekt voor score 5 is een geverifieerde vergelijking van de onderzoeksuitgaven met het sectorgemiddelde. Twee van drie rubriccriteria zijn hard aantoonbaar (margebescherming door moat, management STERK): score 4.
+- **Score (1-5)**: 4
 
 ### Magic Formula (Greenblatt)
-- **Oordeel**: AANTREKKELIJK
-- **Earnings yield %**: 10,1 (adj. EBIT 1.687 / EV 16.710, met EV = marktkap 12.922 + nettoschuld 3.788)
-- **Return on capital %**: 18,0 (conservatieve proxy: gerapporteerde ROIC incl. goodwill; Greenblatt-ROC op tastbaar kapitaal zou wezenlijk hoger uitvallen omdat het werkkapitaal negatief is en de tastbare activa klein zijn, maar de daarvoor benodigde balansdetaillering zat niet in de geopende bronnen)
-- **Toelichting**: De Magic Formula zoekt de combinatie van goedkoop (hoge earnings yield) en goed (hoog rendement op kapitaal), en WKL scoort op de eerste as uitzonderlijk: een earnings yield van ruim 10% betekent dat de operationele winst in tien jaar de hele ondernemingswaarde terugverdient — voor een bedrijf met 83% terugkerende omzet is dat een waarde die je normaal alleen bij krimpbedrijven ziet. Op de tweede as is 18% ROIC solide maar geen uitschieter — al is dat cijfer gedrukt door €4,8 mld acquisitie-goodwill; op tastbaar kapitaal is het rendement veel hoger. De rubric-score valt op 3 doordat de geverifieerde ROC onder de 30%-drempel blijft; met een Greenblatt-zuivere ROC was dit vermoedelijk een 4 of 5 — het cijfermatige voordeel van de twijfel is bewust niet genomen.
-- **Score (0-5)**: 3
+- **Oordeel**: GEMIDDELD
+- **Earnings yield %**: 6,91 (aangepaste operationele winst over de laatste twaalf maanden 1.715 / ondernemingswaarde 24.820; ondernemingswaarde = marktkapitalisatie 20.750 + nettoschuld 4.070)
+- **Return on capital %**: 18,2 (gerapporteerde ROIC als voorzichtige vervanger; zie versie 2.0 voor de reden)
+- **Toelichting**: Greenblatts formule combineert goedkoop (hoge winst ten opzichte van de ondernemingswaarde) met goed (hoog rendement op kapitaal). Door het koersherstel daalde het winstrendement van 10,1% in juli naar 6,9%: het aandeel is niet meer uitzonderlijk goedkoop. Het rendement op kapitaal van 18,2% is solide, maar wordt gedrukt door €4,8 mld goodwill uit overnames; op tastbaar kapitaal ligt het hoger, maar dat is niet uit de geopende bronnen te berekenen. De eerste rubricregel die klopt is score 3 (winstrendement ≥ 5%). Voor score 4 is een winstrendement van 7% nodig én een rendement op kapitaal van 30%; dat laatste haalt WKL met deze maatstaf niet.
+- **Score (1-5)**: 3
 
 ### Moat
-- **Score (0-5)**: 3 — NARROW MOAT met twee sterke categorieën (immateriële activa, overstapkosten) en een ROIC-WACC-spread van ruim 11 procentpunten die vijf jaar op rij boven de 5-puntendrempel ligt. Geen 4 of 5 omdat het oordeel WIDE vereist zou zijn en juist de duurzaamheid van het voordeel onder AI-druk staat (Morningstar-downgrade naar Narrow, door deze analyse gevolgd).
+- **Score (1-5)**: 3 — NARROW MOAT met twee sterke categorieën (immateriële activa, overstapkosten) en een ROIC-WACC-spread van 11,0 procentpunt tegen de WACC van het basisscenario (12,0 tegen de componenten-WACC), vijf jaar op rij boven de drempel van 5. Geen 4 omdat die WIDE vereist. Het Morningstar-oordeel Narrow uit 2025/2026 is voor deze update niet opnieuw gecontroleerd.
 
 ### Management
-- **Score (0-5)**: 4 — capital allocation GOED (ROIC verdubbeld, gedisciplineerde bolt-ons, tijdige FRR-verkoop), prikkels gekoppeld aan EPS/ROIC/FCF, geen controverses, insiders netto kopers. Geen 5 omdat het insider-belang (0,25%) onder de 1%-alignmentdrempel blijft en de buyback-timing 2022-2024 achteraf duur was.
+- **Score (1-5)**: 4 — kapitaalallocatie GOED (ROIC verdubbeld sinds 2015, overnames van 2025 presteren volgens de CEO boven plan), prikkels gekoppeld aan winst per aandeel, ROIC en vrije kasstroom, insiders netto kopers. Geen 5 omdat het insiderbelang (0,25%) onder de drempel van 1% blijft. Het cyberincident is nog geen bestuurlijke controverse in de zin van de rubric; als blijkt dat de informatievoorziening erover tekortschiet, is dat een reden om deze score te herzien.
 
 ### Fair Value DCF
-- **Score (0-5)**: 5 — basisscenario fair value €170 tegen koers €57,56: upside +195%, ver boven de 30%-drempel voor de topscore. Zelfs het pessimistische scenario (blijvende FCF-krimp) komt op €58 uit — op of boven de huidige koers.
+- **Score (1-5)**: 5 — basis-fair-value €139,67 tegen koers €93,30: upside +49,7%, boven de drempel van 30%. De score daalt naar 4 als de WACC van het basisscenario boven circa 7,8% komt (fair value onder €121,3).
 
 ### Fair Value IPO-gecorr.
-- **Score (0-5)**: 5 — beursnotering dateert van 1987 (> 10 jaar), dus per rubric gelijk aan de Fair Value DCF-score. Er is geen pre-IPO-vertekening om voor te corrigeren.
+- **Score (1-5)**: 5 — beursnotering sinds 1987 (> 10 jaar), dus per rubric gelijk aan de Fair Value DCF-score.
 
 ### Scorekaart totaal
-- **Totaalscore**: 31
+- **Totaalscore**: 32
 - **Max**: 45 (9 × 5)
-- **Eindoordeel** (enum): **HOLD** (totaal 31 < 33, dus geen KOOP ondanks DCF-score 5; totaal ≥ 24 en DCF-score ≠ 1, dus geen PASS)
-- **Samenvatting**: De scorekaart vertelt een dubbel verhaal: op waardering scoort WKL maximaal (twee keer 5), op kwaliteitsframeworks solide (Fisher 4, Management 4, Buffett/Lynch/Greenblatt/Moat 3), maar Graham's boekwaarde-eis (score 1) trekt het totaal naar 31 — net onder de KOOP-drempel van 33. Dat deterministische HOLD-oordeel is te verdedigen als "koop niet blind": de lage score op tastbare zekerheid en de betwiste moat-duurzaamheid zijn precies de reden dat het aandeel zo goedkoop is. De voornaamste onzekerheid is of AI-substitutie in de komende kwartalen zichtbaar wordt in organische groei en retentie; de katalysatorkalender (halfjaarcijfers 5 augustus, negenmaandsupdate 4 november) levert daarvoor de eerste testmomenten. Wie instapt doet dat met de wetenschap dat het pessimistische scenario (€58) vrijwel de huidige koers is — het neerwaartse risico op de aannames is beperkt, het opwaartse potentieel groot, maar de bewijslast ligt bij de komende cijfers. Minimale margin of safety: 25%, ruimschoots aanwezig ten opzichte van de kansgewogen fair value van €152.
+- **Eindoordeel** (enum): **HOLD** (totaal 32 < 33, dus geen KOOP ondanks DCF-score 5; totaal ≥ 24 en DCF-score ≠ 1, dus geen PASS)
+- **Samenvatting**: De scorekaart staat op 32 van de 45 punten, één punt onder de KOOP-grens. Ten opzichte van juli zijn twee dingen veranderd. Graham ging van 1 naar 3 door de cascade-leesregel die in augustus is vastgesteld; met die regel had de scorekaart in juli op 33 gestaan, en was het oordeel toen KOOP geweest bij een koers van €57,56. Lynch ging van 3 naar 2, omdat de koers ruim 60% steeg terwijl de winstverwachting gelijk bleef. Het oordeel kantelt naar KOOP bij een koers van circa €73,8 of lager (PEG 1,5, Lynch weer 3), of als de verwachte winstgroei stijgt naar circa 11,5% per jaar bij de huidige koers. Het kantelt naar PASS pas bij een WACC in het basisscenario boven circa 10,2%. De voornaamste onzekerheid is of AI de prijzen en het aantal gebruikers per klant op termijn aantast; daarnaast moet blijken hoe ernstig het cyberincident is. De jaarcijfers van 24 februari 2027 zijn het eerstvolgende harde toetsmoment. Gerechtvaardigde veiligheidsmarge: 25%, wat bij de gewogen fair value van €98,06 een koopniveau van €73,54 geeft.
 
 ---
 
@@ -489,20 +551,21 @@ Scores volgen de deterministische rubrics uit METHODE.md H9; kwantitatieve input
 
 | # | Omschrijving | Kans | Impact | DCF-aanname geraakt | Toelichting |
 |---|---|---|---|---|---|
-| 1 | Generatieve AI commoditiseert juridisch/fiscaal/medisch onderzoek en drukt abonnementsprijzen | MIDDEN | GROOT | omzetgroei fase 1-2, terminal groei | Het kernrisico dat de halvering van de koers verklaart. Generieke LLM's leveren steeds beter "goed genoeg"-onderzoek; als klanten daardoor abonnementen afschalen, raakt dat eerst L&R (16% omzet) en daarna T&A. Tot en met Q1 2026 onzichtbaar in de cijfers (recurring +7%), maar de bewijslast vernieuwt zich elk kwartaal. Het pessimistische scenario (-2% eeuwig) kwantificeert dit; het weegt 30% mee in de kansgewogen fair value. |
-| 2 | AI-native concurrenten (goed gefinancierde legal-tech/tax-tech startups) winnen de volgende productgeneratie | MIDDEN | GROOT | omzetgroei fase 2, terminal groei | Anders dan risico 1 gaat dit niet om substitutie door generieke AI maar om gespecialiseerde nieuwkomers zonder legacy-kosten. WKL's antwoord — productontwikkeling naar 12-13% van omzet — drukt op korte termijn de marge-expansie die in de guidance zit. Duurt de investeringsfase langer dan gepland, dan raakt dat de margeaanname in de projectie. |
-| 3 | USD-verzwakking drukt gerapporteerde resultaten en waardering | HOOG | MIDDEL | FCF-basis (in EUR), geen effect op organische groei | 63% van de omzet is Noord-Amerikaans. Q1 2026 toonde het effect: +4% CC werd -3% gerapporteerd bij €/$ van 1,05 naar 1,17. De guidance hanteert 1,175; verdere dollarzwakte verlaagt de EUR-kasstromen in de DCF vrijwel één-op-één met het NA-aandeel. Structureel risico dat al deels is gematerialiseerd. |
-| 4 | Klantenbestand onder druk: AI verlaagt personeelsbehoefte bij accountants- en advocatenkantoren (seat-erosie) | MIDDEN | MIDDEL | omzetgroei fase 2 | Tweede-orde-effect: ook als kantoren klant blijven, daalt bij per-seat-prijsmodellen de omzet mee met het aantal professionals. WKL migreert deels naar waarde-/modulegebaseerde prijzen, maar het tempo daarvan is niet gepubliceerd. Raakt vooral de jaren 6-10 van de projectie. |
-| 5 | M&A-integratie en goodwill-risico na ~€900 mln acquisities in 2025 | LAAG | MIDDEL | FCF-basis, marge | RASi, Brightflag en Libra moeten de beloofde groei leveren; goodwill staat op €4,8 mld (50% van activa). Het track record (geen impairments, stijgende ROIC) maakt de kans laag, maar een impairment zou het toch al dunne eigen vermogen (€798 mln) raken en het sentiment verder drukken. |
-| 6 | CEO-transitie: eerste strategiewijzigingen onder Caywood vallen tegen of leiden tot vertrek sleutelpersoneel | LAAG | MIDDEL | omzetgroei fase 1, marge | Caywood is een interne opvolger met een sterk track record (Health-divisie) en de CFO blijft — de continuïteit is bewust geborgd. Het risico is vooral dat een nieuwe CEO in een crisissfeer tot een strategische koerswijziging (bijv. veel grotere AI-overname) wordt verleid die kapitaaldiscipline doorbreekt. |
-| 7 | Leverage-stijging beperkt flexibiliteit: nettoschuld/EBITDA 2,0x bij uitgehold eigen vermogen | LAAG | KLEIN | WACC (schuldkosten) | 2,0x is voor dit kasstroomprofiel comfortabel en Q1 2026 toonde alweer 1,9x; herfinanciering is gedekt met nieuwe eurobonds (3,0-3,375%). Alleen in combinatie met een diepe FCF-krimp (risico 1) zou de schuld gaan knellen — dan is de schuld het symptoom, niet de oorzaak. |
-| 8 | Pre-IPO financial engineering | LAAG | KLEIN | geen | Verplicht checkpunt: niet van toepassing en niet geconstateerd. WKL is sinds 1987 genoteerd; er zijn geen pre-IPO-schulden bij gerelateerde partijen, geen IPO-opbrengsten naar insiders en geen dividend-recapitalisatie. Geen correctie op de fair value nodig; het IPO-gecorrigeerde scenario is identiek aan de basis. |
+| 1 | Generatieve AI commoditiseert juridisch/fiscaal/medisch onderzoek en drukt abonnementsprijzen | MIDDEN | GROOT | omzetgroei fase 1-2, terminal groei | Het kernrisico achter de koersval van 2025-2026. Tot en met september 2026 is het niet zichtbaar in de cijfers: de terugkerende omzet groeide 7% organisch en de groei versnelde in het derde kwartaal. Het enige zwakkere punt is Tax & Accounting Noord-Amerika (5% tegen 7%), volgens het bedrijf door print en uitbestede dienstverlening. Het pessimistische scenario (-2% per jaar) weegt 30% mee. |
+| 2 | AI-native concurrenten (goed gefinancierde legal-tech/tax-tech startups) winnen de volgende productgeneratie | MIDDEN | GROOT | omzetgroei fase 2, terminal groei | Gespecialiseerde nieuwkomers zonder oude kostenstructuur. WKL antwoordt met eigen producten (Libra AI Workspace met 17.000 verkochte licenties, partnerschappen met OpenAI, Epic, Suki en Doximity) en met uitgaven aan productontwikkeling van 12-13% van de omzet. Die uitgaven vallen vooral in het vierde kwartaal van 2026 en drukken de kasconversie naar 95-100%. |
+| 3 | USD-verzwakking drukt gerapporteerde resultaten en waardering | HOOG | MIDDEL | FCF-basis (in EUR), geen effect op organische groei | Ruim 60% van omzet en winst komt uit Noord-Amerika. Over negen maanden 2026 kostte valuta 2 procentpunt omzetgroei bij een gemiddelde koers van €/$ 1,16 (2025: 1,12). Elke dollarcent kost circa 4,5 eurocent winst per aandeel. De FCF-guidance is gerekend tegen 1,13; bij de huidige koers valt de vrije kasstroom in euro's lager uit. |
+| 4 | Klantenbestand onder druk: AI verlaagt personeelsbehoefte bij accountants- en advocatenkantoren (minder gebruikers per klant) | MIDDEN | MIDDEL | omzetgroei fase 2 | Ook als kantoren klant blijven, daalt bij prijzen per gebruiker de omzet mee met het aantal professionals. WKL verkoopt AI deels als losse modules (CCH Axcess agentische modules), wat dit kan compenseren. Het tempo van die omschakeling is niet gepubliceerd. Raakt vooral de jaren 6-10 van de projectie. |
+| 5 | Integratie van overnames en goodwill | LAAG | MIDDEL | FCF-basis, marge | Na circa €900 mln aan overnames in 2025 kwamen in 2026 StandardFusion en Marosa (€112 mln) erbij. Volgens de CEO presteren RASi, Brightflag en Libra boven plan. De goodwill (€4,8 mld, de helft van de activa) blijft een aandachtspunt omdat het eigen vermogen dun is (€798 mln ultimo 2025). |
+| 6 | Vrije kasstroom blijft achter bij de winst door hogere investeringen | MIDDEN | MIDDEL | FCF-basis, groei fase 1 | De winst per aandeel groeit in 2026 hoog enkelcijferig, maar de vrije kasstroom is over negen maanden maar 3% hoger en de jaarguidance (€1.300-1.350 mln) ligt rond het niveau van 2025. Blijven de investeringen in AI langer hoog, dan groeit de vrije kasstroom de komende jaren trager dan de 5% in het basisscenario. |
+| 7 | Leverage: nettoschuld/EBITDA 2,0x bij uitgehold eigen vermogen | LAAG | KLEIN | WACC (schuldkosten) | De verhouding is stabiel op 2,0x (30-09-2026). De financieringslasten stijgen naar circa €105 mln (2025: €86 mln) door duurdere nieuwe obligaties (3,625% in juni 2026). De kredietfaciliteit van €600 mln is onbenut en verlengd tot 2031. Alleen in combinatie met een diepe krimp van de kasstroom zou de schuld gaan knellen. |
+| 8 | Cyberincident: mogelijke diefstal van klant- en bedrijfsgegevens | MIDDEN | MIDDEL | marge (eenmalige kosten), groei fase 1 | Op 29-11-2026 meldde WKL een cyberincident. De groep DireWolf claimt 17,92 TB te hebben buitgemaakt, waaronder broncode, contracten en klantprofielen; dat is onbevestigd. Alle systemen werken. Een bevestigd lek bij fiscale of medische klantdata kan leiden tot meldplichten, claims en verlies van vertrouwen, precies waar de waarde van WKL op rust. De koers reageerde nauwelijks (-0,8% op de eerste handelsdag). |
+| 9 | Pre-IPO financial engineering | LAAG | KLEIN | geen | Verplicht checkpunt: niet van toepassing en niet geconstateerd. WKL is sinds 1987 genoteerd; er zijn geen pre-IPO-schulden bij gerelateerde partijen, geen IPO-opbrengsten naar insiders en geen dividend-recapitalisatie. Geen correctie op de fair value nodig. |
 
 ---
 
 ## 9. These invalide bij
 
-Deze these is weerlegd wanneer de organische groei twee kwartalen op rij onder de 3% zakt of de recurring-groei onder de groepsgroei duikt (eerste harde bewijs van AI-churn), wanneer het management de marge- of FCF-guidance verlaagt onder verwijzing naar prijsdruk of klantverlies aan AI-alternatieven, of wanneer een grote klantengroep (bijv. een Big Four-kantoor of grote ziekenhuisketen) publiek overstapt op een AI-native alternatief voor CCH of UpToDate. Omgekeerd vervalt de koopcase op prijs wanneer de koers zonder fundamentele verbetering boven het koopniveau van ~€128 uitstijgt.
+Deze these is weerlegd wanneer de organische groei twee kwartalen op rij onder de 3% zakt of de terugkerende omzet trager groeit dan de groep (eerste harde bewijs dat klanten afhaken door AI), wanneer het management de marge- of kasstroomguidance verlaagt met verwijzing naar prijsdruk of klantverlies aan AI-alternatieven, of wanneer het cyberincident leidt tot bevestigde diefstal van gevoelige klantdata op grote schaal met claims of klantverlies als gevolg. Omgekeerd verdwijnt de veiligheidsmarge als de koers boven de gewogen fair value van circa €98 stijgt zonder dat de groeiverwachting omhoog gaat.
 
 ---
 
@@ -512,13 +575,13 @@ Deze these is weerlegd wanneer de organische groei twee kwartalen op rij onder d
 
 | Factor | SASB-categorie | Risiconiveau (Laag/Midden/Hoog) | Financiële impact | DCF-impact |
 |---|---|---|---|---|
-| Databeveiliging & privacy (klinische en fiscale klantdata) | Customer Privacy / Data Security | Midden | Een materieel datalek in UpToDate- of CCH-omgevingen zou boetes (AVG/HIPAA), klantverlies en reputatieschade geven; preventiekosten zijn structureel stijgend | Marge (hogere security-opex); geen aparte DCF-aftrek |
+| Databeveiliging & privacy (klinische en fiscale klantdata) | Customer Privacy / Data Security | Hoog | Sinds 29-11-2026 onderzoekt WKL een cyberincident; de groep DireWolf claimt 17,92 TB aan gegevens buitgemaakt te hebben, waaronder broncode, contracten en klantprofielen (onbevestigd). Een bevestigd lek kan meldplichten, claims (AVG/HIPAA) en klantverlies opleveren | Marge (eenmalige kosten, hogere beveiligingsuitgaven); groei fase 1 bij klantverlies; geen aparte DCF-aftrek zolang de omvang onbekend is |
 | Betrouwbaarheid en aansprakelijkheid van (AI-)content | Product Quality & Safety | Midden | Foutieve klinische of fiscale AI-adviezen kunnen tot claims en vertrouwensverlies leiden; tegelijk is gevalideerde content juist WKL's verkoopargument | Terminal groei (vertrouwen = moat); opwaarts én neerwaarts |
 | Talentbehoud (redacteuren, domein-experts, AI-engineers) | Employee Engagement | Midden | De AI-transitie vergt schaars talent; verloop onder domeinexperts zou de contentkwaliteit — de kern van de moat — uithollen | Marge (loonkosten), fase-2-groei |
 | CO2-voetafdruk | GHG Emissions | Laag | Asset-light dienstenmodel met beperkte directe emissies; geen materiële transitiekosten | Geen |
 
-- **Eindoordeel ESG** (enum): **LAAG RISICO**
-- **Toelichting**: De materiële ESG-factoren van WKL zijn de klassieke risico's van een informatiebedrijf — data, contentintegriteit en mensen — en geen daarvan wijkt negatief af van de sector; de milieu-voetafdruk is verwaarloosbaar. De AI-ethiek-dimensie verdient monitoring omdat WKL's waardepropositie juist op gevalideerde, aansprakelijkheidsbestendige informatie rust: één groot incident met AI-gegenereerde fouten in klinische of fiscale producten zou onevenredig schadelijk zijn. Een gedetailleerde beoordeling van het duurzaamheidsverslag viel buiten de geopende bronnen van deze run.
+- **Eindoordeel ESG** (enum): **GEMIDDELD RISICO** (was LAAG RISICO; verhoogd vanwege het cyberincident, tot de omvang bekend is)
+- **Toelichting**: De materiële ESG-factoren van WKL zijn de klassieke risico's van een informatiebedrijf — data, contentintegriteit en mensen — en geen daarvan wijkt negatief af van de sector; de milieu-voetafdruk is verwaarloosbaar. De AI-ethiek-dimensie verdient monitoring omdat WKL's waardepropositie juist op gevalideerde, aansprakelijkheidsbestendige informatie rust: één groot incident met AI-gegenereerde fouten in klinische of fiscale producten zou onevenredig schadelijk zijn. Een gedetailleerde beoordeling van het duurzaamheidsverslag viel buiten de geopende bronnen van deze run. Update december 2026: het cyberincident maakt de factor databeveiliging van een theoretisch naar een actueel risico. Het bedrijf meldt dat alle systemen werken en dat het getroffen klanten zelf benadert; het heeft geen schadebedrag genoemd. Het eindoordeel gaat terug naar LAAG RISICO als het onderzoek uitwijst dat er geen gevoelige klantdata is buitgemaakt.
 
 ---
 
@@ -526,135 +589,159 @@ Deze these is weerlegd wanneer de organische groei twee kwartalen op rij onder d
 
 | Datum ca. | Omschrijving | Richting | Impact |
 |---|---|---|---|
-| 2026-07 | Doorlopende wekelijkse buyback-executie (tranche ~€80 mln t/m 3 aug; totaal 2026 tot €500 mln) | POSITIEF | KLEIN |
-| 2026-08 | Halfjaarcijfers 2026 (5 augustus): eerste volledige cijferset onder CEO Caywood; markt zoekt naar AI-churn-signalen in recurring-groei | BINAIR | GROOT |
-| 2026-09 | Ex-dividend interimdividend 2026 (1 september, ~€1,01) | POSITIEF | KLEIN |
-| 2026-11 | Negenmaands trading update (4 november): herbevestiging of bijstelling guidance 2026 | BINAIR | MIDDEL |
-| 2026-Q4 | Peers-cijfers RELX/Thomson Reuters als sector-sentimentkatalysator (AI-impact wel/niet zichtbaar bij concurrenten) | NEUTRAAL | MIDDEL |
-| 2027-02 | FY2026-cijfers + guidance 2027 (24 februari): test van de margedoelstelling ~28% en dividendverhoging | BINAIR | GROOT |
-| 2027-H1 | Aankondiging buyback-programma 2027 — omvang is signaal van managementvertrouwen bij deze koers | POSITIEF | MIDDEL |
-| doorlopend | AI-productlanceringen en -partnerships van WKL (monetisatie van eigen AI in CCH/UpToDate) versus doorbraken van AI-native concurrenten | BINAIR | GROOT |
+| 2026-12 | Nadere informatie over het cyberincident: welke producten, welke soort gegevens en hoeveel klanten | BINAIR | MIDDEL |
+| 2026-12-28 | Einde mandaat aandeleninkoop 2026: hoeveel van het programma van €500 mln is uitgevoerd (€275,6 mln op 2 december) | NEUTRAAL | KLEIN |
+| 2027-01 | Start mandaat aandeleninkoop 2027, tot €75 mln (4 januari tot 22 februari) | POSITIEF | KLEIN |
+| 2027-02-24 | Jaarcijfers 2026, guidance 2027, omvang aandeleninkoop 2027 en slotdividend: eerste volle jaar onder CEO Caywood en eerste blik op het effect van de verhoogde AI-uitgaven op marge en kasstroom | BINAIR | GROOT |
+| 2027-03-10 | Jaarverslag 2026 met remuneratierapport, SBC en mogelijk een verantwoording over het cyberincident | NEUTRAAL | KLEIN |
+| 2027-05-05 | Handelsupdate eerste kwartaal 2027 | BINAIR | MIDDEL |
+| 2027-05-24 | Ex-dividend slotdividend 2026 (betaling 16 juni) | POSITIEF | KLEIN |
+| doorlopend | Verdienen aan eigen AI (UpToDate Expert AI, CCH Axcess-modules, Libra) tegenover doorbraken van AI-native concurrenten | BINAIR | GROOT |
 
-De halfjaarcijfers van 5 augustus 2026 zijn de belangrijkste korte-termijnkatalysator: bij aanhoudende organische groei van ~5-6% en herbevestigde guidance ontbreekt het disruptiebewijs opnieuw en is de kans op herwaardering reëel; bij een groeivertraging krijgt het pessimistische scenario juist gewicht. Beide uitkomsten raken de DCF-groeiaannames direct.
+De jaarcijfers van 24 februari 2027 zijn de belangrijkste katalysator. Twee dingen tellen dan: of de organische groei op 6% blijft nu de AI-producten breed zijn uitgerold, en of de vrije kasstroom weer gaat groeien na een vlak 2026. Blijft de kasstroom achter, dan raakt dat direct de groeiaanname van 5% in het basisscenario.
 
 ---
 
 ## 12. Fair value — kwantitatief (DCF)
 
+### DCF-invoeren
+
+```
+Basis            fcf=1414 shares=222.4 net_cash=-4070 gross_debt=5548 revenue=6106
+                 koers=93.30 ipo_jaar=1987
+WACC             rf=3.30 erp=4.62 beta=0.82 crp=0 size_premium=0
+                 cost_of_debt_pretax=3.625 tax_rate=24.0
+Pessimistisch    g1=-2.0 g2=-2.0 gt=0.0 wacc_adj=2.0 kans=30
+Basis            g1=5.0 g2=3.5 gt=2.25 wacc_adj=1.0 kans=50
+Optimistisch     g1=7.5 g2=5.0 gt=2.5 wacc_adj=0.5 kans=20
+EPV              norm_ebit_margin=24.4 maintenance_capex=299 da=320
+                 norm_ebitda_margin=—
+Multiples        pe=17.21 pb=26.4 p_fcf=15.08 peg=1.90
+Rendement        roic=18.2 earnings_yield=6.91 roc_greenblatt=18.2
+Kwalitatief      moat_oordeel=NARROW moat_categorieen_sterk=2
+                 management_oordeel=STERK
+                 capital_allocation=GOED insider_alignment_pct=0.25
+                 roic_wacc_spread_5j_plus=true structureel_dividend=true debt_equity=6.95
+Eenheid          bedragen in EUR mln; percentages als getal (3.05 = 3,05%)
+```
+
+Rekenconventies (zelfde als versie 2.0): fase 1 jaar 1-5, fase 2 jaar 6-10; kasstromen verdisconteerd halverwege het jaar (t − 0,5); eindwaarde volgens Gordon op jaar 10, verdisconteerd met (1+WACC)^10; scenario-WACC = componenten-WACC afgerond op 6,17 plus wacc_adj. Nettoschuld per 30-09-2026; aandelen uitstaand per 30-09-2026. debt_equity = bruto schuld 5.548 / eigen vermogen 798 (ultimo 2025). norm_ebitda_margin niet ingevuld: de EPV is op EBIT-basis berekend.
+
 ### WACC-componenten
-- **Risicovrije rente %**: 3,03
-- **Bron risicovrije rente**: Nederlandse 10-jaars staatsobligatie, 02-07-2026 (Trading Economics); kasstromen zijn in EUR gemodelleerd, NL-Bund-spread verwaarloosbaar
-- **Type**: nominal, spot
-- **ERP (equity risk premium) %**: 4,23
-- **Bron ERP**: Damodaran implied ERP per 01-01-2026 (datacurrent.html; meest recente geverifieerde stand — juli-update niet beschikbaar in deze run)
+- **Risicovrije rente %**: 3,30
+- **Bron risicovrije rente**: Nederlandse 10-jaars staatsobligatie, 08-12-2026 (Trading Economics); kasstromen zijn in EUR gemodelleerd
+- **Type**: nominal, spot (het 10-jaarsgemiddelde ligt lager, maar de huidige rente wijkt minder dan 150 basispunten af van het niveau van de afgelopen jaren; geen normalisatie toegepast)
+- **ERP (equity risk premium) %**: 4,62
+- **Bron ERP**: Damodaran implied ERP per 01-12-2026 (homepage, "Trailing 12 month, with adjusted payout"); in versie 2.0 4,23% per 01-01-2026
 - **Beta (adjusted)**: 0,82
-- **Bron beta**: Damodaran betaEurope.xls (jan 2026), industrie "Information Services": levered beta 0,82 (unlevered cash-corrected 0,44). De eigen 5-jaars regressiebeta (0,15 per StockAnalysis) is door de idiosyncratische crash onbruikbaar en bewust NIET gebruikt.
-- **Type beta**: bottom-up (sector-beta; eigen regressie verworpen)
+- **Bron beta**: Damodaran betaEurope.xls (jan 2026), industrie "Information Services": levered beta 0,82. De eigen 5-jaars regressiebeta (0,18 volgens StockAnalysis, oktober 2026) meet door de bedrijfsspecifieke koersval vooral iets anders dan marktrisico en is NIET gebruikt.
+- **Type beta**: bottom-up (sectorbeta; eigen regressie verworpen)
 - **Country risk premium %**: 0 (Nederland)
-- **Size premium %**: 0 (large cap, €12,9 mld)
-- **Cost of equity %**: 6,50
-- **Schuldkosten na belasting %**: 2,44 (pre-tax 3,2% conform recente eurobond-coupons; benchmark tax 23,6%)
-- **E/V gewicht %**: 72,21
-- **D/V gewicht %**: 27,79 (bruto schuld €4.972 mln tegen marktkap €12.922 mln)
-- **WACC %**: 5,37 (componenten-uitkomst)
-- **Sector WACC % (referentie)**: ~7-8 (Damodaran-gebaseerde sectorreferenties voor information services)
+- **Size premium %**: 0 (large cap, €20,8 mld)
+- **Cost of equity %**: 7,09
+- **Schuldkosten na belasting %**: 2,76 (vóór belasting 3,625%, de coupon van de obligatie van juni 2026; belasting 24,0%, midden van de guidance 23,5-24,5%)
+- **E/V gewicht %**: 78,90
+- **D/V gewicht %**: 21,10 (bruto schuld €5.548 mln tegen marktkap €20.750 mln)
+- **WACC %**: 6,17 (componenten-uitkomst)
+- **Sector WACC % (referentie)**: ~7-8 (Damodaran-gebaseerde sectorreferenties voor information services); KBC Securities rekent sinds augustus 2026 met 8,0%
 - **Illiquiditeitskorting %**: null (AEX-hoofdfonds, zeer liquide)
 
-**Belangrijke keuze:** de componenten-WACC van 5,37% ligt onder de sectorreferentie en voelt te licht voor een aandeel waarvan de markt de terminale kasstromen openlijk betwist. Daarom hanteren alle scenario's een expliciete risico-opslag bovenop de componenten-WACC: basis +1,0pp → **6,37%**, pessimistisch +2,0pp → 7,37%, optimistisch +0,5pp → 5,87%. Dit is conservatief gedocumenteerd in plaats van verstopt in de beta.
+**Belangrijke keuze (ongewijzigd t.o.v. versie 2.0):** de componenten-WACC van 6,17% ligt onder de sectorreferentie. Alle scenario's krijgen daarom een expliciete opslag: basis +1,0 → **7,17%**, pessimistisch +2,0 → 8,17%, optimistisch +0,5 → 6,67%. Dat de basis-WACC nu 7,17% is in plaats van 6,37%, komt vooral door de hogere rente (+0,27 procentpunt) en de hogere ERP (+0,39 × beta 0,82 = +0,32 op de kosten van eigen vermogen), en verder door duurdere nieuwe schuld (3,625% in plaats van 3,2%) en een kleiner schuldgewicht door de hogere koers.
 
 ### DCF model-specs
 - **Model type**: 2-fase (5 + 5 jaar) + Gordon growth terminal
-- **FCF-definitie**: FCFF (free cash flow to firm), verdisconteerd tegen WACC; nettoschuld afgetrokken voor equity value
-- **Basis FCF**: 1.414 (= adjusted FCF 2025 van 1.348 + netto financieringslasten na belasting van 66; daarmee omgerekend van equity- naar firm-basis)
-- **Basis FCF na SBC**: — (SBC niet apart beschikbaar uit geopende bronnen; zie sectie 13 — verwatering wordt feitelijk geneutraliseerd door buybacks, maar een expliciete aftrek was niet construeerbaar)
-- **FCF-type**: adjusted (gerapporteerde adjusted FCF als basis; 2025 is géén piekjaar — de reeks groeit al tien jaar vrijwel monotoon, cycliciteitscheck negatief: WKL is met 83% recurring omzet niet-cyclisch)
+- **FCF-definitie**: FCFF (vrije kasstroom voor de hele onderneming), verdisconteerd tegen de WACC; nettoschuld afgetrokken voor de waarde van het eigen vermogen
+- **Basis FCF**: 1.414 (aangepaste FCF 2025 van 1.348 plus netto financieringslasten na belasting van 66). Ongewijzigd t.o.v. versie 2.0. Ter controle: de FCFF over de laatste twaalf maanden t/m H1 2026 is circa 1.455 (1.376 + 104 × 0,76) en het midden van de jaarguidance 2026 plus financieringslasten na belasting circa 1.405 (1.325 + 105 × 0,76). De basis ligt tussen beide.
+- **Basis FCF na SBC**: — (SBC niet apart beschikbaar uit geopende bronnen)
+- **FCF-type**: adjusted (WKL is met 85% terugkerende omzet niet cyclisch; 2025 is geen piekjaar)
 - **Groei fase 1 %** (jaar 1-5): 5,0 (basis)
 - **Groei fase 2 %** (jaar 6-10): 3,5 (basis)
 - **Terminal groei %**: 2,25 (basis)
 - **Terminal methode**: Gordon growth
-- **Exit multiple gebruikt**: 12x EV/EBITDA als cross-check (onder het huidige peer-mediaan-niveau: RELX ~15,7, SS&C ~12,3, Clarivate ~6,2)
-- **Bron exit multiple**: peer-multiples per juni/juli 2026 (StockAnalysis, AGGREGATOR)
-- **Terminal value Gordon growth**: 53.194 (TV in jaar 10, basis: FCFF jaar 10 ≈ 2.143 × 1,0225 / (6,37% − 2,25%); PV ≈ 28.700)
-- **Terminal value exit multiple**: ~36.700 (12 × terminale EBITDA-benadering ≈ 3.062, met EBITDA ≈ FCF/0,70 en FCFF jaar 10 ≈ 2.143) — ca. 31% lager dan Gordon growth; het verschil illustreert dat de Gordon-terminal een herstel van vertrouwen veronderstelt, de exit multiple het huidige gedeprecieerde sentiment bevriest. Op exit-multiple-basis zou de fair value ~€131 zijn in plaats van €170.
-- **Terminal value % van totaal**: 68,3 (basis; < 75%-drempel)
-- **Terminal implied EV/EBITDA**: 17,4 (basis; onder de 20x-heroverwegingsdrempel maar aan de hoge kant — bij het optimistische scenario 21,3, wat tot terughoudendheid over dat scenario maant)
-- **Terminal groei consistentie**: 2,25% terminale groei vereist bij een terminale ROIC van conservatief 12% een herinvesteringsvoet van ~19% van NOPAT — ruimschoots haalbaar voor een bedrijf dat nu ~18% capex+productontwikkeling van de operationele kasstroom herinvesteert. Consistent met nominale BBP-groei van de ontwikkelde wereld (2-3,5%); geen agressieve aanname.
+- **Exit multiple gebruikt**: 12x EV/EBITDA als kruiscontrole
+- **Bron exit multiple**: peer-multiples juni/juli 2026 (StockAnalysis, AGGREGATOR; niet ververst)
+- **Terminal value Gordon growth**: 44.545 (FCFF jaar 10 = 2.143 × 1,0225 / (7,17% − 2,25%)); contante waarde 22.288
+- **Terminal value exit multiple**: 36.744 (12 × 3.062, met EBITDA jaar 10 benaderd als FCFF / 0,70), 17,5% lager dan Gordon; fair value op exit-multiple-basis €122,1
+- **Terminal value % van totaal**: 63,4 (basis; onder de drempel van 75%)
+- **Terminal implied EV/EBITDA**: 14,5 (basis); optimistisch 17,2; pessimistisch 8,6
+- **Terminal groei consistentie**: 2,25% eindgroei vereist bij een ROIC van voorzichtig 12% een herinvestering van circa 19% van de NOPAT. WKL herinvesteert nu meer dan dat (investeringen 5-6% van de omzet plus productontwikkeling 12-13%). Past bij nominale BBP-groei in de ontwikkelde wereld (2-3,5%).
 - **Mid-year convention**: true
-- **Aandelen uitstaand (mln)**: 224,5 (31-03-2026)
-- **Nettoschuld huidig**: 3.788 (31-03-2026)
+- **Aandelen uitstaand (mln)**: 222,4 (30-09-2026)
+- **Nettoschuld huidig**: 4.070 (30-09-2026)
 
 ### DCF-toelichting
-De DCF werkt met FCFF: de gerapporteerde adjusted FCF (€1.348 mln, een equity-maatstaf na rente) is verhoogd met €66 mln netto financieringslasten na belasting om op firm-niveau te komen, en wordt verdisconteerd tegen de scenario-WACC met mid-year convention; daarna gaat de actuele nettoschuld (€3.788 mln per maart 2026) eraf en wordt gedeeld door 224,5 mln aandelen. De basisgroei van 5% (fase 1) ligt bewust ónder de historische FCF-CAGR van 7,6% en onder de consensus-EPS-groei van 9%, omdat de AI-onzekerheid een korting op extrapolatie rechtvaardigt; fase 2 (3,5%) en terminal (2,25%) bouwen verder af. De terminal value is 68% van de totale waarde — binnen de norm, maar het bevestigt dat deze case over de lange termijn gaat. De impliciete terminale EV/EBITDA van 17,4x is aan de bovenkant van redelijk; de exit-multiple-crosscheck op 12x levert een fair value rond €131 op — nog altijd ruim 125% boven de koers. De belangrijkste keuze is niet de groei maar de WACC-opslag: zonder de +1,0pp zou de basis-fair-value nog fors hoger liggen.
+De DCF rekent met de vrije kasstroom voor de hele onderneming: de aangepaste vrije kasstroom van 2025 (€1.348 mln, na rente) plus €66 mln rente na belasting geeft €1.414 mln. Die basis is niet aangepast, omdat 2026 volgens de guidance een vlak kasstroomjaar wordt en de waarde over de laatste twaalf maanden (circa €1.455 mln) en het midden van de guidance (circa €1.405 mln) er dicht omheen liggen. De groeiaannames zijn ook niet veranderd: 5% in fase 1, onder de historische 7,6% en de verwachte winstgroei van 9%, omdat AI een korting op doortrekken rechtvaardigt. Wat wel veranderde is de disconteringsvoet: 7,17% in plaats van 6,37%, door de hogere rente en ERP. Daardoor daalde de basiswaarde van €170 naar €139,67. De eindwaarde is 63% van het totaal en de impliciete EV/EBITDA aan het eind 14,5 keer, beide binnen de norm. De kruiscontrole met 12 keer EBITDA geeft €122,1. De kasbelasting is gecontroleerd (H1 2026) en vraagt geen correctie.
 
 ### 5-jaars projectie (basisscenario)
 
 | Jaar | Omzet | Omzetgroei % | Adj. EBIT | EBIT-marge % | NOPAT | Capex | ΔNWC | SBC | FCFF |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026 | 6.401 | 4,5 | 1.779 | 27,8 | 1.359 | 333 | — | — | 1.485 |
-| 2027 | 6.689 | 4,5 | 1.880 | 28,1 | 1.436 | 348 | — | — | 1.559 |
-| 2028 | 6.990 | 4,5 | 1.985 | 28,4 | 1.517 | 363 | — | — | 1.637 |
-| 2029 | 7.304 | 4,5 | 2.096 | 28,7 | 1.602 | 380 | — | — | 1.719 |
-| 2030 | 7.633 | 4,5 | 2.214 | 29,0 | 1.691 | 397 | — | — | 1.805 |
+| 2026 | 6.248 | 2,0 | 1.749 | 28,0 | 1.329 | 344 | — | — | 1.485 |
+| 2027 | 6.529 | 4,5 | 1.848 | 28,3 | 1.404 | 339 | — | — | 1.559 |
+| 2028 | 6.822 | 4,5 | 1.951 | 28,6 | 1.483 | 355 | — | — | 1.637 |
+| 2029 | 7.129 | 4,5 | 2.060 | 28,9 | 1.566 | 371 | — | — | 1.719 |
+| 2030 | 7.450 | 4,5 | 2.175 | 29,2 | 1.653 | 387 | — | — | 1.805 |
 
-Aannames: omzetgroei 4,5% (consensus 4,4% afgerond, onder organische trend van 6% vanwege print-krimp en FX-neutraliteit), margepad naar 29% conform guidance-richting (2026: ~28,0%), belasting 23,6%, capex 5,2% van omzet, FCFF groeit met het scenario-groeipad van 5%. ΔNWC is structureel licht negatief (vooruitbetaalde abonnementen — cash-genererend) maar niet apart gekwantificeerd uit de bronnen; SBC idem (sectie 13).
+Aannames: omzet 2026 +2% gerapporteerd (de groei over negen maanden, inclusief valuta en de verkoop van FRR), daarna 4,5% (consensus omzetgroei 4,61%); marge 2026 28,0% volgens guidance, daarna +0,3 procentpunt per jaar; belasting 24,0%; capex 5,5% van de omzet in 2026 (guidance 5-6%) en daarna 5,2%. De FCFF-kolom volgt het groeipad van het scenario (5% per jaar op 1.414) en is niet uit de andere kolommen afgeleid; ΔNWC en SBC staan niet in de bronnen. Let op: de FCFF voor 2026 (1.485) ligt boven wat de guidance aangeeft (circa 1.405); 2026 loopt dus een jaar achter op het pad, wat in de waardering circa €8,50 per aandeel scheelt (basiswaarde €131,19 als het hele pad vanaf de guidance van 2026 start).
 
 ### Scenarios
 
 | Scenario | FCF-groei % (fase 1 / fase 2 / terminal) | WACC % | Fair value | Upside % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | -2,0 / -2,0 / 0,0 | 7,37 | 58 | 0,8 | 30 |
-| Basis | 5,0 / 3,5 / 2,25 | 6,37 | 170 | 195,3 | 50 |
-| Optimistisch | 7,5 / 5,0 / 2,5 | 5,87 | 250 | 334,3 | 20 |
+| Pessimistisch | -2,0 / -2,0 / 0,0 | 8,17 | 50,67 | -45,7 | 30 |
+| Basis | 5,0 / 3,5 / 2,25 | 7,17 | 139,67 | 49,7 | 50 |
+| Optimistisch | 7,5 / 5,0 / 2,5 | 6,67 | 198,00 | 112,2 | 20 |
 
-Scenariologica: het pessimistische scenario ís het AI-disruptiescenario — tien jaar FCF-krimp van 2% per jaar, nul terminale groei en een verhoogde WACC; dat het dan nog steeds op €58 uitkomt (de huidige koers) laat zien hoeveel slecht nieuws al is ingeprijsd. De kans van 30% op dit scenario is bewust hoog gezet: de markt is niet gek, en het staartrisico verdient serieus gewicht. Het optimistische scenario veronderstelt dat WKL AI juist monetariseert (premium-AI-modules bovenop bestaande abonnementen) en de historische groei hervat.
+Scenariologica en kansen zijn ongewijzigd t.o.v. versie 2.0. Het pessimistische scenario is het AI-ontwrichtingsscenario: tien jaar lang 2% krimp van de vrije kasstroom en geen eindgroei. In juli lag dat scenario op de koers; nu ligt het 46% eronder. De markt prijst het dus niet meer volledig in. De kans van 30% is bewust boven de standaard 25% gehouden: drie kwartalen zonder zichtbare AI-schade bewijzen nog niets over de jaren 6-10, en het cyberincident is nog niet opgehelderd.
 
-- **Kansgewogen fair value**: 152 (0,30 × 58 + 0,50 × 170 + 0,20 × 250)
+- **Kansgewogen fair value**: 124,64 (0,30 × 50,67 + 0,50 × 139,67 + 0,20 × 198,00)
 
 ### Reverse DCF
-- **Impliciete groei %**: -2 (constante FCF-groei over 10 jaar én terminal, WACC 6,37%, mid-year: de koers van €57,56 impliceert blijvende jaarlijkse krimp van circa 2%)
+- **Impliciete groei %**: 1,3 (constante groei van de vrije kasstroom over tien jaar én in de eindwaarde, WACC 7,17%, kasstromen halverwege het jaar)
 - **Historische FCF CAGR %**: 7,6 (2015-2025)
-- **Consensus groei % (analisten)**: 4,4 (omzet, 3 jaar) / 9,0 (EPS, 3 jaar) — StockAnalysis
-- **Interpretatie**: Het contrast kan bijna niet groter: een bedrijf dat tien jaar lang zijn vrije kasstroom met gemiddeld 7,6% per jaar liet groeien, waarvan analisten 9% winstgroei verwachten en dat zijn eigen guidance in mei 2026 herbevestigde, wordt geprijsd alsof het voor altijd 2% per jaar gaat krimpen. Dat is geen genuanceerde afwaardering, dat is een disruptie-verdict. De reverse DCF maakt de belegging daarmee overzichtelijk: wie gelooft dat WKL zelfs maar stabiel blijft (0% groei), heeft bij deze koers circa 45% opwaarts potentieel (fair value ~€83 bij WACC 6,4%); pas wie structurele krimp verwacht, vindt de huidige prijs correct. De vraag is niet of de aannames optimistisch genoeg zijn, maar of het pessimisme van de markt terecht is.
+- **Consensus groei % (analisten)**: 4,61 (omzet, 3 jaar) / 9,08 (winst per aandeel, 3 jaar) — StockAnalysis, oktober 2026
+- **Interpretatie**: In juli prijsde de markt een eeuwige krimp van 2% per jaar in; nu een eeuwige groei van 1,3%. Dat is nog steeds ruim onder de historische kasstroomgroei van 7,6% en de verwachte winstgroei van 9%, maar het disruptieoordeel is verdwenen. Bij nul groei is het aandeel €71,9 waard; de koers van €93,30 vraagt dus een beetje groei, niet veel. Wie gelooft dat WKL ook maar de helft van zijn historische groei vasthoudt, vindt het aandeel nog altijd ondergewaardeerd. Het verschil met juli is dat je nu betaalt voor een gematigd optimistisch verhaal in plaats van voor een somber verhaal dat niet uitkwam.
 
 ### EPV (Bruce Greenwald)
-- **Genormaliseerde EBIT-marge %**: 24,4 (mediaan adjusted operating margin 2015-2025 — bewust lager dan de actuele 27,5% om niet op piekmarges te kapitaliseren)
-- **Genormaliseerde NOPAT**: 1.142 (6.125 × 24,4% × (1 − 23,6%))
-- **Maintenance capex**: 303 (gerapporteerde capex 2025; benadering — D&A ex acquisitie-amortisatie ligt in dezelfde orde: adj. EBITDA 2.007 − adj. EBIT 1.687 = 320)
-- **Adjusted earnings power**: 1.142 (maintenance capex ≈ D&A, vallen tegen elkaar weg)
-- **EPV per aandeel**: 63 (1.142 / 6,37% = 17.928; minus nettoschuld 3.788 = 14.140; / 224,5 mln aandelen). Bij de niet-opgeslagen componenten-WACC van 5,37% zou de EPV €78 zijn; de conservatieve variant is aangehouden.
-- **Groeipremie %**: -9 (koers 57,56 t.o.v. EPV 63: de koers ligt ónder de no-growth-waarde — de markt betaalt momenteel minder dan de waarde van de huidige verdiencapaciteit zonder enige groei, en prijst dus effectief krimp in; consistent met de reverse DCF)
+- **Genormaliseerde EBIT-marge %**: 24,4 (mediaan aangepaste operationele marge 2015-2025; bewust onder de huidige 28%)
+- **Genormaliseerde NOPAT**: 1.132 (omzet laatste twaalf maanden 6.106 × 24,4% × (1 − 24,0%))
+- **Maintenance capex**: 299 (capex laatste twaalf maanden; D&A exclusief afschrijving op overnames ligt in dezelfde orde: 320 in 2025). Onderhoudsinvesteringen en afschrijvingen vallen tegen elkaar weg.
+- **Adjusted earnings power**: 1.132
+- **EPV per aandeel**: 52,71 (1.132 / 7,17% = 15.792; min nettoschuld 4.070 = 11.722; gedeeld door 222,4 mln aandelen). Bij de componenten-WACC van 6,17% zou de EPV €64,16 zijn.
+- **Groeipremie %**: 77,0 (koers 93,30 t.o.v. EPV 52,71). In juli lag de koers 9% onder de EPV; nu betaalt de markt duidelijk voor groei. De DCF-basiswaarde ligt 165% boven de EPV.
 
 ### Andere methoden
-- **DDM uitgevoerd?**: false — het dividend (payout ~48%) vangt maar de helft van de kasstroom; FCF-methoden zijn superieur. Ter indicatie: het huidige dividendrendement van 4,4% plus zelfs maar 3% dividendgroei impliceert al een verwacht rendement boven de cost of equity.
-- **SOTP uitgevoerd?**: false — WKL is een geïntegreerd bedrijf met gedeelde technologie en klantoverlap, geen conglomeraat; een sum-of-the-parts zou schijnprecisie geven. Wel noemenswaardig: tegen RELX-multiples zouden T&A en FCC alleen al meer waard zijn dan de hele huidige EV.
+- **DDM uitgevoerd?**: false — het dividend (payout ~48%) vangt maar de helft van de kasstroom; FCF-methoden zijn geschikter.
+- **SOTP uitgevoerd?**: false — WKL is een geïntegreerd bedrijf met gedeelde technologie en klantoverlap, geen conglomeraat.
+- **Multiples**: 12 × aangepaste EBITDA 2025 (2.007) = 24.084; min nettoschuld 4.070 = 20.014; per aandeel €89,99. Ter vergelijking: het gemiddelde koersdoel van analisten was €91,22 (16 analisten, oktober 2026).
 
 ### Synthese fair value
-- **Bandbreedte laag**: 58
-- **Bandbreedte centraal**: 170
-- **Bandbreedte hoog**: 250
+- **Bandbreedte laag**: 50,67
+- **Bandbreedte centraal**: 98,06
+- **Bandbreedte hoog**: 198,00
 - **Methode-gewichten**:
-  - DCF %: 60
-  - EPV %: 20
-  - Multiples %: 20
+  - DCF %: 35
+  - EPV %: 25
+  - Multiples %: 40
 - **Margin of safety vereist %**: 25
-- **Koopniveau**: 128 (fair value basis 170 × (1 − 0,25))
-- **Synthese-toelichting**: De drie invalshoeken vertellen een consistent verhaal met verschillende volumes. De EPV (€63) zegt: zelfs zonder één cent groei is het bedrijf meer waard dan de koers — de groeipremie is negatief, wat bij een bedrijf met tien jaar 7,6% FCF-groei hoogst ongebruikelijk is. De relatieve waardering zegt: tegen 12x de huidige adjusted EBITDA (onder peer-mediaan) hoort hier ~€90, tegen RELX' 15,7x ~€123 — zelfs conservatieve peer-multiples rechtvaardigen de huidige prijs niet. De DCF (€170 basis, €152 kansgewogen) zegt: bij gematigde aannames is de upside een veelvoud. De vereiste margin of safety van 25% — passend bij de betwiste moat-duurzaamheid en de AI-staartrisico's — geeft een koopniveau van €128, ruim boven de huidige koers van €57,56. De waardering is hier niet het discussiepunt; het vertrouwen in de terminale kasstromen is dat wel. Vandaar dat het scorekaart-oordeel (HOLD) strenger is dan de waarderingsconclusie suggereert.
+- **Koopniveau**: 73,54 (gewogen fair value 98,06 × (1 − 0,25))
+- **Synthese-toelichting**: De basis-DCF (€139,67) ligt 55% boven de waardering op 12 keer EBITDA (€89,99) en 53% boven het gemiddelde koersdoel van analisten (€91,22). Volgens de werkwijze die na de TMUS-analyse is vastgesteld, laat ik bij zo'n afstand de multiples zwaarder wegen: DCF 35%, multiples 40%, EPV 25% (in versie 2.0: 60/20/20, zonder gewogen middenwaarde). De multiples bevatten het rendement dat de markt werkelijk eist; de beta en ERP in de DCF missen dat deels. De gewogen fair value is €98,06, 5% boven de koers. Met een veiligheidsmarge van 25%, passend bij de omstreden duurzaamheid van de moat, ligt het koopniveau op €73,54. Dat komt vrijwel overeen met de koers waarbij de scorekaart naar KOOP kantelt (€73,8).
 
 ### Gevoeligheid (DCF)
-- **FCF-groei ↔ WACC matrix** (fair value in EUR per aandeel; groei = constante 10-jaarsgroei, terminal 2,0% behalve bij negatieve groeirijen waar terminal = groeivoet; basis-FCFF 1.414, nettoschuld 3.788, 224,5 mln aandelen, mid-year):
-  - WACC range: [5,4%, 5,9%, 6,4%, 6,9%, 7,4%, 7,9%]
+- **FCF-groei ↔ WACC matrix** (fair value in EUR per aandeel; groei = constante groei over tien jaar, eindgroei 2,0% behalve bij de rijen 0% en -2%, waar eindgroei gelijk is aan de groeivoet; basis-FCFF 1.414, nettoschuld 4.070, 222,4 mln aandelen, kasstromen halverwege het jaar):
+  - WACC range: [6,17%, 6,67%, 7,17%, 7,67%, 8,17%, 8,67%]
   - Groei range: [-2%, 0%, 2%, 4%, 6%]
   - Matrix:
 
-| Groei ↓ / WACC → | 5,4% | 5,9% | 6,4% | 6,9% | 7,4% | 7,9% |
+| Groei ↓ / WACC → | 6,17% | 6,67% | 7,17% | 7,67% | 8,17% | 8,67% |
 |---|---|---|---|---|---|---|
-| -2% | 68 | 62 | 58 | 54 | 50 | 47 |
-| 0% | 101 | 91 | 83 | 76 | 70 | 64 |
-| +2% | 173 | 149 | 131 | 116 | 104 | 94 |
-| +4% | 209 | 179 | 157 | 139 | 124 | 112 |
-| +6% | 250 | 215 | 187 | 166 | 148 | 134 |
+| -2% | 59 | 55 | 51 | 48 | 45 | 42 |
+| 0% | 86 | 79 | 72 | 66 | 61 | 57 |
+| +2% | 139 | 122 | 109 | 98 | 89 | 81 |
+| +4% | 167 | 147 | 131 | 117 | 106 | 97 |
+| +6% | 200 | 176 | 156 | 140 | 127 | 115 |
 
-De matrix maakt het asymmetrische profiel zichtbaar: de huidige koers (€57,56) correspondeert met de meest sombere hoek (blijvende krimp bij verhoogde WACC), terwijl elke niet-negatieve groeiaanname bij elke redelijke WACC een fair value van €64 of (veel) hoger geeft.
+De koers van €93,30 hoort in deze matrix bij 2% groei en een WACC van circa 7,9%; bij 0% groei zou de WACC onder 5,8% moeten liggen. In juli hoorde de koers bij de somberste hoek (krimp en hoge WACC). Het risicoprofiel is daarmee minder scheef dan in juli: er is minder ruimte naar boven, en bij aanhoudende krimp is er ook weer ruimte naar beneden.
 
 ---
 
@@ -681,6 +768,8 @@ De matrix maakt het asymmetrische profiel zichtbaar: de huidige koers (€57,56)
 | 2024 | Wolters Kluwer 2024 Full-Year Report | https://www.globenewswire.com/news-release/2025/02/26/3032585/0/en/Wolters-Kluwer-2024-Full-Year-Report.html | HOOG |
 | 2025 | Wolters Kluwer 2025 Full-Year Report | https://www.globenewswire.com/news-release/2026/02/25/3244280/0/en/Wolters-Kluwer-2025-Full-Year-Report.html | HOOG |
 
+| TTM t/m H1 2026 | Wolters Kluwer 2026 Half-Year Report (+ FY2025-rapport) | https://www.globenewswire.com/news-release/2026/08/05/3339046/0/en/Wolters-Kluwer-2026-Half-Year-Report.html | HOOG |
+
 Harde eis voldaan: de vijf meest recente jaren (2021-2025) zijn allemaal HOOG. Aanvullende AGGREGATOR-cellen (EBITDA 2021-2022, eigen vermogen 2021-2022, DPS 2021) zijn in de tabellen expliciet gelabeld.
 
 ### Jaarverslagen / officiële rapporten geraadpleegd
@@ -699,6 +788,10 @@ Harde eis voldaan: de vijf meest recente jaren (2021-2025) zijn allemaal HOOG. A
 
 | Datum | Omschrijving | URL |
 |---|---|---|
+| 2026-12-03 | Share buyback transaction details 26 nov – 2 dec 2026 (cumulatief €275,6 mln) | https://www.wolterskluwer.com/en/news/share-buyback-transaction-details-november-26-december-2-2026 |
+| 2026-11-29 | Cyberincident gemeld (weergave De Belegger, Cybernews, Lawyers Weekly) | https://cybernews.com/security/wolters-kluwer-security-incident/ |
+| 2026-11-04 | 2026 Nine-Month Trading Update (guidance herbevestigd) | https://via.ritzau.dk/pressemeddelelse/15269032/wolters-kluwer-nv |
+| 2026-08-05 | 2026 Half-Year Report | https://www.globenewswire.com/news-release/2026/08/05/3339046/0/en/Wolters-Kluwer-2026-Half-Year-Report.html |
 | 2026-05-06 | First-Quarter 2026 Trading Update (guidance herbevestigd) | https://www.globenewswire.com/news-release/2026/05/06/3288504/0/en/wolters-kluwer-first-quarter-2026-trading-update.html |
 | 2026-07-02 | Share Buyback Transaction Details June 25 – July 1, 2026 | https://www.globenewswire.com/news-release/2026/07/02/3321127/0/en/Share-Buyback-Transaction-Details-June-25-July-1-2026.html |
 | 2025-02-26 | CEO-opvolging: McKinstry met pensioen, Caywood genomineerd | https://www.globenewswire.com/news-release/2025/02/26/3032584/0/en/Wolter-Kluwer-CEO-Nancy-McKinstry-announces-retirement-in-early-2026-Stacey-Caywood-nominated-as-successor.html |
@@ -714,18 +807,21 @@ Harde eis voldaan: de vijf meest recente jaren (2021-2025) zijn allemaal HOOG. A
 - **Toelichting**: De analyse gebruikt WKL's "benchmark"-cijfers (adjusted operating profit/marge, adjusted net profit, adjusted EPS, adjusted FCF) voor trends, ratio's en de DCF-basis. Uitsluitingen betreffen amortisatie van geacquireerde immateriële activa, divestment-boekwinsten (FRR: €232 mln in 2025) en eenmalige posten (pensioenbate €27 mln in 2024). Rechtvaardiging: acquisitie-amortisatie is non-cash en vertekent de verdienkrachttrend bij een seriële acquirer; de FRR-boekwinst is werkelijk eenmalig. IFRS-cijfers zijn in alle tabellen naast de adjusted reeks gerapporteerd zodat de brug zichtbaar blijft. De DCF-basis (adjusted FCF, omgerekend naar FCFF met rente na belasting) is een kasstroommaatstaf en daarmee het minst gevoelig voor non-GAAP-keuzes.
 
 ### Ontbrekende data (eerlijke lijst)
-- SBC (stock-based compensation) per jaar: niet apart vermeld in de full-year-persberichten; vereist de jaarverslag-PDF's. Gevolg: kolom SBC leeg, geen expliciete FCF-na-SBC-reeks. Mitigatie: aandelenaantal daalde 10 jaar op rij, dus netto-verwatering is negatief.
-- Eigen vermogen en totale activa 2015-2020 in EUR: niet in de geopende persberichten; MacroTrends heeft alleen USD (ADR) — bewust niet gemengd in de EUR-tabellen.
+- SBC (stock-based compensation) per jaar: niet apart vermeld in de persberichten; staat in het jaarverslag 2025 (gepubliceerd 11-03-2026), dat niet is geopend. Gevolg: geen FCF-na-SBC-reeks. Mitigatie: het aandelenaantal daalt al tien jaar.
+- Eigen vermogen en totale activa 2015-2020 in EUR, en per 30-06-2026: niet in de geopende delen van de persberichten.
 - Current ratio / quick ratio: geen volledige balansdetaillering in de persberichten.
-- Verwaterde aandelenaantallen 2015-2016 (alleen procentuele mutaties vermeld); capex 2015 in € (alleen "4,5% van omzet"); buyback-bedrag 2015.
-- Remuneratiedetails (bonus-KPI's, LTI-structuur, CEO pay ratio, exacte SBC % marktkap): remuneratierapport niet doorgenomen.
-- Exacte volumes van de insider-aankopen De Kreij en Vogelzang (feb 2026): bronpagina bevat parsingfouten; richting (koop) wel zeker.
-- Marktaandelen per niche, formele TAM/SAM-cijfers, churn/netto-retentie: geen verifieerbare bron — leeggelaten.
-- Recurring % en cloud % van omzet vóór 2025: niet in de geopende persberichten teruggevonden.
-- Damodaran ERP-stand juli 2026 (gebruikt: jan 2026); personeel/landen-tal alleen van bedrijfswebsite (about-us), niet uit jaarverslag geverifieerd.
+- Verwaterde aandelenaantallen 2015-2016; capex 2015 in €; buyback-bedrag 2015.
+- Remuneratiedetails (bonus-KPI's, LTI-structuur, CEO pay ratio): remuneratierapport niet doorgenomen.
+- Absolute omzet- en winstcijfers over negen maanden 2026: een trading update publiceert alleen groeipercentages.
+- Peer-multiples (RELX, Thomson Reuters, SS&C, Clarivate) zijn niet ververst en dateren van juni/juli 2026.
+- Moat-oordeel van Morningstar (Narrow) niet opnieuw gecontroleerd voor deze update.
+- Omvang en gevolgen van het cyberincident: onbekend op de peildatum; het bedrijf heeft de claim niet bevestigd en geen schadebedrag genoemd.
+- Marktaandelen per niche, formele TAM/SAM-cijfers, churn en netto-retentie: geen verifieerbare bron.
+- Damodaran-sectorbeta's dateren van januari 2026 (volgende update januari 2027).
+- De koers op de peildatum komt uit één bron (De Belegger, slot 8 december €93,30), gecontroleerd tegen InvestSmart (slot 7 december €92,50).
 
 ### Peildatum analyse
-- 2026-07-02 (koers €57,56, slot 2 juli 2026)
+- 2026-12-08 (koers €93,30, slot 8 december 2026)
 
 ---
 
@@ -760,6 +856,17 @@ Harde eis voldaan: de vijf meest recente jaren (2021-2025) zijn allemaal HOOG. A
 | Wolters Kluwer — Our heritage (geschiedenis) | https://www.wolterskluwer.com/en/about-us/our-heritage | IR-pagina |
 | Wikipedia — Wolters Kluwer (geschiedenis 1836/1889/1987, kruisverificatie) | https://en.wikipedia.org/wiki/Wolters_Kluwer | aggregator |
 | Stocksguide — WKL dividendkalender | https://stocksguide.com/en/dividends/Wolters-Kluwer-NL0000395903 | aggregator |
+| Wolters Kluwer 2026 Half-Year Report | https://www.globenewswire.com/news-release/2026/08/05/3339046/0/en/Wolters-Kluwer-2026-Half-Year-Report.html | jaarverslag |
+| Wolters Kluwer 2026 Nine-Month Trading Update | https://via.ritzau.dk/pressemeddelelse/15269032/wolters-kluwer-nv | beursmelding |
+| Share buyback 26 nov – 2 dec 2026 | https://www.wolterskluwer.com/en/news/share-buyback-transaction-details-november-26-december-2-2026 | beursmelding |
+| De Belegger — cyberincident en slotkoers 8 december | https://www.debelegger.nl/post/wolters-kluwer-onderzoekt-cyberincident-datadiefstal-18-terabyte | nieuwsartikel |
+| Cybernews — WKL onderzoekt beveiligingsincident | https://cybernews.com/security/wolters-kluwer-security-incident/ | nieuwsartikel |
+| Lawyers Weekly — DireWolf-claim 17,92 TB | https://www.lawyersweekly.com.au/biglaw/45592-wolters-kluwer-investigates-potential-cyber-incident | nieuwsartikel |
+| InvestSmart — dagkoersen WKL (Morningstar-data) | https://www.investsmart.com.au/security/ams/wkl/wolters-kluwer/share-price | aggregator |
+| Damodaran homepage — implied ERP 1 december 2026 | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm | onderzoeksrapport |
+| Trivano — analistenadviezen WKL | https://www.trivano.com/aandeel/wolters-kluwer.508-55.beleggingsadvies | aggregator |
+| Bolero/KBC Securities — koersdoel naar €98, WACC 8,0% | https://www.bolero.be/nl/analyse-en-inzicht/blog/wolters-kluwer-krijgt-koersdoelverlaging-van-kbc-securities | analistenrapport |
+| Hargreaves Lansdown — director deals WKL | https://www.hl.co.uk/shares/shares-search-results/w/wolters-kluwer-cva-eur0.12-5671519/director-deals | aggregator |
 
 ---
 
@@ -768,32 +875,35 @@ Harde eis voldaan: de vijf meest recente jaren (2021-2025) zijn allemaal HOOG. A
 | Datum | Versie | Wijziging |
 |---|---|---|
 | 2026-04-28 | 1.0 | Eerste publicatie (koers €68; historie 2015-2019 ontbrak) |
-| 2026-07-02 | 2.0 | Volledige herbouw: peildatum en koers geactualiseerd (€57,56), financiële historie 2015-2025 volledig HOOG-gedekt via zeven officiële full-year-persberichten, WACC/DCF/EPV herrekend met Damodaran-sectorbeta en expliciete AI-risico-opslag, insider-transacties en Q1 2026 verwerkt, scorekaart herrekend (31/45, HOLD) |
+| 2026-07-02 | 2.0 | Volledige herbouw: historie 2015-2025 HOOG, WACC/DCF/EPV herrekend, scorekaart 31/45, HOLD |
+| 2026-12-08 | 3.0 | Update: koers €93,30; H1- en 9M-cijfers 2026 (TTM-rij, kapitaalstructuur, divisies, AI-adoptie); cyberincident als risico, katalysator en ESG-factor; rente 3,30% en ERP 4,62% (WACC basis 7,17%); fair value basis 139,67, kansgewogen 124,64, EPV 52,71; synthese-gewichten naar DCF 35 / multiples 40 / EPV 25 volgens de TMUS-werkwijze; scorekaart gelezen als cascade (Graham 1 → 3), Lynch 3 → 2; totaal 32/45, HOLD |
 
 ---
 
 ## Afronding (check voor oplevering)
 
 - [x] Elk cijfer in de tabellen heeft een bron in de bronnen-inventaris of staat op "—"
-- [x] De recente 5 jaren in sectie 13 (2021-2025) zijn allemaal HOOG
-- [x] Geen enum-variant verzonnen — KOOP/HOLD/PASS, NARROW MOAT, STERK, LAAG/MIDDEN/HOOG, KLEIN/MIDDEL/GROOT, POSITIEF/NEGATIEF/NEUTRAAL/BINAIR, Pessimistisch/Basis/Optimistisch, HOOG/AGGREGATOR conform template
-- [x] Scorekaart heeft 9 frameworks (1+3+3+4+3+3+4+5+5 = 31, max 45), eindoordeel volgt deterministische drempels (31 < 33 → HOLD)
+- [x] De recente 5 jaren in sectie 13 (2021-2025) zijn allemaal HOOG; TTM t/m H1 2026 ook
+- [x] Geen enum-variant verzonnen
+- [x] Scorekaart heeft 9 frameworks (3+3+2+4+3+3+4+5+5 = 32, max 45); eindoordeel volgt de drempels (32 < 33 → HOLD)
+- [x] DCF-invoerenblok aanwezig (sectie 12); scenario's en kansgewogen waarde nagerekend in Python
 - [x] Synthese-toelichting aanwezig (sectie 12)
 - [x] Non-GAAP adjustments expliciet toegelicht (sectie 3 en 13)
-- [x] IPO-carve-out n.v.t. (notering 1987) — expliciet behandeld in risico 8 en sectie 13
+- [x] Kasbelasting gecontroleerd (REGEL 5, sectie 3): geen correctie nodig
+- [x] IPO-carve-out n.v.t. (notering 1987)
 
 ---
 
 ## Opmerkingen voor Claude Code
 
-1. **Consistentie-ankers:** koers 57,56 (peildatum 2026-07-02); fair value basis 170; kansgewogen 152; EPV per aandeel 63; upside basis 195,3%; scenario's 58/170/250 met kansen 30/50/20; scorekaart 1,3,3,4,3,3,4,5,5 = totaal 31/45 → HOLD; koopniveau 128; MOS 25%; reverse-DCF impliciete groei -2.
-2. **WACC-structuur vergt aandacht bij JSON-injectie:** de componenten (Rf 3,03 + beta 0,82 × ERP 4,23 → Ke 6,50; Kd na tax 2,44; E/V 72,21 / D/V 27,79) geven wacc_pct 5,37, maar alle scenario's gebruiken een expliciete opslag (basis 6,37 = 5,37 + 1,00). Als de validator WACC herrekent uit componenten en vergelijkt met scenario-WACC's, is het verschil de gedocumenteerde `wacc_adj` per scenario (+2,0 / +1,0 / +0,5). EPV is berekend op 6,37 (niet 5,37) — bewust conservatief; bij 5,37 zou EPV 78 zijn.
-3. **EPV-scriptafwijking:** dcf_calculator.py gaf EPV 78 (rekent op componenten-WACC 5,37); in het rapport staat 63 (op basis-WACC 6,37) omwille van interne consistentie met de DCF. Keuze documenteren of script-waarde herstellen naar smaak van de validator — beide zijn uit dezelfde inputs reproduceerbaar.
-4. **Reverse-DCF-conventie:** script gaf 0,0% met eigen conventie; gerapporteerd is -2% met conventie "constante groei 10 jaar én terminal gelijk aan die groei, WACC 6,37, mid-year". Bij herberekening deze conventie aanhouden.
-5. **P/E-keuze:** trailing P/E 10,9 op adjusted EPS 5,29; op IFRS EPS 5,64 zou het 10,2 zijn (vertekend door FRR-boekwinst). Graham-score verandert er niet door (P/B 16,3 is bepalend).
-6. **Magic-Formula-ROC:** gerapporteerde ROIC 18,0 gebruikt als conservatieve proxy (score 3). Greenblatt-zuivere ROC (excl. goodwill, negatief werkkapitaal) zou hoger zijn maar was niet berekenbaar uit de geopende bronnen — bewuste keuze, geen omissie.
-7. **SBC ontbreekt** in alle persberichten; `fcf_na_sbc` moet null blijven tenzij stage 2 de jaarverslag-PDF's opent. Zelfde geldt voor current ratio, EV 2015-2020 in EUR en remuneratiedetails.
-8. **Insider-data:** twee transacties (De Kreij, Vogelzang, feb 2026) hebben corrupte volumes in de bron (InsiderScreener parsing); alleen richting en datum als vaststaand behandelen. AFM-register is niet scriptbaar-fetchbaar.
-9. **Divisiestructuur-breuk:** FRR-transfer maakt 2023-divisiecijfers (oude structuur) niet 1-op-1 vergelijkbaar met 2024-herzien/2025 (FCC 1.228 en CP&ESG 597 in de herziene 2024-kolom van het 2025-rapport). In segmententabellen alleen 2025 gebruikt.
-10. **Vorige versie:** dit bestand vervangt de analyse van 2026-04-28 (koers €68, oordeel HOLD, FV basis 72) volledig. De fair value is fors hoger dan toen omdat (a) de historie nu 11 jaar HOOG-gedekt is waardoor de FCF-basis en groei beter onderbouwd zijn, (b) de FCFF-conversie correct is toegepast, en (c) de koersdaling de reverse-DCF-asymmetrie heeft vergroot. Het scorekaart-oordeel blijft HOLD door de deterministische drempels (Graham 1 weegt zwaar).
-11. **Geen wijzigingen aangebracht** buiten research/WKL.md. Geen observaties van defecten in platform/ of docs/ (niet bekeken, conform instructie).
+1. **Consistentie-ankers:** koers 93,30 (peildatum 2026-12-08); fair value basis 139,67; kansgewogen 124,64; EPV per aandeel 52,71; upside basis 49,7%; scenario's 50,67/139,67/198,00 met kansen 30/50/20; scorekaart 3,3,2,4,3,3,4,5,5 = 32/45 → HOLD; synthese centraal 98,06; koopniveau 73,54; MOS 25%; reverse-DCF impliciete groei 1,3.
+2. **Rekenconventie (zelfde als v2.0):** kasstromen halverwege het jaar (t − 0,5), Gordon-eindwaarde verdisconteerd met (1+WACC)^10. Met die conventie reproduceerde ik de v2.0-uitkomsten (170,2 / 58,3 / 249,6). Scenario-WACC = componenten-WACC afgerond (6,17) + wacc_adj.
+3. **WACC-structuur:** componenten Rf 3,30 + 0,82 × ERP 4,62 → Ke 7,09; Kd na belasting 2,76 (3,625% × 0,76); E/V 78,90 / D/V 21,10 → 6,17. Opslag per scenario +2,0 / +1,0 / +0,5. EPV op 7,17 (bij 6,17: 64,16).
+4. **Bruto schuld 5.548 is per 30-06-2026** en bevat nog de obligatie van €500 mln die op 02-07-2026 is afgelost. Nettoschuld 4.070 is per 30-09-2026. Met een bruto schuld na aflossing zou D/V iets lager uitvallen en de WACC iets hoger.
+5. **Synthese-gewichten gewijzigd** (60/20/20 → 35/40/25), omdat de basis-DCF meer dan 50% boven zowel de multiples-waarde (89,99) als het analistenkoersdoel (91,22) ligt (werkwijze na TMUS). De DCF-score in de scorekaart blijft op de basis-fair-value gebaseerd, zoals de rubric voorschrijft.
+6. **Cascade-leesregel toegepast** (vastgesteld na ACN, aug 2026). Graham: botsing tussen regel 3 (P/E 17,2 ≤ 20) en regel 1 (P/B 26,4 > 3) → 3. Met dezelfde leesregel was v2.0 op 33/45 (KOOP) uitgekomen.
+7. **Kantelpunten:** KOOP bij een koers ≤ ~€73,8 (PEG 1,5); DCF-score 4 vanaf een basis-WACC van ~7,8%; PASS pas bij een basis-WACC > ~10,2%.
+8. **Projectietabel:** de FCFF-kolom volgt het scenariopad (1.414 × 1,05^t) en ligt in 2026 boven de guidance (~1.405 FCFF); start het pad op de guidance, dan is de basiswaarde 131,19.
+9. **Aandeleninkoop 2026** loopt achter: €275,6 mln van max. €500 mln op 2 december, terwijl de guidance €500 mln aanneemt. Bij de jaarcijfers controleren.
+10. **SBC ontbreekt nog steeds.** Het jaarverslag 2025 (11-03-2026) is niet geopend; dat is de eerstvolgende bron voor SBC en remuneratie.
+11. **Geen wijzigingen aangebracht** buiten research/WKL.md.
