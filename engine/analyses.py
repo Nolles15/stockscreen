@@ -260,6 +260,27 @@ def _valuta_uit(waarde: str | None) -> str | None:
     return None
 
 
+def _tussencheck_koers(koers: str | None) -> tuple[float | None, str | None]:
+    """Koers en valuta van een tussencheck, Britse noteringen in ponden.
+
+    Londen noteert in pence, en de tussenchecks schrijven dat op drie manieren:
+    '43,50 GBP (4.350p)', '128,5p (1,285 GBP)' en '81,88 pence'. De screener
+    rekent pence om naar ponden (data_fetcher), dus de vergelijking met de
+    actuele koers klopt alleen als dit ook in ponden staat. Een bedrag in GBP
+    gaat voor; alleen pence wordt door honderd gedeeld.
+    """
+    if not koers:
+        return None, None
+    m = re.search(r"([\d.,]+)\s*GBP\b", koers)
+    if m:
+        return _parse_getal(m.group(1)), "GBP"
+    m = re.search(r"([\d.,]+)\s*(?:p|pence)\b", koers)
+    if m:
+        pence = _parse_getal(m.group(1))
+        return (round(pence / 100, 6) if pence is not None else None), "GBP"
+    return _parse_getal(koers), _valuta_uit(koers)
+
+
 def _sectie_id(nr: int, titel: str) -> tuple[str, str]:
     """(anker-id, kort label voor de nav)."""
     return f"sectie-{nr}", _kort(titel)
@@ -411,7 +432,7 @@ def _parse_tussencheck(pad: str) -> dict:
     ticker_uit_naam = os.path.splitext(os.path.basename(pad))[0]
 
     ticker, naam = ticker_uit_naam, ticker_uit_naam
-    m = re.search(r"^#\s*Tussencheck:\s*(.+?)\s+[—–-]\s+(.+)$", tekst, flags=re.M)
+    m = re.search(r"^#\s*Tussencheck:\s*(.+?)\s+[—–·-]\s+(.+)$", tekst, flags=re.M)
     if m:
         ticker, naam = m.group(1).strip(), m.group(2).strip()
 
@@ -453,8 +474,8 @@ def _parse_tussencheck(pad: str) -> dict:
         "oordeel": oordeel,
         "datum": datum,
         "koers": koers,
-        "koers_getal": _parse_getal(koers),
-        "valuta": _valuta_uit(koers),
+        "koers_getal": _tussencheck_koers(koers)[0],
+        "valuta": _tussencheck_koers(koers)[1],
         "beurswaarde": beurswaarde,
         "beurs": beurs,
         "initiaal": (ticker_uit_naam[:1] or "?").upper(),
