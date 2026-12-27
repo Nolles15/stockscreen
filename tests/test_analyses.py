@@ -31,6 +31,7 @@ import yaml
 from flask import Flask, render_template
 
 from engine import analyses as analyses_mod
+from engine import koers_lezen
 from engine import scorebord as scorebord_mod
 
 WORTEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -105,9 +106,11 @@ def _app(market_data=None, db_kapot=False) -> Flask:
         a = analyses_mod.get_analyse(ticker)
         if not a:
             return "Analyse niet gevonden", 404
+        a = verrijk(a)
         return render_template(
             "analyse_detail.html",
-            a=verrijk(a),
+            a=a,
+            lezing=koers_lezen.lees(a),
             logo_token=analyses_mod.LOGO_DEV_TOKEN,
             config=config(),
         )

@@ -28,6 +28,7 @@ from engine import cache
 from engine import selectie
 from engine import dubbelingen
 from engine import exit_regels
+from engine import koers_lezen
 from engine import markets
 from engine import normalizer
 from engine import moat_profile
@@ -371,9 +372,11 @@ def analyse_detail(ticker):
     analyse = analyses_mod.get_analyse(ticker)
     if not analyse:
         return "Analyse niet gevonden", 404
+    a = _verrijk_met_actuele_koers(analyse)
     return render_template(
         "analyse_detail.html",
-        a=_verrijk_met_actuele_koers(analyse),
+        a=a,
+        lezing=koers_lezen.lees(a),
         logo_token=analyses_mod.LOGO_DEV_TOKEN,
         config=load_config(),
     )
