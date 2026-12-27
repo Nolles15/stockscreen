@@ -4,6 +4,30 @@
 
 ## Bronnen-inventaris (Stap 0.5)
 
+**Versie 2.0 (27 december 2026): alleen nieuw materiaal sinds augustus.** Bedragen in miljoenen zloty.
+
+```
+Jaar 2026 (9 maanden) — HOOG
+  Bron: presentatie en jaarrekening over het derde kwartaal 2026
+  URL:  https://www.pzu.pl/_fileserver/item/1579872 (presentatie)
+        https://www.pzu.pl/_fileserver/item/1579873 (jaarrekening)
+  Daadwerkelijk geopend: ja, beide
+  Cijfers overgenomen: verzekeringsomzet, verzekeringsresultaat, beleggingsresultaat, winst,
+                       bankbijdrage, eigen vermogen, gecombineerde ratio's, Solvency II
+
+Analistenconsensus 14 september 2026 (vóór de cijfers over het derde kwartaal) — HOOG
+  URL:  https://www.pzu.pl/relacje-inwestorskie/akcje-i-obligacje/konsensus
+
+Koersen PZU, Bank Pekao en Alior Bank, 23 december 2026 — AGGREGATOR
+  URL:  https://www.biznesradar.pl/notowania/PEKAO
+        https://www.biznesradar.pl/notowania/ALIOR-BANK
+Belangen van PZU in Pekao (20%) en Alior (31,91%) — nieuwsartikelen en site van Alior Bank
+  URL:  https://www.aliorbank.pl/dodatkowe-informacje/relacje-inwestorskie/akcjonariat.html
+        https://rankia.pl/fuzja-pzu-i-pekao-2026-co-dalej-z-polaczeniem/
+```
+
+**Hieronder staat de inventaris van versie 1.0 (20 augustus 2026), ongewijzigd.**
+
 *Opgesteld vóór het invullen van één numeriek veld. Elk cijfer in de tabellen
 hieronder is terug te voeren op een bron in deze lijst die daadwerkelijk is
 geopend. PZU is sinds 12 mei 2010 genoteerd aan de GPW; het bedrijf publiceert
@@ -227,60 +251,46 @@ van 2022, en de Solvency II-ratio's van 2019 en 2021 — blijft de cel leeg.
 - **Sector (GICS-achtig):** Financieel
 - **Industrie:** Verzekeringen (schade en leven), met geconsolideerde bankbelangen
 - **Land:** Polen
-- **Peildatum analyse:** 2026-08-20
-- **Koers op peildatum:** 72,20
+- **Peildatum analyse:** 2026-12-27
+- **Koers op peildatum:** 67,56
 - **Valuta:** PLN
-- **Marktkapitalisatie:** PLN 62,3 mld
-- **Marktkap in mln (lokale valuta):** 62346
+- **Marktkapitalisatie:** PLN 58,3 mld
+- **Marktkap in mln (lokale valuta):** 58336
 - **Free float pct:** 65,8
 - **Indexlidmaatschap:** WIG20, WIG, WIG-Ubezpieczenia, MSCI Poland
 - **Domein:** pzu.pl
+
+De koers is de slotkoers van 23 december 2026. Het dividend van 4,80 zloty is er sinds half september af.
 
 ---
 
 ## 1. Executive summary
 
-**Kernthese.** Powszechny Zakład Ubezpieczeń is de grootste verzekeraar van
-Midden- en Oost-Europa en met afstand de grootste van Polen: ruim 27% van de
-schademarkt en 43% van de levensmarkt, 22 miljoen klanten, circa 39.000
-medewerkers en een historie die teruggaat tot 1803. Het bedrijf verdient geld
-op drie manieren tegelijk. Ten eerste met verzekeren zelf: de gecombineerde
-ratio in schade was in 2025 86,2%, wat betekent dat er van elke honderd zloty
-premie bijna veertien overbleef vóór beleggingsopbrengsten, en de marge op
-groepslevensverzekeringen lag op 27,4%. Ten tweede met de beleggingsportefeuille
-die tegenover de verzekeringsverplichtingen staat en die in het huidige
-renteklimaat aanmerkelijk meer opbrengt dan tien jaar geleden. Ten derde, en
-dat maakt PZU ongewoon, met belangen in twee banken — Bank Pekao en Alior Bank —
-die volledig worden meegeconsolideerd hoewel PZU er maar een minderheid van
-bezit; die banken leverden in 2025 bijna een derde van het operationele
-resultaat. Structurele groeidrivers zijn de nog altijd lage
-verzekeringspenetratie in Polen ten opzichte van West-Europa, de snel groeiende
-gezondheidspijler die in 2025 met 14,4% naar 2,16 miljard zloty ging, en de
-uitbreiding naar Oekraïne. Het belangrijkste risico zit niet in de operatie maar
-in de eigendomsstructuur: de Poolse staat bezit 34,2% en werkt aan een
-wetgevingstraject dat PZU opsplitst en de holding in Bank Pekao laat opgaan,
-waarna de aandeelhouder papier van een andere onderneming in handen heeft.
-
+- **Kernthese:** PZU is de grootste verzekeraar van Polen, met ongeveer 22 miljoen klanten. Het verdient aan verzekeren, aan de belegging van premies en aan minderheidsbelangen in twee banken, Pekao en Alior. In 2026 zit het tegen. De winst daalde in negen maanden met 15%. Hagel, dure autoreparaties en een hogere belasting voor banken waren de oorzaken. Ook een groot plan ging niet door: de samenvoeging met Bank Pekao is op 25 november afgeblazen. Daarmee verdwijnt de kans op 15 tot 20 miljard zloty vrij kapitaal, maar ook de onzekerheid over een gedwongen ruil. Wat overblijft is een solide verzekeraar met een hoog dividend, een staat als grootaandeelhouder en weinig groei.
 - **Oordeel:** **HOLD**
-- **Fair value basis** (basisscenario DCF): 77,98
-- **Fair value kansgewogen**: 75,39
-- **EPV per aandeel** (Earnings Power Value, zonder groeipremie): 67,54
-- **Upside pct**: +8,0%
+- **Fair value basis** (basisscenario DCF): 70,01
+- **Fair value kansgewogen**: 66,07
+- **EPV per aandeel** (Earnings Power Value, zonder groeipremie): 61,98
+- **Upside pct**: +3,6%
 
 | Scenario | Fair value | Upside % | FCF groei % | WACC % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | 52,23 | −27,7% | 1,00 | 12,03 | 30 |
-| Basis | 77,98 | +8,0% | 4,00 | 10,53 | 50 |
-| Optimistisch | 103,67 | +43,6% | 7,00 | 10,03 | 20 |
+| Pessimistisch | 44,56 | −34,1% | 0,00 | 12,57 | 30 |
+| Basis | 70,01 | +3,6% | 4,50 | 11,07 | 50 |
+| Optimistisch | 88,48 | +31,0% | 7,00 | 10,57 | 20 |
 
-- **Reverse-DCF impliciete groei pct**: 2,73% (uitkeerbare kasstroom, fase 1 en 2)
-- **Grootste kans**: als de reorganisatie doorgaat komt volgens PZU's eigen
-  presentatie 15 tot 20 miljard zloty aan overtollig kapitaal vrij — bijna een
-  derde van de huidige beurswaarde — dat naar de aandeelhouder kan.
-- **Grootste risico**: dezelfde reorganisatie is politiek, niet economisch,
-  gedreven; loopt het wetgevingstraject vast, dan blijft dat kapitaal opgesloten
-  en blijft PZU een holding waarvan de geconsolideerde cijfers worden gedomineerd
-  door banken die zij niet meerderheidsgewijs bezit.
+- **Reverse-DCF impliciete groei pct**: 3,59% (uitkeerbare kasstroom, jaar 1 tot en met 10; daarna 3%)
+
+- **Wat de koers al weet:** Van de 67,56 zloty betaal je 62 voor het bedrijf zoals het nu is en ruim 5 voor groei. Dat is 8% van de koers. De koers klopt als de uitkeerbare winst in 2036 ongeveer 6,1 miljard zloty is, tegen 4,3 miljard nu. Dat is 3,6% groei per jaar, iets meer dan de inflatie die de centrale bank nastreeft. Tussen 2016 en 2025 groeide de winst met 15% per jaar, maar daar zaten twee banken en een nieuwe boekhoudregel in. De premies groeiden met bijna 5% per jaar.
+- **Waar wij afwijken:** Dat doen we nauwelijks. Iedereen weet dat PZU veel dividend betaalt, langzaam groeit en van de politiek afhangt. De koers neemt 3,6% groei aan, wij 4,5% in de eerste vijf jaar en daarna minder. Dat levert een verschil op van nog geen 4%. Zo'n klein verschil is geen voorsprong op de markt. Het aandeel is ongeveer goed geprijsd. Wie het koopt, doet dat voor het dividend van rond 7% en niet voor koerswinst.
+- **De knop:** De gecombineerde ratio: hoeveel van elke 100 zloty premie opgaat aan schade en kosten. Elke 100 miljoen zloty winst meer of minder per jaar is ongeveer 1,2 zloty per aandeel waard. In het derde kwartaal ging er 94 van elke 100 zloty op, tegen 82 een jaar eerder. Hoe snel dat herstelt, bepaalt de waarde. De meetpunten staan in sectie 9.
+- **Scenario's in gewone woorden:** De koers ligt tussen pessimistisch en basis, dicht bij basis.
+  - Pessimistisch: de schade blijft hoog en de rente daalt verder, zodat beleggingen minder opbrengen. PZU verliest klanten aan Warta. De winst staat vijf jaar stil.
+  - Basis: 2027 wordt een normaler schadejaar. De premies groeien mee met de markt, en het dividend blijft rond 5 zloty.
+  - Optimistisch: PZU haalt zijn eigen doelen voor 2027, verkoopt zijn bankbelangen of koopt er een deel van zijn kapitaal mee vrij.
+- **Grootste kans:** PZU verkoopt zijn bankbelangen, samen ongeveer 17 miljard zloty waard, en keert een deel uit.
+- **Grootste risico:** de schadelast blijft hoger dan voorheen, terwijl de rente daalt en de staat het bestuur opnieuw wisselt.
+- **Wat is er veranderd sinds versie 1.0 (20 augustus 2026):** De koers ging van 72,20 naar 67,56. Bijna alles daarvan is het dividend van 4,80. De basiswaarde ging van 77,98 naar 70,01. Haal je ook daar het dividend af, dan is het een daling van 73,18 naar 70,01. De winst is lager en de rendementseis steeg van 10,53% naar 11,07%. Het plan met Bank Pekao is van tafel, dus twee grote risico's en de grootste kans vervallen. Nieuw is een berekening van de losse delen: bank en verzekeraar apart. Het oordeel blijft HOLD, met 26 punten in plaats van 25.
 
 ---
 
@@ -491,6 +501,7 @@ de MSSF 17-overgang bestaat.
 | 2024 | 29.423 | +9,51 | — | — | 3.515 | 11,95 | — | — | 5.342 | 18,16 | 6,19 | −7,6 | 863,5 |
 | 2025 | 30.882 | +4,96 | — | — | 4.801 | 15,55 | — | — | 6.699 | 21,69 | 7,76 | +25,4 | 863,5 |
 | TTM (H2 2025 + H1 2026) | 31.308 | +1,38 | — | — | 4.936 | 15,77 | — | — | 6.478 | 20,69 | 7,50 | — | 863,5 |
+| TTM (Q4 2025 + 9 mnd 2026) | 31.655 | +2,50 | — | — | 4.570 | 14,44 | — | — | 5.926 | 18,72 | 6,86 | −11,5 | 863,5 |
 
 - **Toelichting resultaten.** De premie-omzet groeide over de hele periode met
   4,82% per jaar: van 20,2 miljard zloty in 2016 naar 30,9 miljard in 2025. Dat
@@ -580,6 +591,7 @@ boekhoudkundige zin en het rendement op het eigen vermogen.
 | 2024 | 32.111 | 33.146 | 65.257 | 503.257 | 12,97 | 17,2 | 17,2 | 37,19 |
 | 2025 | 35.471 | 37.182 | 72.653 | 535.483 | 13,57 | 19,8 | 19,8 | 41,08 |
 | 30-06-2026 | 34.446 | 34.906 | 69.352 | 561.130 | 12,36 | — | — | 39,89 |
+| 30-09-2026 | 35.594 | — | — | — | — | 16,8 (12 mnd) | 16,8 | 41,22 |
 
 *ROIC is voor een financiële instelling gelijkgesteld aan ROE: het geïnvesteerde
 kapitaal ís het eigen vermogen, en een NOPAT-op-geïnvesteerd-kapitaal-berekening
@@ -608,7 +620,21 @@ berekend omdat PZU 2021 niet heeft herzien.*
   34.446 miljoen, terwijl het balanstotaal juist met 25 miljard toenam — ook dat
   is een bankbalanseffect.
 
+### Negen maanden 2026 (nieuw in versie 2.0)
+
+| Regel | 9 mnd 2026 | 9 mnd 2025 | Verschil |
+|---|---|---|---|
+| Verzekeringsomzet | 23.902 | 23.129 | +3,3% |
+| Resultaat uit verzekeren | 3.429 | 3.660 | −6,3% |
+| Resultaat uit beleggen | 2.099 | 2.213 | −5,2% |
+| Winst voor PZU-aandeelhouders | 4.452 | 5.225 | −14,8% |
+| Winst per aandeel | 5,16 | 6,05 | −14,7% |
+| Gecombineerde ratio (groep) | 90,1% | 85,8% | +4,3 punt |
+
+Het derde kwartaal was het zwakst: 1.443 miljoen winst tegen 1.995. De gecombineerde ratio was toen 94,3%. In de autoverzekering was hij 101,4%, dus daar legde PZU geld op toe. Drie oorzaken spelen mee. Er was zware hagel in augustus, reparaties worden duurder, en er waren enkele grote schades bij bedrijven. Daarnaast ging de belasting voor Poolse banken op 1 januari 2026 van 19% naar 30%. Dat kostte PZU over negen maanden ongeveer 214 miljoen. Het eerste kan herstellen, het tweede niet snel. Levensverzekeren ging wel goed, met een marge van 29,5% (28,1%).
+
 ### Kapitaalstructuur huidig
+- *Nieuw in versie 2.0:* op 18 december 2026 gaf PZU een achtergestelde lening van 3 miljard zloty uit, tegen WIBOR 6 maanden plus 1,8%, met een looptijd tot 2036. Zij vervangt de lening van 2,25 miljard die in juli 2027 afloopt. S&P bevestigde op 12 november het cijfer A− met positieve vooruitzichten. De Solvency II-ratio was 241% per 30 juni 2026.
 - **Nettoschuld (huidig):** niet zinvol te bepalen voor een groep met twee
   geconsolideerde banken; de kaspositie van 561 miljard aan balanstotaal is
   grotendeels bankfunding en geen vrij besteedbaar geld van PZU.
@@ -679,34 +705,18 @@ berekend omdat PZU 2021 niet heeft herzien.*
 
 ### Waarderingsratio's
 
-| Maatstaf | Waarde | Toelichting |
-|---|---|---|
-| P/E (TTM) | 9,62 | Koers 72,20 gedeeld door EPS TTM van 7,50 |
-| P/E (2025) | 9,31 | Op de gerapporteerde EPS van 7,76 |
-| P/E forward (2026E) | 10,15 | Op de consensuswinst van 6.140 mln |
-| P/B (30-06-2026) | 1,810 | Koers gedeeld door boekwaarde van 39,89 |
-| P/B (31-12-2025) | 1,758 | Koers gedeeld door boekwaarde van 41,08 |
-| P/FCFE | 14,10 | Koers gedeeld door de uitkeerbare kasstroom per aandeel van 5,12 |
-| Dividendrendement (uitgekeerd over 2025) | 6,65% | 4,80 op 72,20 |
-| Dividendrendement (consensus 2026) | 6,79% | 4,90 op 72,20 |
-| PEG | 2,02 | P/E TTM gedeeld door de consensuswinstgroei van 4,76% per jaar |
-| Earnings yield | 9,85% | Genormaliseerde winst van 6.140 mln op een beurswaarde van 62.346 mln |
+| Maatstaf | Waarde | In augustus | Toelichting |
+|---|---|---|---|
+| P/E (TTM) | 9,84 | 9,62 | winst per aandeel 6,86 |
+| P/E verwacht (2026) | 9,46 | 10,15 | consensus van 6.164 miljoen, van vóór het zwakke derde kwartaal |
+| P/B (30-09-2026) | 1,64 | 1,81 | boekwaarde 41,22 per aandeel |
+| P/FCFE | 13,67 | 14,10 | uitkeerbare winst 4.266,7 miljoen |
+| Dividendrendement | 7,1% | 6,7% | 4,80 zloty over 2025 |
+| Dividendrendement verwacht | 7,4% | 6,8% | consensus 4,98 over 2026 |
+| PEG | 1,82 | 2,02 | gedeeld door 5,42% verwachte winstgroei 2026-2028 |
+| Earnings yield | 10,16% | 9,85% | winst 5.926 op beurswaarde 58.336 |
 
-- **Toelichting waardering.** PZU noteert op 9,6 keer de winst van de afgelopen
-  twaalf maanden en 1,81 keer de boekwaarde. Voor een verzekeraar die
-  structureel tussen de 17 en 20 procent rendement op eigen vermogen maakt, is
-  1,81 keer boekwaarde niet duur: de formule die koers-boekwaarde met
-  rendement verbindt — (ROE − g) gedeeld door (Ke − g) — geeft bij een
-  genormaliseerd rendement van 17,5%, een groeivoet van 3% en een
-  vermogenskostenvoet van 10,53% een gerechtvaardigde verhouding van 1,93. Het
-  aandeel noteert dus iets onder wat zijn eigen rendement rechtvaardigt. Tegelijk
-  is de koers-winstverhouding van 9,6 niet uitzonderlijk laag voor een Europese
-  verzekeraar en al helemaal niet voor een Poolse financiële instelling, waar
-  de risicovrije rente 5,96% bedraagt. De belangrijkste boodschap van deze tabel
-  is de PEG van 2,02: de markt betaalt bijna tien keer de winst voor een bedrijf
-  waarvan de consensus verwacht dat de winst met minder dan vijf procent per
-  jaar groeit. Het rendement voor de aandeelhouder moet dus grotendeels uit het
-  dividend komen, niet uit groei.
+- **Toelichting waardering.** PZU kost bijna tien keer de winst en 1,64 keer het eigen vermogen. Dat lijkt niet goedkoop voor een verzekeraar die niet groeit. Maar PZU verdient ongeveer 17% per jaar op zijn eigen vermogen, ruim boven de 11% die je als belegger mag vragen. Dan hoort een prijs boven de boekwaarde erbij. Een vuistregel zet het rendement min de groei tegenover de rendementseis min de groei, en komt op 1,73 keer. Dat is 71 zloty, iets boven de koers. Let op: sites die de hele groepswinst gebruiken, tonen een veel te lage koers-winstverhouding.
 
 ### Sector-KPI's (verzekeraar)
 
@@ -763,13 +773,12 @@ berekend omdat PZU 2021 niet heeft herzien.*
   geen progressief beleid: PZU belooft niet dat het dividend nooit daalt, en
   dat is ook gebleken.
 - **Huidig DPS:** 4,80 (over boekjaar 2025)
-- **Huidig dividendrendement:** 6,65% op de koers van 72,20
+- **Huidig dividendrendement:** 7,10% op de koers van 67,56
 - **CAGR dividend 2016-2025:** 14,67%; over 2015-2025 8,72%
 - **Gemiddelde payout ratio 2016-2025:** 68,1%; mediaan circa 63%
 - **FCF-dekkingsratio:** de winst toerekenbaar aan de moeder was in 2025 6.699
   miljoen tegenover 4.145 miljoen dividend, een dekking van 1,62 keer.
-- **Eerstvolgende dividenddag:** 15 september 2026 (dzień dywidendy), registratiedatum
-  17 september, betaaldatum 8 oktober 2026.
+- **Eerstvolgende dividenddag:** najaar 2027; het dividend over 2025 is op 8 oktober 2026 betaald.
 - **Oordeel houdbaarheid:** houdbaar maar niet onaantastbaar. De dekking uit de
   winst is met 1,62 keer comfortabel en de Solvency II-ratio van 230% ligt ruim
   boven het eigen doel van 200%. Maar de historie laat twee onderbrekingen zien
@@ -781,7 +790,7 @@ berekend omdat PZU 2021 niet heeft herzien.*
   zijn geen aandeleninkopen, geen aandelenemissies en geen aandelencompensatie,
   dus alles wat de aandeelhouder terugkrijgt loopt via deze regel. Over de
   afgelopen tien jaar is er 24,3 miljard zloty uitgekeerd op een huidige
-  beurswaarde van 62,3 miljard; sinds de beursgang in 2010 gaat het volgens PZU
+  beurswaarde van 58,3 miljard; sinds de beursgang in 2010 gaat het volgens PZU
   zelf om 33,1 miljard zloty, oftewel 38,26 zloty bruto per aandeel tot mei
   2025 — meer dan de emissiekoers van 31,25 zloty op de huidige aandelenbasis. De groei oogt indrukwekkend met 14,67% per jaar,
   maar dat cijfer begint in het uitzonderlijk lage jaar 2016 (1,40 zloty, 62%
@@ -835,17 +844,15 @@ berekend omdat PZU 2021 niet heeft herzien.*
   waarschijnlijk niet stand in de zin dat PZU de grootste blijft in elk
   deelsegment.
 
-- **Erosierisico's.** Vier. De vergelijkingssites hebben de motorverzekering in
+- **Erosierisico's.** Drie. De vergelijkingssites hebben de motorverzekering in
   Polen tot een prijsproduct gemaakt, waarmee het distributievoordeel van het
   agentennetwerk in dat segment aan waarde verliest. Warta, met Talanx als
   moeder, groeide in 2025 met twintig procent tegen ongeveer twee procent voor
   PZU en heeft daarmee laten zien dat marktaandeel te koop is. De opkomst van
   telematica en gedragstarifering geeft nieuwkomers toegang tot risicoselectie
-  waarvoor PZU zijn historische schadedatabase nodig had. En ten slotte kan de
-  aangekondigde reorganisatie de moat zelf raken: als de verzekeringsactiviteit
-  wordt afgesplitst en onder een bankholding komt te hangen, verandert de
-  aansturing, de kapitaalallocatie en mogelijk de merkarchitectuur van het
-  bedrijf dat die moat draagt.
+  waarvoor PZU zijn historische schadedatabase nodig had. Een vierde
+  risico uit versie 1.0, de splitsing onder een bankholding, is vervallen: het plan
+  met Bank Pekao is op 25 november 2026 beëindigd.
 
 ---
 
@@ -904,9 +911,9 @@ met een prijs bekendgemaakt.*
   balanstotaal sprong van 125 miljard in 2016 naar 317 miljard in 2017 — en ze
   leveren nu bijna een derde van het operationele resultaat, maar ze hebben de
   onderneming ook onbegrijpelijk gemaakt voor beleggers en kapitaal vastgezet
-  dat niet aan verzekeren wordt besteed. Dat de staat nu zelf een reorganisatie
-  ontwerpt die 15 tot 20 miljard zloty aan overtollig kapitaal moet vrijmaken,
-  is impliciet de erkenning dat die structuur kapitaal opsluit. De recente
+  dat niet aan verzekeren wordt besteed. Een plan om 15 tot 20 miljard zloty vrij
+  te maken door samenvoeging met Pekao is op 25 november 2026 afgeblazen, omdat er
+  geen zicht was op de nodige wetten. De recente
   overname van MetLife Ukraine, marktleider in Oekraïens levensverzekeren met
   ongeveer de helft van die markt, 900.000 klanten, 99 miljoen euro eigen
   vermogen en een gemiddeld rendement van 20% over 2023-2025, is daarentegen
@@ -1063,204 +1070,87 @@ telt. Beide cijfers zijn juist; ze meten iets anders.*
 
 ### Graham
 - **Oordeel:** GEDEELTELIJK
-- **Graham number:** 82,06 (wortel uit 22,5 × EPS TTM van 7,50 × boekwaarde van 39,89)
-- **Margin of safety %** (t.o.v. huidige koers): 12,0
-- **Toelichting.** PZU voldoet aan de belangrijkste kwantitatieve eisen van
-  Graham's defensieve belegger op één na. De koers-winstverhouding van 9,62 ligt
-  ruim onder de grens van vijftien; er is een ononderbroken dividendhistorie met
-  één onderbreking in tien jaar; de winst is over de periode fors gegroeid; en
-  de balans van de verzekeringstak is met een Solvency II-ratio van 230%
-  aanmerkelijk sterker dan de wettelijke eis. De koers-boekwaardeverhouding van
-  1,81 haalt Graham's grens van 1,5 niet, wat de hoogste score blokkeert. Het
-  Graham-getal van 82,06 ligt 12,0% boven de koers, dus er is een veiligheidsmarge
-  maar geen ruime. De rubriek uit hoofdstuk 9 kent geen botsing bij dit
-  framework: regel 5 valt af op de boekwaarde, regel 4 (P/E ≤ 15 én P/B ≤ 2,0)
-  wordt gehaald, dus de cascade stopt daar.
+- **Graham number:** 79,78
+- **Margin of safety %** (t.o.v. de waarde in het basisscenario): 3,5
+- **Toelichting.** Graham wilde hooguit 15 keer de winst betalen; PZU kost er 9,8. Hij wilde hooguit 1,5 keer het eigen vermogen betalen; hier is het 1,64. Daardoor valt de hoogste score af. Tot 2 keer het eigen vermogen past score 4. Het Graham-getal is 79,78, 18% boven de koers. Dat is een klein kussen. De balans is sterk genoeg: de Solvency II-ratio is 241%, waar 100% wettelijk nodig is. Het dividend werd in tien jaar één keer overgeslagen.
 - **Score (1-5):** 4
 
 ### Buffett / Munger
 - **Oordeel:** GEDEELTELIJK
 - **ROIC structureel boven WACC?** true
-- **Toelichting.** Het rendement op eigen vermogen lag in elk van de laatste
-  vijf boekjaren boven de vermogenskostenvoet van 10,53%: 18,6% in 2021, 19,5%
-  in 2022, 20,6% in 2023, 17,2% in 2024 en 19,8% in 2025. Dat is precies wat
-  Buffett zoekt en het is bij PZU aantoonbaar structureel, niet cyclisch. Waar
-  de casus struikelt is bij het woord "begrijpelijk". PZU is op papier een
-  verzekeraar, maar de geconsolideerde jaarrekening wordt gedomineerd door twee
-  banken waarvan het een minderheid bezit, het minderheidsbelang op de balans is
-  even groot als het eigen vermogen van de aandeelhouders, en de eigenaar met
-  34,2% werkt aan een wetgevingstraject dat de onderneming in tweeën knipt. Een
-  belegger die dit bedrijf denkt te begrijpen omdat hij verzekeren begrijpt,
-  begrijpt het niet. De moat is bovendien NARROW en niet WIDE, wat de scores 4
-  en 5 uitsluit. De prijs is met 14,1 keer de uitkeerbare kasstroom redelijk.
-  Cascade: regel 5 en 4 vallen af op de moat, regel 3 wordt volledig gehaald.
+- **Toelichting.** Voor een verzekeraar kijk je naar het rendement op eigen vermogen. Dat lag in de laatste vijf jaar tussen 17% en 21%, elk jaar boven de rendementseis van 11,1%. Over de laatste twaalf maanden is het 16,8%. De prijs is 13,7 keer de uitkeerbare winst, wat redelijk is. Buffett houdt van verzekeraars. Hij zou hier moeite hebben met de twee banken en met een staat die de baas benoemt. De moat is smal, dus een hogere score kan niet.
 - **Score (1-5):** 3
 
 ### Peter Lynch
-- **Categorie:** Stalwart. PZU is een grote, volwassen onderneming met
-  bescheiden groei en een hoog dividend — precies Lynch' beschrijving van het
-  type dat je koopt voor dertig procent koerswinst en dan weer verkoopt, niet
-  voor een tienbagger.
-- **Oordeel:** ONINTERESSANT
-- **PEG-ratio:** 2,02
-- **Toelichting.** De PEG van 2,02 volgt uit een koers-winstverhouding van 9,62
-  gedeeld door de verwachte winstgroei van 4,76% per jaar, zoals die uit de door
-  PZU gepubliceerde consensus rolt (6.140 miljoen in 2026 naar 6.738 miljoen in
-  2028). Dat ligt net boven Lynch' grens van twee en dus in de laagste categorie.
-  Twee kanttekeningen horen erbij. Lynch adviseerde voor inkomensaandelen zelf om
-  het dividendrendement bij de groei op te tellen; doe je dat, dan wordt de
-  verhouding (4,76 + 6,65) gedeeld door 9,62 en komt de gecorrigeerde PEG op
-  0,84, wat het aandeel juist aantrekkelijk zou maken. De rubriek uit hoofdstuk 9
-  schrijft echter de ongecorrigeerde PEG voor, en de laagste regel wordt hier
-  langs twee wegen bereikt: de PEG is groter dan twee én het verhaal is complex
-  in de zin die de rubriek bedoelt. Ik noteer die botsing expliciet, maar ze
-  verandert de uitkomst niet: beide wegen leiden tot dezelfde score.
-- **Score (1-5):** 1
+- **Categorie:** Stalwart
+- **Oordeel:** NEUTRAAL
+- **PEG-ratio:** 1,82
+- **Toelichting.** Analisten verwachten dat de winst van 6.164 miljoen in 2026 naar 6.850 in 2028 gaat, 5,4% per jaar. De koers-winstverhouding gedeeld door die groei is 1,82. Dat valt net binnen score 2; in augustus was het 2,02 en score 1. De verwachting is van september, vóór het zwakke derde kwartaal, dus de echte PEG is waarschijnlijk iets hoger. Het verhaal is niet eenvoudig. De vaste regel telt van boven naar beneden, en dan komt score 2 als eerste.
+- **Score (1-5):** 2
 
 ### Phil Fisher
 - **Oordeel:** GEMIDDELD
-- **Toelichting.** Fisher's vijftien punten draaien om producten met
-  groeipotentieel, een onderzoeks- en innovatiecultuur, margebescherming en
-  integriteit van het management. Op het derde punt scoort PZU goed: de
-  gecombineerde ratio van 86,2% en de levensmarge van 27,4% laten zien dat de
-  marge daadwerkelijk wordt beschermd, en dat is geen toeval maar het resultaat
-  van tariferingsdiscipline en schaal in de schadeafhandeling. Op het eerste
-  punt is het beeld gemengd: de gezondheidspijler groeide in 2025 met 14,4% naar
-  2,16 miljard zloty en de individuele beschermingsproducten in leven met 26,0%
-  in het tweede kwartaal van 2026, maar het hoofdproduct — motorverzekering —
-  krimpt. Op het tweede punt is geen oordeel mogelijk: PZU rapporteert geen
-  onderzoeks- en ontwikkelingsbudget, zodat de vergelijking met het
-  sectorgemiddelde die de rubriek vraagt niet kan worden gemaakt en de score van
-  drie, die een groeiend R&D-budget vereist, niet kan worden toegekend. Op het
-  vierde punt is het oordeel over management NEUTRAAL en niet STERK. Wat
-  overblijft is de omschrijving van regel twee: producten die groeien zonder
-  duidelijke moat-bescherming over de hele breedte.
+- **Toelichting.** Fisher zocht groei, vernieuwing en een beschermde marge. De zorgtak van PZU groeit, met 14% in 2025. Het hoofdproduct, de autoverzekering, krimpt en maakte in het derde kwartaal verlies. Een budget voor onderzoek publiceert PZU niet, dus daar valt niets te vergelijken. Het bestuur krijgt neutraal. Van zijn drie eisen is er dus geen duidelijk gehaald. Er blijft een bedrijf over met enkele groeiende onderdelen zonder harde bescherming, en dat is score 2.
 - **Score (1-5):** 2
 
 ### Magic Formula (Greenblatt)
 - **Oordeel:** GEMIDDELD
-- **Earnings yield %:** 9,85
-- **Return on capital %:** 17,5
-- **Toelichting.** Greenblatt sluit financiële instellingen expliciet uit van
-  zijn formule, omdat EBIT gedeeld door ondernemingswaarde en de
-  kapitaalrendementsmaatstaf op basis van werkkapitaal plus vaste activa bij een
-  bank of verzekeraar geen betekenis hebben. De twee assen zijn daarom vertaald
-  naar hun dichtstbijzijnde zinvolle equivalent: het winstrendement is de
-  genormaliseerde winst voor de aandeelhouder van 6.140 miljoen gedeeld door de
-  beurswaarde van 62.346 miljoen, en het rendement op kapitaal is het
-  genormaliseerde rendement op eigen vermogen van 17,5%. Dat winstrendement van
-  9,85% is hoog in absolute zin maar valt net onder de tienprocentsdrempel van
-  de hoogste categorie; het kapitaalrendement van 17,5% is voor een financiële
-  instelling uitstekend maar haalt de dertig- en vijftigprocentsdrempels niet
-  die op industriële bedrijven zijn geijkt. De cascade komt daarmee uit op de
-  regel die alleen een winstrendement boven vijf procent vraagt.
+- **Earnings yield %:** 10,16
+- **Return on capital %:** 16,8
+- **Toelichting.** Greenblatt liet banken en verzekeraars buiten zijn formule, omdat schuld daar iets anders betekent. Als vervanging gebruik ik de winst gedeeld door de beurswaarde en het rendement op eigen vermogen. De winst is 10,2% van de prijs, net boven zijn hoogste grens van 10%. Het rendement op kapitaal van 17% haalt de 30% en 50% voor score 4 en 5 niet. Die grenzen zijn gemaakt voor fabrieken en winkels. Score 3 vraagt alleen een winst boven 5% van de prijs.
 - **Score (1-5):** 3
 
 ### Moat
-- **Score (1-5):** 3 — NARROW MOAT met twee categorieën sterk (immateriële
-  activa en kostenvoordeel) en een rendement-kapitaalkostenspread van zeven tot
-  negen procentpunten, structureel over meer dan vijf jaar. De spread haalt de
-  tienprocentpuntendrempel niet die voor een score van vier nodig is, en het
-  moat-oordeel is niet WIDE.
+- **Score (1-5):** 3 — smalle moat met twee sterke categorieën. Het rendement ligt nu 5,8 procentpunt boven de rendementseis, net genoeg voor deze score (grens 5). In augustus was dat nog zeven tot negen punten.
 
 ### Management
-- **Score (1-5):** 3 — kapitaalallocatie GEMENGD. De uitvoering van het
-  dividendbeleid is goed, de twee grote overnames waren staatsbeleid, er is geen
-  aandelengebonden prikkel en er lopen vorderingen tegen een voormalige
-  bestuursvoorzitter. Regel 2 (materiële corporate-governancezorgen) is hier
-  eveneens van toepassing; conform de vastgelegde leesregel telt de eerste
-  treffer van boven, en dat is regel 3.
+- **Score (1-5):** 3 — de besteding van geld is gemengd: goed dividendbeleid, maar twee bankbelangen die om politieke redenen zijn gekocht en waarvoor na jaren praten geen oplossing is.
 
 ### Fair Value DCF
-- **Score (1-5):** 3 — de fair value in het basisscenario is 77,98 tegenover een
-  koers van 72,20, een opwaarts potentieel van 8,0%. Dat valt in de categorie
-  van nul tot vijftien procent.
+- **Score (1-5):** 3 — de waarde in het basisscenario ligt 3,6% boven de koers, tussen 0% en 15%.
 
 ### Fair Value IPO-gecorr.
-- **Score (1-5):** 3 — de beursgang was op 12 mei 2010, ruim meer dan tien jaar
-  geleden. Volgens de rubriek is de score dan gelijk aan die van de fair value
-  op DCF-basis. Er is geen IPO-correctie toegepast en die is ook niet nodig: er
-  is sinds 2010 geen aandeel uitgegeven of ingekocht en er was geen pre-IPO
-  schuldopbouw.
+- **Score (1-5):** 3 — de beursgang was in mei 2010, meer dan tien jaar geleden. De score volgt die van de DCF.
 
 ### Scorekaart totaal
-- **Totaalscore:** 25
+- **Totaalscore:** 26
 - **Max:** 45 (9 × 5)
-- **Eindoordeel:** **HOLD** (25 ligt boven de PASS-grens van 24 en onder de
-  KOOP-grens van 33; de score op Fair Value DCF is 3 en dus niet 1)
-- **Samenvatting.** PZU is een goed geleid verzekeringsbedrijf in een matig
-  aantrekkelijke markt, verpakt in een holdingstructuur die de helft van de
-  geconsolideerde winst aan iemand anders toebedeelt en waarvan de eigenaar
-  openlijk werkt aan opheffing. De kwaliteit van de operatie is niet het
-  probleem: zeven jaar een gecombineerde ratio onder de negentig procent, een
-  rendement op eigen vermogen dat structureel zeven tot negen procentpunten
-  boven de kapitaalkosten ligt, een dividend van bijna zeven procent en een
-  Solvency II-ratio van 230% zijn stuk voor stuk gezond. Het probleem is dat er
-  weinig groei tegenover staat — de consensus rekent op nog geen vijf procent
-  winstgroei per jaar — en dat de koers dat al grotendeels weerspiegelt. De
-  DCF geeft een fair value van 77,98 en dus 8,0% ruimte; de Earnings Power Value
-  van 67,54 ligt onder de koers, wat betekent dat de markt al een bescheiden
-  groeipremie betaalt. Het gemiddelde koersdoel van de twaalf analisten in PZU's
-  eigen consensus is 71,62 zloty, iets onder de huidige koers. De laagste scores
-  vallen op Lynch en Fisher en beide om dezelfde reden: dit is geen
-  groeiverhaal en het is geen eenvoudig verhaal.
+- **Eindoordeel:** **HOLD** (26 ligt tussen 24 en 33, en de DCF-score is geen 1)
+- **Samenvatting.** PZU is een redelijk bedrijf tegen een redelijke prijs. Geen enkele score is hoog door een echt voordeel, en geen enkele is heel laag. Het ene punt winst ten opzichte van augustus komt door de lagere koers-winstverhouding tegenover de verwachte groei, en zegt weinig. Belangrijker is dat het hele verhaal eenvoudiger is geworden. De ruil met Bank Pekao gaat niet door, dus wie PZU koopt, houdt PZU. Daar staat een zwakker jaar tegenover. De belangrijkste onzekerheid is of het derde kwartaal pech was of een nieuw niveau. De jaarcijfers en het dividendvoorstel in het voorjaar van 2027 geven het eerste antwoord. Zakt de basiswaarde meer dan 15% onder de koers, dan wordt het PASS. Dat gebeurt bij een winst rond 4,9 miljard zloty per jaar, 18% lager dan nu. Een koopje wordt het pas onder ongeveer 51 zloty.
 
 ---
 
 ## 8. Risico's
 
-| # | Omschrijving | Kans | Impact | DCF-aanname geraakt | Toelichting |
-|---|---|---|---|---|---|
-| 1 | De reorganisatie PZU-Pekao gaat door en de aandeelhouder ruilt PZU in voor aandelen Pekao plus nieuw uitgegeven papier | MIDDEN | GROOT | Alle; de waarderingseenheid zelf verdwijnt | Het plan splitst de verzekeringsactiviteit af in een werkmaatschappij, laat PZU SA als holding achter en fuseert die holding vervolgens in Bank Pekao, dat de beursgenoteerde entiteit blijft. Wie vandaag PZU koopt, koopt in dat scenario uiteindelijk een bank. Vier wetten moeten daarvoor worden gewijzigd. |
-| 2 | De reorganisatie gaat níét door en het overtollige kapitaal blijft opgesloten | MIDDEN | GROOT | Terminal groei en uitkeringscapaciteit | De aanvullende overeenkomst van december 2025 verlengde de einddatum tot 31 december 2027 en stelt als voorwaarde dat de wetgeving eind december 2026 gepubliceerd is en eind april 2027 in werking treedt; anders vervalt de intentieverklaring automatisch. In januari 2026 zei de minister van Staatsactiva dat er "geen zekerheid" is dat het in deze zittingsperiode lukt. |
-| 3 | Renteverlagingen drukken het beleggingsresultaat en de bijdrage van de banken | HOOG | MIDDEL | Groei fase 1 en genormaliseerde winst | De NBP-referentierente stond op 20 augustus 2026 op 4,00% en WIBOR 6M op 3,84%, ver onder de piek. In de eerste helft van 2026 daalde de bijdrage van Pekao en Alior aan de nettowinst van 1.020 naar 801 miljoen zloty, mede door lagere rente en uitspraken van het Europese Hof over consumentenkrediet. |
-| 4 | De motorverzekeringsmarkt verhardt niet en PZU blijft aandeel verliezen | HOOG | MIDDEL | Groei fase 1 en fase 2 | Warta nam in het eerste kwartaal van 2025 de leiding in motoraansprakelijkheid over en groeide in 2025 met twintig procent. PZU's omzet uit motoraansprakelijkheid en cascodekking daalde in het tweede kwartaal van 2026 elk met 5,7%. Marge boven volume werkt zolang de markt volgt; volgt zij niet, dan krimpt de portefeuille structureel. |
-| 5 | Politieke benoemingen en wisselend bestuur | HOOG | MIDDEL | Vermogenskostenvoet via de governancepremie | Vier bestuursvoorzitters in zes jaar, een aandeelhoudersbesluit van december 2025 om een vordering in te stellen tegen de voormalige bestuursvoorzitter, en een Sejm-zittingsperiode die in november 2027 afloopt. Elke regeringswisseling in Polen is historisch gevolgd door een bestuurswisseling bij PZU. |
-| 6 | Verhoging van de bankenbelasting en juridische risico's bij Pekao en Alior | MIDDEN | MIDDEL | Genormaliseerde winst | De voorgestelde verhoging van de vennootschapsbelasting voor banken kost Bank Pekao naar schatting ongeveer één miljard zloty in 2026, waarvan een vijfde via de consolidatie bij PZU's aandeelhouders terechtkomt. Daarbovenop komen de doorlopende gevolgen van Europese rechtspraak over consumentenkrediet. |
-| 7 | Natuurrampen en schade-inflatie | MIDDEN | MIDDEL | Gecombineerde ratio en dus de genormaliseerde winst | De overstroming van september 2024 kostte 404 miljoen zloty aan resultaat, waarvan 210 miljoen na belasting voor eigen rekening, en duwde de gecombineerde ratio van 86,6% naar 92,5%. Bijna 50.000 schademeldingen in één gebeurtenis. Klimaatgerelateerde frequentie is stijgend en herverzekering wordt duurder. |
-| 8 | Herziening van Solvency II per 2027 | MIDDEN | KLEIN | Uitkeringscapaciteit | PZU heeft zijn eigen doelratio al aangepast naar 180% na de wijziging van de richtlijn. De nieuwe regels treden in 2027 in werking en zijn een van de redenen die het ministerie noemt om het kapitaal via de reorganisatie vrij te maken. |
-| 9 | Oekraïne-exposure | LAAG | KLEIN | Groei fase 1 | De overname van MetLife Ukraine vergroot de blootstelling aan een land in oorlog. Het politieke risico is afgedekt met een polis van de Poolse exportkredietverzekeraar KUKE tegen onteigening, embargo, oorlog en transferbeperkingen, en de omvang is klein ten opzichte van de groep. |
+### Pre-mortem
+Het is december 2027 en het aandeel staat op 45 zloty. De winter bracht stormen en de zomer opnieuw hagel. De gecombineerde ratio bleef vier kwartalen boven 95%. PZU verhoogde de premies, waarna klanten naar Warta en vergelijkingssites liepen. De centrale bank verlaagde de rente verder, zodat ook de beleggingen en de banken minder opbrachten. Na de verkiezingen in het najaar verving de regering het bestuur, en het nieuwe bestuur verlaagde het dividend om een overname te betalen. Het derde kwartaal van 2026 bleek geen uitschieter maar het begin. Wij hadden de verliezen op autoverzekeringen gezien en noemden ze tijdelijk.
 
-**Verplicht risico-item — pre-IPO financial engineering.** Niet geconstateerd,
-en dat kan hier met meer stelligheid worden gezegd dan gebruikelijk. De
-beursgang was op 12 mei 2010, meer dan zestien jaar geleden, en het betrof een
-verkoop van bestaande aandelen door de staat en door Eureko, niet een uitgifte
-van nieuwe aandelen. Er is geen sprake geweest van schuldopbouw bij gelieerde
-partijen vóór de notering, geen dividendherkapitalisatie en geen aflossing van
-insiderschulden uit beursopbrengsten. Het aantal uitstaande aandelen is sinds de
-splitsing van november 2015 onveranderd op 863.523.000. Een IPO-correctie op de
-fair value is daarom niet van toepassing.
+### Risicoregister
 
-**Meest kwetsbare DCF-aanname.** De uitkomst hangt het sterkst aan de
-vermogenskostenvoet en pas daarna aan de groei. De gevoeligheidsmatrix in sectie
-12 laat zien dat de fair value bij de basisgroei van 4% loopt van 56,40 bij een
-kostenvoet van 13,5% tot 106,12 bij 8,5% — bijna een factor twee. Bij de
-gekozen 10,53% is de huidige koers al gerechtvaardigd bij een groei van iets
-onder 3%.
+| # | Omschrijving | Kans | Impact | Blijvend verlies | DCF-aanname geraakt | Toelichting |
+|---|---|---|---|---|---|---|
+| 1 | De schadelast blijft structureel hoger | MIDDEN | GROOT | JA | Startwinst | De gecombineerde ratio was 90,1% in negen maanden, tegen 85,8% een jaar eerder. In autoverzekeringen was hij in het derde kwartaal 101,4%. Reparaties en onderdelen worden elk jaar duurder. Hogere premies vangen dat pas na een jaar op. |
+| 2 | Lagere rente drukt de opbrengst van beleggingen en banken | HOOG | MIDDEL | NEE | Groei fase 1 | Het beleggingsresultaat daalde met 5%. Bij een lagere rente daalt ook de rendementseis, wat een deel van de waarde teruggeeft. |
+| 3 | PZU verliest marktaandeel aan Warta en vergelijkingssites | HOOG | MIDDEL | JA | Groei in alle fasen | Het aandeel in schadeverzekeringen ging van 32,1% in 2020 naar 29,2% begin 2026. PZU kiest voor marge boven omvang. Bij verlies op autoverzekeringen werkt dat maar half. |
+| 4 | De staat wisselt het bestuur of gebruikt PZU voor eigen doelen | HOOG | MIDDEL | JA | Rendementseis | Er waren vier bestuursvoorzitters in zes jaar, en in het najaar van 2027 zijn er verkiezingen. De regering denkt na over een nieuwe holding voor staatsbelangen. Wat dat voor PZU betekent, is niet bekend. |
+| 5 | De bankbelangen blijven vastzitten | HOOG | KLEIN | NEE | Uitkeringsdeel | Na het einde van het plan met Pekao is er geen nieuw plan. Er ligt voor ongeveer 17,4 miljard zloty aan aandelen die weinig met verzekeren te maken hebben. |
+| 6 | De bankenbelasting blijft hoog of stijgt verder | HOOG | KLEIN | JA | Startwinst | Het tarief ging van 19% naar 30% in 2026. De kosten zitten al in de winst waarmee dit rapport rekent. |
+| 7 | Een grote natuurramp | MIDDEN | MIDDEL | NEE | Startwinst | De overstroming van 2024 kostte 210 miljoen zloty na belasting. Zulke jaren drukken de winst, maar niet blijvend, tenzij ze vaker komen. |
+| 8 | De nieuwe Europese kapitaalregels kosten ruimte | MIDDEN | KLEIN | NEE | Uitkeringsdeel | PZU berekent dat de Solvency II-ratio in 2027 van 241% naar 208% gaat onder de nieuwe regels. Dat is nog boven het doel. |
+| 9 | Pre-IPO financial engineering | LAAG | KLEIN | NEE | geen | Niet geconstateerd. Bij de beursgang in 2010 verkochten de staat en Eureko bestaande aandelen. Sindsdien is er geen aandeel bijgekomen. |
 
-**Wat ik niet kon verifiëren.** De gecombineerde ratio en de levensmarge op
-groepsniveau voor 2016 tot en met 2018; de minderheidsbelangen per eind 2022 op
-MSSF 17-grondslag; de Solvency II-ratio's van 2019 en 2021; de prijs van de
-overname van MetLife Ukraine; en de precieze bonuscriteria van het bestuur, die
-in het remuneratierapport alleen in algemene bewoordingen staan.
+**Vervallen sinds versie 1.0:** de twee grootste risico's van augustus, dat de samenvoeging met Bank Pekao wel of juist niet door zou gaan. De letter of intent en alle bijbehorende afspraken zijn op 25 november 2026 beëindigd.
+
+**Meest kwetsbare aanname.** De rendementseis. Bij 9% in plaats van 11,1% is het aandeel 94 zloty waard, bij 13% nog 57. Daarna komt de startwinst: elke 100 miljoen scheelt 1,2 zloty.
 
 ---
 
 ## 9. These invalide bij
 
-De these dat PZU een redelijk geprijsde, hoogrenderende dividendbetaler is,
-klopt niet meer wanneer een van de volgende drie dingen gebeurt. Ten eerste:
-de reorganisatiewetgeving wordt vóór eind december 2026 gepubliceerd en de
-ruilverhouding met Bank Pekao wordt bekend — dan is de vraag niet langer wat
-PZU waard is maar wat de aandeelhouder ervoor terugkrijgt, en moet de analyse
-opnieuw. Ten tweede: de gecombineerde ratio in de Poolse schadetak stijgt twee
-opeenvolgende kwartalen boven 95% zonder dat er een natuurramp aan te wijzen
-valt, want dan is de tariferingsdiscipline die de moat draagt doorbroken en
-verdwijnt de rendementsspread boven de kapitaalkosten. Ten derde: het dividend
-over enig boekjaar zakt onder de vijftig procent van de winst of wordt
-overgeslagen zonder dat de toezichthouder daarom vraagt — dan is de kern van
-het rendement voor de aandeelhouder weg en is de waardering in deze analyse,
-die volledig op uitkeerbare kasstroom rust, niet langer geldig.
+- Gecombineerde ratio van de groep — twee kwartalen op rij boven 95% zonder natuurramp (was 94,3% in het derde kwartaal van 2026) · kwartaalpresentatie · eerste keer in het voorjaar van 2027
+- Dividend over 2026 — onder 4,50 zloty per aandeel (was 4,80; 4,50 is het eigen minimum in de strategie) · voorstel van het bestuur · voorjaar 2027
+- Marktaandeel in schadeverzekeringen — onder 28% (was 29,2%) · kwartaalpresentatie · elk kwartaal
+- Winst voor PZU-aandeelhouders over twaalf maanden — onder 5,0 miljard zloty (was 5,9) · kwartaalbericht · elk kwartaal
 
 ---
 
@@ -1300,22 +1190,13 @@ die volledig op uitkeerbare kasstroom rust, niet langer geldig.
 
 | Datum ca. | Omschrijving | Richting | Impact |
 |---|---|---|---|
-| 15-09-2026 | Dividenddag voor 4,80 zloty per aandeel; registratiedatum 17 september, betaling 8 oktober. De koers van 72,20 is nog cum-dividend en verliest op die dag mechanisch circa 6,6% | NEUTRAAL | MIDDEL |
-| 19-11-2026 | Resultaten derde kwartaal 2026; eerste toets of de gecombineerde ratio onder de negentig procent blijft terwijl de motorpremie krimpt | NEUTRAAL | MIDDEL |
-| 31-12-2026 | Uiterste datum waarop de vier wetswijzigingen voor de reorganisatie gepubliceerd moeten zijn; wordt die niet gehaald, dan komt de automatische beëindiging van de intentieverklaring in zicht | BINAIR | GROOT |
-| Q1 2027 | Fusie van dochter LINK4 in PZU SA, aangekondigd voor januari 2027; vereenvoudiging van de Poolse schadestructuur | POSITIEF | KLEIN |
-| Feb 2027 | Jaarcijfers 2026 en het dividendvoorstel; de consensus rekent op 4,90 zloty over 2026 en 5,24 over 2027 | POSITIEF | MIDDEL |
-| 30-04-2027 | Uiterste datum waarop de wetgeving in werking moet zijn getreden; anders vervalt de intentieverklaring met Bank Pekao automatisch | BINAIR | GROOT |
-| 2027 | Inwerkingtreding van de herziene Solvency II-richtlijn; PZU heeft zijn doelratio al naar 180% bijgesteld en dat kan uitkeringsruimte vrijmaken | POSITIEF | MIDDEL |
-| Najaar 2027 | Einde van de huidige Sejm-zittingsperiode en Poolse parlementsverkiezingen; historisch de sterkste voorspeller van een bestuurswisseling bij PZU | BINAIR | MIDDEL |
-| 31-12-2027 | Uiterste datum voor afronding van de fusie met Bank Pekao volgens de aanvullende overeenkomst van december 2025 | BINAIR | GROOT |
-| Onbekend, na regulatoire goedkeuring | Afronding van de overname van MetLife Ukraine, marktleider in Oekraïens levensverzekeren | POSITIEF | KLEIN |
-
-*De vier binaire punten hangen alle aan hetzelfde wetgevingstraject en zijn
-daarmee niet onafhankelijk van elkaar. Dat is precies de reden dat de
-kansverdeling over de scenario's in sectie 12 asymmetrisch is gemaakt: dertig
-procent op het pessimistische scenario in plaats van de gebruikelijke
-vijfentwintig.*
+| begin 2027 | Fusie van dochter LINK4 met PZU SA wordt ingeschreven; eenvoudiger en iets goedkoper | POSITIEF | KLEIN |
+| voorjaar 2027 | Jaarcijfers 2026; laat zien of de schade in het vierde kwartaal weer normaal was | BINAIR | GROOT |
+| voorjaar 2027 | Dividendvoorstel over 2026; analisten rekenden in september op 4,98 zloty | POSITIEF | MIDDEL |
+| 2027 | Nieuwe Solvency II-regels gaan in; PZU rekent op een ratio van 208% | NEUTRAAL | KLEIN |
+| juli 2027 | Aflossing van de oude lening van 2,25 miljard zloty met de nieuwe van 3 miljard | NEUTRAAL | KLEIN |
+| najaar 2027 | Poolse parlementsverkiezingen, vaak gevolgd door een nieuw bestuur bij PZU | BINAIR | MIDDEL |
+| onbekend | Nieuw plan voor de belangen in Pekao en Alior, of een holding voor staatsbelangen | BINAIR | GROOT |
 
 ---
 
@@ -1324,371 +1205,150 @@ vijfentwintig.*
 ### DCF-invoeren
 
 ```
-Basis            fcf=4420.8  shares=863.523  net_cash=0.0  gross_debt=0.0
-                 revenue=30882.0  koers=72.20  ipo_jaar=2010
-WACC             rf=5.24  erp=4.23  beta=0.99  crp=1.10  size_premium=0.0
+Basis            fcf=4266.7  shares=863.467  net_cash=0.0  gross_debt=0.0
+                 revenue=31655.0  koers=67.56  ipo_jaar=2010
+WACC             rf=5.40  erp=4.62  beta=0.99  crp=1.10  size_premium=0.0
                  cost_of_debt_pretax=5.64  tax_rate=21.60
-Pessimistisch    g1=1.00  g2=1.50  gt=2.00  wacc_adj=1.50   kans=30
-Basis            g1=4.00  g2=3.50  gt=3.00  wacc_adj=0.00   kans=50
-Optimistisch     g1=7.00  g2=5.00  gt=3.50  wacc_adj=-0.50  kans=20
-EPV              norm_ebit_margin=19.88  maintenance_capex=0.0  da=0.0
-                 norm_ebitda_margin=19.88
-Multiples        pe=9.62  pb=1.81  p_fcf=14.10  peg=2.02
-Rendement        roic=17.50  earnings_yield=9.85  roc_greenblatt=17.50
+Pessimistisch    g1=0.00  g2=1.00  gt=2.00  wacc_adj=1.50   kans=30
+Basis            g1=4.50  g2=3.50  gt=3.00  wacc_adj=0.00   kans=50
+Optimistisch     g1=7.00  g2=4.50  gt=3.50  wacc_adj=-0.50  kans=20
+EPV              norm_ebit_margin=18.72  maintenance_capex=0.0  da=0.0
+                 norm_ebitda_margin=18.72
+Multiples        pe=9.84  pb=1.64  p_fcf=13.67  peg=1.82
+Rendement        roic=16.85  earnings_yield=10.16  roc_greenblatt=16.85
 Kwalitatief      moat_oordeel=NARROW  moat_categorieen_sterk=2
                  management_oordeel=NEUTRAAL
                  capital_allocation=GEMENGD  insider_alignment_pct=0.001
                  roic_wacc_spread_5j_plus=true  structureel_dividend=true
                  debt_equity=0.211
-Eenheid          bedragen in PLN mln; percentages als getal (5.24 = 5,24%)
+Eenheid          bedragen in PLN mln; percentages als getal (5.40 = 5,40%)
+Opmerking        fcf is uitkeerbare winst, geen vrije kasstroom: 5.926 winst x 72%. Er wordt
+                 geen nettoschuld afgetrokken; schuld is bij banken een bedrijfsmiddel. De
+                 WACC is daarom gelijk aan de kostenvoet van het eigen vermogen. Zelfde opzet
+                 als in versie 1.0. debt_equity is nog de stand van 30 juni 2026.
 ```
 
-*Toelichting bij vier invoeren, want dit blok wijkt op één punt principieel af
-van dat van een industrieel bedrijf.*
-
-**`net_cash=0.0` en `gross_debt=0.0` zijn geen ontbrekende gegevens maar een
-bewuste modelkeuze.** Bij een verzekeraar met twee geconsolideerde banken bestaat
-er geen zinvolle nettoschuld: schuld is bij een bank het bedrijfsmiddel, en de
-561 miljard zloty aan balanstotaal is geen vrij besteedbaar geld. Een
-FCFF-model met een WACC waarin schuld een gewicht krijgt, zou hier een getal
-produceren dat niets meet. De waardering is daarom uitgevoerd als een
-kasstroom-naar-het-eigen-vermogen-model: de gedisconteerde kasstroom is het deel
-van de winst dat aan de aandeelhouder kan worden uitgekeerd, de disconteringsvoet
-is de kostenvoet van het eigen vermogen, en er wordt achteraf geen nettoschuld
-afgetrokken. Door schuld en kas beide op nul te zetten valt de WACC in het
-kanonieke script per definitie samen met de kostenvoet van het eigen vermogen en
-blijft de uitkomst reproduceerbaar. Dat is de standaardbehandeling voor
-financiële instellingen en ze is hier expliciet gemaakt in plaats van verstopt.
-
-**`fcf=4420.8` is uitkeerbare winst, geen vrije kasstroom.** Het getal is de
-genormaliseerde winst toerekenbaar aan de moeder van 6.140 miljoen zloty maal een
-uitkeringsfactor van 72%. Zie de DCF-toelichting hieronder voor de onderbouwing
-van beide componenten.
-
-**`norm_ebit_margin=19,88` is de genormaliseerde nettomarge**, niet een
-EBIT-marge: 6.140 gedeeld door de verzekeringsomzet van 30.882 miljoen. De
-posten `maintenance_capex` en `da` staan op nul omdat een verzekeraar geen
-onderhoudsinvestering in vaste activa kent die de verdiencapaciteit in stand
-houdt; de EPV is daarom rechtstreeks de genormaliseerde winst gedeeld door de
-kostenvoet van het eigen vermogen.
-
-**`debt_equity=0,211`** is de achtergestelde schuld van de groep (7.251 miljoen)
-gedeeld door het eigen vermogen van de moeder (34.446 miljoen). Het uitgegeven
-eigen schuldpapier van 25.461 miljoen is bewust niet meegeteld: dat is
-bankfunding van Pekao en Alior en geen financiering van de holding.
-
 ### WACC-componenten
-- **Risicovrije rente %:** 5,24
-- **Bron risicovrije rente:** de Poolse tienjaars staatsobligatie noteerde op
-  20 augustus 2026 op 5,96% (Trading Economics). De kasstromen zijn in zloty
-  gemodelleerd, dus de zloty-benchmarkrente is de juiste voet. Daarvan is de
-  aangepaste default spread van Polen van 0,72% afgetrokken, conform Damodaran's
-  voorschrift dat een staatsobligatie met kredietrisico geen risicovrije rente
-  is. Dat levert 5,24%. Het landenrisico komt vervolgens terug als aparte
-  country risk premium; het niet aftrekken zou dubbeltelling opleveren.
-- **Type:** spot (nominaal). De huidige tienjaarsrente ligt ruwweg 150
-  basispunten boven het tienjaarsgemiddelde, wat volgens het methodische
-  voorschrift om een afweging vraagt. De spotrente is aangehouden om twee
-  redenen. Een lagere, genormaliseerde rente zou de fair value verhógen, dus de
-  spotkeuze is de conservatieve. En bij een verzekeraar werkt de rente twee
-  kanten op: een hogere marktrente verhoogt niet alleen de disconteringsvoet
-  maar ook het beleggingsresultaat op de portefeuille die tegenover de
-  verplichtingen staat. De gevoeligheidsmatrix hieronder toont expliciet de
-  uitkomst bij 8,50% en 9,50%, wat het effect van een lagere renteomgeving
-  zichtbaar maakt.
-- **ERP %:** 4,23
-- **Bron ERP:** Damodaran, mature market equity risk premium, update van
-  5 januari 2026 (de Amerikaanse ERP van 4,46% minus de Amerikaanse default
-  spread van 0,23%).
+- **Risicovrije rente %:** 5,40
+- **Bron risicovrije rente:** Poolse staatsobligatie 10 jaar 6,12% (25 december 2026, tradingeconomics.com) min 0,72 voor het kredietrisico van Polen (Damodaran)
+- **Type:** spot (nominaal)
+- **ERP %:** 4,62
+- **Bron ERP:** Damodaran, 1 december 2026 (was 4,23)
 - **Beta (adjusted, Blume):** 0,99
-- **Bron beta:** TradingView, GPW:PZU, bèta over één jaar tegen de lokale markt:
-  0,99. De Blume-correctie (0,99 × 2/3 + 1/3) geeft 0,993 en verandert de
-  uitkomst dus niet.
-- **Type beta:** regressie tegen de lokale index. PZU is zestien jaar
-  beursgenoteerd en met een gemiddeld dagvolume van circa 1,8 miljoen aandelen
-  ruimschoots liquide genoeg voor een regressiebèta; een bottom-up bèta is
-  daarom niet nodig. Wel is bewust níét de bèta van 0,32 tot 0,35 gebruikt die
-  Investing.com en StockAnalysis rapporteren: die zijn gemeten tegen een
-  wereldindex in dollars en horen niet thuis in een zloty-CAPM tegen een
-  Poolse marktpremie. Ter controle is een bottom-up bèta berekend uit
-  Damodaran's sectorbèta's van januari 2026, gewogen naar winstbijdrage (68%
-  verzekeren tegen ongeveer 0,55, 32% bankieren tegen 0,76); die komt uit op
-  0,62 en na Blume-correctie op 0,75. De hogere, lokale bèta van 0,99 is
-  aangehouden omdat die de werkelijke koersbeweging van dit aandeel op deze
-  beurs meet en bovendien de conservatieve van de twee is.
-- **Country risk premium %:** 1,10 (Damodaran, Polen, rating A2, update
-  5 januari 2026). PZU haalt bijna negentig procent van zijn verzekeringsomzet
-  uit Polen en de rest uit de Baltische staten en Oekraïne, waarvan de
-  landenpremies hoger liggen; een omzetgewogen premie zou dus iets boven 1,10%
-  uitkomen. Het verschil is kleiner dan een tiende procentpunt op de
-  kostenvoet en is niet doorgevoerd.
-- **Size premium %:** null. De beurswaarde van 62,3 miljard zloty, ruwweg
-  14,6 miljard euro, ligt ver boven de grens van twee miljard waaronder een
-  omvangspremie van toepassing is.
-- **Cost of equity %:** **10,528** (5,24 + 0,99 × 4,23 + 1,10)
-- **Schuldkosten vóór belasting %:** 5,64 (WIBOR 6M van 3,84% plus de
-  couponopslag van 180 basispunten op PZU's enige eigen obligatielening)
-- **Schuldkosten na belasting %:** 4,422 (bij een effectief tarief van 21,6%)
+- **Bron beta:** TradingView, één jaar tegen de Poolse index, overgenomen uit versie 1.0 en niet opnieuw gemeten
+- **Type beta:** regressie tegen de lokale index. Een beta uit de sectorcijfers zou rond 0,75 liggen; de hogere is de voorzichtige keuze.
+- **Country risk premium %:** 1,10 (Polen, Damodaran)
+- **Size premium %:** geen
+- **Cost of equity %:** 11,07 (5,40 + 0,99 × 4,62 + 1,10)
+- **Schuldkosten na belasting %:** 4,42 (niet gebruikt in de weging)
 - **E/V gewicht %:** 100,00
 - **D/V gewicht %:** 0,00
-- **WACC %:** **10,528** (afgerond 10,53) — gelijk aan de kostenvoet van het
-  eigen vermogen, om de reden die in de toelichting bij het invoerblok staat.
-- **Sector WACC %:** voor Europese verzekeraars ligt de kostenvoet van het eigen
-  vermogen doorgaans tussen 8 en 10 procent; de 10,53% hier ligt daar net boven,
-  wat past bij een Poolse risicovrije rente die twee tot drie procentpunten
-  hoger is dan de Duitse.
-- **Illiquiditeitskorting %:** null. PZU zit in de WIG20 en verhandelt circa
-  1,8 miljoen aandelen per dag; er is geen liquiditeitsprobleem.
+- **WACC %:** 11,07
+- **Sector WACC %:** niet opnieuw opgezocht
+- **Illiquiditeitskorting %:** geen
 
 ### DCF model-specs
-- **Model type:** 2-fase (5 jaar plus 5 jaar) met een Gordon-terminal
-- **FCF-definitie:** kasstroom naar het eigen vermogen — uitkeerbare winst
-  toerekenbaar aan de moeder, verdisconteerd tegen de kostenvoet van het eigen
-  vermogen, zonder aftrek van nettoschuld
-- **Basis FCF:** 4.420,8 (genormaliseerd)
-- **Basis FCF na SBC:** 4.420,8 — er is geen aandelencompensatie bij PZU, dus
-  de correctie is nul
-- **FCF-type:** genormaliseerde uitkeerbare winst van 4.420,8 mln, berekend als
-  6.140 mln genormaliseerde winst maal een uitkeringsfactor van 72%
-- **Groei fase 1 % (jaar 1-5):** 4,00
-- **Groei fase 2 % (jaar 6-10):** 3,50
-- **Terminal groei %:** 3,00
-- **Terminal methode:** Gordon growth, met een exit-multiple als kruiscontrole
-- **Exit multiple gebruikt:** 10,0 keer de winst in jaar 10 (voor een
-  financiële instelling is een koers-winstverhouding de juiste exit-multiple;
-  EV/EBITDA heeft hier geen betekenis)
-- **Bron exit multiple:** PZU's eigen huidige koers-winstverhouding van 9,62 en
-  de band van 9 tot 11 waarin grote Europese verzekeraars doorgaans noteren
-- **Terminal value Gordon growth:** 87.407
-- **Terminal value exit multiple:** 88.723 (10,0 × de winst in jaar 10 van 8.872)
-- **Terminal value % van totaal:** 50,2 — ruim onder de grens van 75%
-- **Terminal implied P/E:** 9,85 keer — vrijwel gelijk aan de huidige
-  koers-winstverhouding van 9,62 en aan de veronderstelde exit-multiple van
-  10,0. Het verschil tussen beide terminalmethoden is 1,5%, wat betekent dat de
-  Gordon-formule hier geen verborgen optimisme bevat.
-- **Terminal groei consistentie:** een terminal groei van 3,0% vereist bij een
-  rendement op eigen vermogen van 15% in de volwassen fase een herinvesteringsvoet
-  van 20% (g = herinvestering × rendement), oftewel een uitkeringsratio van 80%.
-  Het model rekent met 72% en houdt dus meer in dan strikt nodig — een
-  conservatieve inconsistentie, geen optimistische. De 3,0% ligt bovendien ruim
-  onder de nominale langetermijngroei van de Poolse economie, die bij een
-  inflatiedoel van 2,5% en reële groei van rond de 3% op ongeveer 5% uitkomt.
+- **Model type:** 2-fase (5 + 5 jaar) met eindwaarde
+- **FCF-definitie:** winst die aan PZU-aandeelhouders kan worden uitgekeerd
+- **Basis FCF:** 4.266,7
+- **Basis FCF na SBC:** 4.266,7 (er is geen beloning in aandelen)
+- **FCF-type:** winst over de laatste twaalf maanden (5.926) maal 72%
+- **Groei fase 1 %:** 4,5
+- **Groei fase 2 %:** 3,5
+- **Terminal groei %:** 3,0
+- **Terminal methode:** Gordon growth, met een koers-winstverhouding als controle
+- **Exit multiple gebruikt:** 10,0 keer de winst in jaar 10
+- **Bron exit multiple:** de huidige verhouding van PZU zelf (9,8)
+- **Terminal value Gordon growth:** 80.563
+- **Terminal value exit multiple:** 87.709
+- **Terminal value % van totaal:** 46,6
+- **Terminal implied P/E:** 9,2
+- **Terminal groei consistentie:** 3% eeuwige groei vraagt bij 15% rendement een vijfde van de winst. Het model houdt 28% in, dus er is ruimte.
 - **Mid-year convention:** true
-- **Aandelen uitstaand (mln):** 863,523
-- **Nettoschuld huidig:** 0 in het model; zie de toelichting bij het invoerblok
+- **Aandelen uitstaand (mln):** 863,467
+- **Nettoschuld huidig:** 0 in het model
 
 ### DCF-toelichting
 
-PZU is niet cyclisch in de zin die de methodiek bedoelt — het zit niet in bouw,
-grondstoffen, energie, scheepvaart, halfgeleiders of kapitaalgoederen — maar
-verzekeren kent wél een eigen cyclus, en 2025 was daarin een gunstig jaar. De
-gecombineerde ratio van 86,2% was de beste in zeven jaar en lag bijna vier
-procentpunten onder het gemiddelde van 2019 tot en met 2025. Het startpunt is
-daarom niet de gerapporteerde winst van 2025 van 6.699 miljoen zloty maar een
-genormaliseerd cijfer van 6.140 miljoen. Dat getal is de winstconsensus voor 2026
-van de twaalf instellingen die PZU zelf verzamelt en op zijn website publiceert,
-opgesteld per 2 juni 2026. Het is om drie redenen gekozen boven een eigen
-schatting. Het is de enige vooruitkijkende winst die uit een openbare, verifieerbare
-bron komt. Het ligt tussen de winst over de laatste twaalf maanden van 6.478
-miljoen en de verdubbelde eerste helft van 2026 van 6.018 miljoen, dus het wordt
-door de gerealiseerde cijfers aan beide kanten ingesloten. En het ligt 8,3% onder
-het piekjaar 2025, wat binnen de twintigprocentsgrens valt waarboven een
-rodevlagmelding vereist zou zijn. De sanity check via de marge komt uit op
-dezelfde orde: een genormaliseerde nettomarge van 19,9% op de verzekeringsomzet
-van 30.882 miljoen geeft 6.140 miljoen, tegen een gemiddelde MSSF 17-marge over
-2022 tot en met 2025 van 19,2%.
-
-De uitkeringsfactor van 72% is niet gekozen maar afgeleid uit drie ankers die
-dicht bij elkaar liggen. De gemiddelde uitkeringsratio over de tien boekjaren
-2016 tot en met 2025 was 68,1%, met een mediaan van ongeveer 63%. Het eigen
-dividendbeleid legt een ondergrens van 50% en een bovengrens van 80% vast — dat
-laatste omdat maximaal 20% mag worden gereserveerd. En de theoretisch houdbare
-uitkering bij een terminal groei van 3% en een rendement op eigen vermogen van
-15% is precies 80%. De 72% ligt tussen het historisch gerealiseerde en het
-theoretisch houdbare, en houdt daarmee ruimte voor de kapitaalopbouw die de
-komende Solvency II-herziening kan vragen.
-
-De groeiaannames sluiten aan bij vier ankers. De Poolse verzekeringsmarkt groeide
-in 2025 met 5,8% gewogen. De consensus rekent voor PZU zelf op 4,5% premiegroei
-en 4,76% winstgroei per jaar tot 2028. De verzekeringsomzet van de groep groeide
-over 2016-2025 met 4,82% per jaar. En het marktaandeel daalt structureel, wat
-betekent dat PZU langzamer groeit dan zijn markt. Het basisscenario van 4,0% in
-fase één en 3,5% in fase twee zit daarmee onder de marktgroei en op de consensus.
-Het pessimistische scenario van 1,0% modelleert de combinatie die op dit moment
-het meest waarschijnlijke ongunstige pad is: de NBP-rente daalt verder van de
-huidige 4,00%, het beleggingsresultaat en de bankbijdrage lopen terug — die
-bijdrage zakte in de eerste helft van 2026 al van 1.020 naar 801 miljoen — de
-motorportefeuille blijft krimpen, en het reorganisatiekapitaal blijft opgesloten.
-Daarbij hoort een kostenvoet die 1,5 procentpunt hoger ligt op 12,03%, wat een
-fair value van 52,23 geeft; dat scenario is bewust hard. Het optimistische
-scenario van 7,0% veronderstelt dat de reorganisatie doorgaat en de aangekondigde
-15 tot 20 miljard zloty aan kapitaal vrijkomt, dat de gezondheids- en
-buitenlandpijler doorgroeien in het huidige tempo, en dat de gecombineerde ratio
-onder de negentig procent blijft.
-
-Twee methodische controles zijn expliciet uitgevoerd. De kasbelasting is
-gecontroleerd volgens regel vijf: over 2025 werd 4.841 miljoen zloty betaald
-tegen een last van 3.855 miljoen, dus 25,6% méér dan de last. Er is dus geen
-belastingvakantie die de kasstroom opblaast, en omdat het model bovendien bij de
-nettowinst na belasting begint en niet bij de kasstroom, komt het verschil hoe
-dan ook niet in de fair value terecht. En de terminalwaarde is via twee wegen
-berekend: de Gordon-formule geeft 87.407, de exit-multiple van tien keer de winst
-in jaar tien geeft 88.723 — een verschil van anderhalf procent.
+De startwinst is 5.926 miljoen zloty, het totaal van de laatste twaalf maanden. In augustus was dat 6.140 miljoen, de verwachting van analisten voor 2026. Die verwachting is achterhaald na het zwakke derde kwartaal. De 5.926 bevat dus de hagel van augustus, maar ook een goed vierde kwartaal van 2025. Ik zie het als een redelijk gemiddelde. De groei in de eerste vijf jaar gaat van 4,0% naar 4,5%, omdat het startpunt lager ligt en een deel herstel is. Analisten rekenden in september op 5,4% per jaar. Het deel dat wordt uitgekeerd blijft 72%, tussen het gemiddelde van tien jaar (68%) en het maximum van het eigen beleid (80%). Het pessimistische scenario is strenger dan in augustus: vijf jaar zonder groei. Van een belastingvoordeel is geen sprake; in 2025 betaalde PZU meer belasting dan het verschuldigd was. De eindwaarde wordt nu over tien jaar teruggerekend in plaats van negen en een half.
 
 ### 5-jaars projectie
 
-De kolommen van het standaardsjabloon (EBIT, NOPAT, capex, mutatie werkkapitaal,
-aandelencompensatie) hebben bij een verzekeraar geen betekenis en zijn vervangen
-door de reeks die het model daadwerkelijk gebruikt.
-
 | Jaar | Verzekeringsomzet | Omzetgroei % | Winst (moeder) | Nettomarge % | Uitkeringsfactor % | Uitkeerbare kasstroom | EPS | Dividendcapaciteit p/a |
 |---|---|---|---|---|---|---|---|---|
-| 2027 | 33.724 | +4,5 | 6.386 | 18,9 | 72 | 4.597,6 | 7,39 | 5,32 |
-| 2028 | 35.241 | +4,5 | 6.641 | 18,8 | 72 | 4.781,5 | 7,69 | 5,54 |
-| 2029 | 36.827 | +4,5 | 6.907 | 18,8 | 72 | 4.972,8 | 8,00 | 5,76 |
-| 2030 | 38.485 | +4,5 | 7.183 | 18,7 | 72 | 5.171,7 | 8,32 | 5,99 |
-| 2031 | 40.216 | +4,5 | 7.470 | 18,6 | 72 | 5.378,6 | 8,65 | 6,23 |
+| 2027 | 33.079 | +4,5 | 6.193 | 18,7 | 72 | 4.458,7 | 7,17 | 5,16 |
+| 2028 | 34.568 | +4,5 | 6.471 | 18,7 | 72 | 4.659,4 | 7,49 | 5,40 |
+| 2029 | 36.124 | +4,5 | 6.763 | 18,7 | 72 | 4.869,0 | 7,83 | 5,64 |
+| 2030 | 37.749 | +4,5 | 7.067 | 18,7 | 72 | 5.088,1 | 8,18 | 5,89 |
+| 2031 | 39.448 | +4,5 | 7.385 | 18,7 | 72 | 5.317,1 | 8,55 | 6,16 |
 
-*De omzetreeks start bij een geschatte verzekeringsomzet van 32.272 miljoen over
-2026 (de gerealiseerde 30.882 van 2025 plus de 4,5% premiegroei uit de consensus)
-en groeit daarna met dezelfde 4,5%. De winstreeks volgt uit het DCF-model zelf,
-dat de genormaliseerde winst met 4,0% per jaar laat groeien.*
+*Startpunt zijn de laatste twaalf maanden tot en met september 2026.*
 
 ### Scenarios
 
 | Scenario | FCF-groei % | WACC % | Fair value | Upside % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | 1,00 | 12,03 | 52,23 | −27,7% | 30 |
-| Basis | 4,00 | 10,53 | 77,98 | +8,0% | 50 |
-| Optimistisch | 7,00 | 10,03 | 103,67 | +43,6% | 20 |
+| Pessimistisch | 0,00 | 12,57 | 44,56 | −34,1% | 30 |
+| Basis | 4,50 | 11,07 | 70,01 | +3,6% | 50 |
+| Optimistisch | 7,00 | 10,57 | 88,48 | +31,0% | 20 |
 
-- **Kansgewogen fair value:** **75,39** (+4,4% ten opzichte van de koers). De
-  kansverdeling wijkt af van de gebruikelijke 25/50/25 omdat het
-  wetgevingstraject rond de reorganisatie vier binaire momenten oplevert die
-  alle aan dezelfde onzekerheid hangen, en omdat de renteomgeving zich
-  aantoonbaar in de ongunstige richting beweegt. Het pessimistische scenario
-  krijgt daarom dertig procent en het optimistische twintig.
+- **Kansgewogen fair value:** 66,07 (−2,2% ten opzichte van de koers)
+- **Koers naast de scenario's:** De koers van 67,56 ligt tussen pessimistisch (44,56) en basis (70,01), vlak onder basis. Er is 34% te verliezen en 31% te winnen als het tegen- of meezit. Dat is een eerlijke prijs zonder veiligheidsmarge.
+- **Toets van het pessimistische scenario:** Het slechtste jaar was 2020. De winst daalde toen met 42% door corona, en het dividend over 2019 werd geschrapt. Een jaar later was de winst terug. Het pessimistische scenario kent geen val van 42%, maar ook geen herstel: vijf jaar stilstand en daarna 1% groei, met een hogere rendementseis. Over tien jaar is de winst dan na inflatie bijna een vijfde lager. Dat is erger dan één slecht jaar dat weer goedkomt.
 
 ### Reverse DCF
-- **Impliciete groei %:** 2,73 (uitkeerbare kasstroom in fase 1 en 2, bij een
-  terminal groei van 3,0% en een kostenvoet van 10,53%)
-- **Historische FCF CAGR %:** de winst toerekenbaar aan de moeder groeide met
-  14,72% per jaar over 2016-2025 en met 11,07% over 2018-2025; het dividend per
-  aandeel met 8,72% per jaar over 2015-2025. Alle drie liggen ver boven de
-  impliciete 2,73%.
-- **Consensus groei %:** 4,76 per jaar over 2026-2028
-- **Interpretatie.** Om de huidige koers van 72,20 te rechtvaardigen hoeft de
-  uitkeerbare kasstroom van PZU maar met 2,73% per jaar te groeien — minder dan
-  de Poolse inflatiedoelstelling van 2,5% plus enige reële groei, ruim onder de
-  consensus van 4,76% en ver onder alles wat het bedrijf de afgelopen tien jaar
-  heeft gerealiseerd. De markt prijst PZU dus als een onderneming die nauwelijks
-  meer dan de inflatie bijhoudt. Dat is geen onredelijke verwachting voor een
-  marktleider die aandeel verliest in een markt die met bijna zes procent
-  groeit, en het verklaart waarom het opwaartse potentieel in het basisscenario
-  bescheiden is: er zit weinig lucht in de koers, maar er zit ook weinig
-  korting in.
+- **Impliciete groei %:** 3,59 (tien jaar, daarna 3,0%)
+- **Historische FCF CAGR %:** 14,7 winst voor aandeelhouders over 2016-2025; 8,7 dividend per aandeel over 2015-2025
+- **Consensus groei %:** 5,4 per jaar over 2026-2028
+- **Eindbeeld:** De koers klopt als de uitkeerbare winst in 2036 6,1 miljard zloty is, tegen 4,3 nu. Dat is ruim 40% meer in tien jaar. De premies groeiden de afgelopen negen jaar met 4,8% per jaar.
+- **Interpretatie:** De markt vraagt iets minder groei dan PZU in zijn premies laat zien. Dat klinkt haalbaar. Maar PZU verliest elk jaar een beetje marktaandeel, en de winst van dit jaar daalt. De eis is dus niet laag en niet hoog. In augustus was hij 2,7%. De koers is sindsdien minder gedaald dan de winst, dus je betaalt nu iets meer voor de toekomst.
 
 ### EPV (Bruce Greenwald)
-- **Genormaliseerde nettomarge %:** 19,88 (6.140 op een verzekeringsomzet van
-  30.882 miljoen)
-- **Genormaliseerde winst:** 6.140
-- **Maintenance capex:** 0 — een verzekeraar houdt zijn verdiencapaciteit niet
-  in stand met vervangingsinvesteringen in vaste activa maar met kapitaal, en
-  dat kapitaal zit al in de uitkeringsfactor
-- **Adjusted earnings power:** 6.140
-- **EPV totaal:** 58.322
-- **EPV per aandeel:** **67,54**
-- **Groeipremie %:** de fair value in het basisscenario van 77,98 ligt 15,5%
-  boven de EPV; de koers van 72,20 ligt 6,9% boven de EPV.
-- **Interpretatie.** De EPV is de waarde van PZU als het bedrijf nooit meer
-  groeit en zijn hele winst uitkeert. Die komt uit op 67,54 zloty, oftewel 6,5%
-  onder de huidige koers. De markt betaalt dus een groeipremie van bijna zeven
-  procent. Dat is weinig — bij veel kwaliteitsbedrijven bedraagt die premie
-  tientallen procenten — maar het betekent wel dat de belegger op deze koers
-  niet meer gratis groei krijgt. De EPV vormt daarmee de ondergrens van de
-  waarderingsbandbreedte en verankert het HOLD-oordeel: het aandeel is niet
-  duur, maar er is geen kussen.
+- **Genormaliseerde nettomarge %:** 18,72
+- **Genormaliseerde winst:** 5.926
+- **Maintenance capex:** 0 (een verzekeraar heeft kapitaal nodig, geen machines)
+- **Adjusted earnings power:** 5.926
+- **EPV per aandeel:** 61,98
+- **Groeipremie %:** 13,0
+- **De koers in twee stukken:** Van de 67,56 betaal je 61,98 voor het bedrijf zoals het nu is en 5,58 voor groei. Dat laatste is 8% van de koers. PZU verdient op nieuw geld meer dan het kost, dus groei is iets waard. Er is alleen weinig van.
 
 ### Andere methoden
-- **DDM uitgevoerd?** true. Het dividendgroeimodel van Gordon met een verwacht
-  dividend van 4,90 zloty over 2026 uit de consensus en een kostenvoet van
-  10,53% geeft 65,09 zloty bij 3,0% eeuwige dividendgroei, 57,46 bij 2,0% en
-  69,72 bij 3,5%. Alle drie liggen onder de koers. Dat is consistent met de EPV
-  en met de reverse DCF, en het bevestigt dat de markt PZU niet als
-  onderwaardering prijst maar hoogstens als redelijk geprijsd. Het model is niet
-  in de synthese gewogen omdat het de opgesloten kapitaaloverschot van 15 tot 20
-  miljard zloty definitiegewijs negeert; het staat hier als kruiscontrole.
-- **SOTP uitgevoerd?** false. Een som-der-delen zou hier verleidelijk zijn
-  omdat PZU letterlijk uit een verzekeraar en twee bankbelangen bestaat, maar
-  de marktwaarde van de belangen in Pekao en Alior is niet uit een geopende bron
-  vastgesteld, en een SOTP op geschatte waarden zou de bronregels van deze
-  methodiek schenden. Genoteerd als openstaand werkpunt.
+- **DDM uitgevoerd?** true. Met het verwachte dividend van 4,98 zloty en eeuwige groei van 2,0%, 3,0% of 3,5% komt de waarde op 55, 62 of 66 zloty. De koers past bij een dividend dat met ruim 3,5% per jaar groeit.
+- **SOTP uitgevoerd?** true, voor het eerst.
+
+| Onderdeel | Berekening | Waarde (mln zloty) | Per aandeel |
+|---|---|---|---|
+| 20% van Bank Pekao | 20% × 60.998 | 12.200 | 14,13 |
+| 31,91% van Alior Bank | 31,91% × 16.189 | 5.166 | 5,98 |
+| Verzekeraar, 10 keer de winst | 10 × 4.259 | 42.587 | 49,32 |
+| **Totaal** | | 59.952 | **69,43** |
+
+*Koersen van 23 december 2026. De winst van de verzekeraar is die van negen maanden 2026 zonder de banken (3.194 miljoen), omgerekend naar een heel jaar. Tien keer is een eigen aanname, gelijk aan wat PZU als geheel kost.*
+
+De bankbelangen zijn samen 17,4 miljard zloty waard, 30% van de beurswaarde. Voor de verzekeraar zelf betaalt de markt dan 9,6 keer de winst. Er is dus geen verborgen korting. Dat maakt de teleurstelling over het afgeblazen plan kleiner: ook apart zijn de delen ongeveer waard wat het geheel kost.
 
 ### Synthese fair value
-- **Bandbreedte laag:** 67,54
-- **Bandbreedte centraal:** **74,62**
-- **Bandbreedte hoog:** 77,98
+- **Bandbreedte laag:** 44,56
+- **Bandbreedte centraal:** **67,89**
+- **Bandbreedte hoog:** 88,48
 - **Methode-gewichten:** DCF 50% / EPV 30% / Multiples 20%
 - **Margin of safety vereist %:** 25
-- **Koopniveau:** **55,97** (74,62 × 0,75)
-- **Synthese-toelichting.** De DCF krijgt de helft en niet meer, om twee redenen.
-  De terminalwaarde bepaalt 50,2% van de uitkomst, wat op zichzelf gezond is,
-  maar de hele berekening staat of valt met de aanname dat PZU over tien jaar
-  nog bestaat als de entiteit die vandaag genoteerd staat — en dat is precies
-  wat de aangekondigde reorganisatie onzeker maakt. De EPV krijgt dertig procent
-  als tegenwicht: die maatstaf negeert groei volledig, komt uit op 67,54 en
-  verankert de bandbreedte aan de onderkant. De multiples krijgen twintig procent
-  op basis van de gerechtvaardigde koers-boekwaardeverhouding: (17,5 − 3,0)
-  gedeeld door (10,53 − 3,0) geeft 1,926, wat maal de boekwaarde van 39,89 zloty
-  op 76,84 uitkomt. Die drie methoden liggen opvallend dicht bij elkaar — tussen
-  67,54 en 77,98 — en dat is zelf de belangrijkste conclusie: PZU is niet
-  moeilijk te waarderen, het is gewoon ongeveer correct geprijsd. Het gewogen
-  resultaat van 74,62 ligt 3,4% boven de koers van 72,20 en vrijwel gelijk aan
-  het gemiddelde koersdoel van 71,62 uit PZU's eigen analistenconsensus. De
-  vereiste veiligheidsmarge van 25% ligt aan de bovenkant van de gebruikelijke
-  band en is gerechtvaardigd door drie dingen: een grootaandeelhouder die de
-  vennootschap wil opheffen zonder dat de ruilverhouding bekend is, vier
-  bestuursvoorzitters in zes jaar, en een grondslagbreuk in de cijferreeks die
-  vergelijking over tien jaar bemoeilijkt. Dat brengt het koopniveau op 55,97
-  zloty — een koers die het aandeel in de afgelopen twaalf maanden nog heeft
-  gezien.
-
-**Let op de dividenddatum.** De koers van 72,20 waartegen alle bovenstaande
-percentages zijn berekend, is cum-dividend: het recht op 4,80 zloty zit er nog
-in en gaat er op 15 september 2026 af. Puur mechanisch daalt de koers dan naar
-circa 67,40, waarmee het dividendrendement op de ex-koers 7,12% wordt en het
-opwaartse potentieel in het basisscenario optisch toeneemt. Dat is geen
-waardecreatie: de fair value daalt met hetzelfde bedrag. Wie deze analyse na
-15 september leest, moet zowel de koers als elke fair value in deze sectie met
-4,80 zloty verlagen voordat hij ze vergelijkt.
+- **Koopniveau:** **50,92** (67,89 × 0,75)
+- **Synthese-toelichting.** De DCF geeft 70,01 zloty, de EPV 61,98 en de vuistregel op basis van de boekwaarde 71,48. De losse delen komen op 69,43. Alles ligt tussen 62 en 71 zloty, rond de koers. Dat is de belangrijkste uitkomst: PZU is niet moeilijk te waarderen, het is gewoon goed geprijsd. De gewichten zijn gelijk aan die in augustus. De gevraagde korting van 25% blijft, ook nu het plan met Pekao weg is, omdat de staat nog steeds beslist wie er bestuurt. Het koopniveau van 51 zloty ligt ver onder de koers. Het aandeel kwam daar het laatste jaar niet in de buurt: de laagste koers was 56,99.
 
 ### Gevoeligheid (DCF)
 
-Fair value per aandeel; rijen = groeivoet fase 1 (met fase 2 een half procentpunt
-lager en een terminal groei van 3,0%), kolommen = kostenvoet van het eigen
-vermogen.
+Waarde per aandeel. Rijen: groei in jaar 1 tot en met 5. In jaar 6 tot en met 10 is de groei één punt lager (bij 1% gelijk), daarna 3,0%.
 
-| groei \ WACC | 8,50% | 9,50% | 10,53% | 11,50% | 12,50% | 13,50% |
+| groei \ WACC | 9,00% | 10,00% | 11,07% | 12,00% | 13,00% | 14,00% |
 |---|---|---|---|---|---|---|
-| 1,0% | 84,11 | 72,00 | 62,86 | 56,26 | 50,84 | 46,45 |
-| 2,5% | 94,46 | 80,49 | 69,98 | 62,39 | 56,19 | 51,16 |
-| 4,0% | 106,12 | 90,04 | **77,96** | 69,26 | 62,15 | 56,40 |
-| 5,5% | 119,23 | 100,77 | 86,90 | 76,94 | 68,81 | 62,25 |
-| 7,0% | 133,98 | 112,80 | 96,92 | 85,52 | 76,24 | 68,75 |
+| 1,0% | 74,32 | 64,36 | 56,40 | 51,05 | 46,39 | 42,56 |
+| 2,5% | 80,60 | 69,63 | 60,88 | 55,01 | 49,89 | 45,69 |
+| 4,5% | 93,74 | 80,53 | 70,01 | 62,97 | 56,85 | 51,84 |
+| 5,5% | 101,12 | 86,63 | 75,12 | 67,41 | 60,72 | 55,26 |
+| 7,0% | 113,30 | 96,70 | 83,52 | 74,72 | 67,08 | 60,86 |
 
-De matrix laat zien waar de gevoeligheid werkelijk zit. Bij de basisgroei van 4%
-loopt de fair value van 56,40 bij een kostenvoet van 13,5% tot 106,12 bij 8,5% —
-bijna een factor twee, puur op de disconteringsvoet. De groei doet veel minder:
-van 1% naar 7% groei bij de gekozen kostenvoet loopt de waarde van 62,86 naar
-96,92. Voor een Poolse belegger betekent dat concreet dat het rentepad van de
-NBP belangrijker is voor de waardering van dit aandeel dan de vraag of de
-premiegroei nu vier of vijf procent wordt. De cellen waar de fair value onder de
-koers van 72,20 zakt, staan rechtsonder: bij een kostenvoet van 11,5% of hoger
-in combinatie met groei onder 5,5% is het aandeel overgewaardeerd. De cel bij
-4,0% groei en 10,53% kostenvoet geeft 77,96 tegen de 77,98 uit het volledige
-model; het verschil van twee grosz komt doordat de matrix een vaste terminal
-groei van 3,0% en een fase-2-groei van 3,5% hanteert, wat toevallig vrijwel
-samenvalt met het basisscenario.
+De rendementseis doet meer dan de groei. Bij de groei van het basisscenario loopt de waarde van 94 naar 52 zloty als de eis van 9% naar 14% gaat.
 
 ---
 
@@ -1736,6 +1396,9 @@ schattingsbasis ingevuld en er is geen haallijst nodig geweest.
 
 | Datum | Omschrijving | URL |
 |---|---|---|
+| 2026-11 | Resultatenpresentatie derde kwartaal 2026 | https://www.pzu.pl/_fileserver/item/1579872 |
+| 2026-11 | Geconsolideerde jaarrekening derde kwartaal 2026 | https://www.pzu.pl/_fileserver/item/1579873 |
+| 2026-09-14 | Analistenconsensus 2026-2028 | https://www.pzu.pl/relacje-inwestorskie/akcje-i-obligacje/konsensus |
 | 2026-08-20 | Halfjaarbericht 2026 (SA-PSr): geconsolideerd financieel verslag Grupy PZU en PZU SA over het tweede kwartaal 2026 | https://www.pzu.pl/_fileserver/item/1574499 |
 | 2026-08-20 | Resultatenpresentatie tweede kwartaal 2026 (COR, levensmarge, aROE, Solvency II, segmentresultaten, strategiedoelen) | https://www.pzu.pl/_fileserver/item/1574498 |
 | 2026-06-18 | Besluit van de algemene vergadering over het dividend van 4,80 zloty per aandeel | https://www.pzu.pl/relacje-inwestorskie/akcje-i-obligacje/dywidenda |
@@ -1800,16 +1463,18 @@ schattingsbasis ingevuld en er is geen haallijst nodig geweest.
   ze alleen als doelen "ter verbetering van economisch-financiële indicatoren en
   van het maatschappelijk belang"; een koppeling aan rendement op kapitaal of
   vrije kasstroom kon niet worden vastgesteld.
-- Een som-der-delen-waardering. De beurswaarde van PZU's belangen in Bank Pekao
-  en Alior Bank is niet uit een geopende bron vastgesteld en is daarom niet
-  berekend.
+- *Versie 2.0:* de som der delen is nu wel berekend. Het belang van 31,91% in Alior is
+  bevestigd op een oudere pagina van Alior Bank en in een artikel van september 2026.
+- *Versie 2.0:* minderheidsbelang en balanstotaal per 30 september 2026 zijn niet
+  overgenomen. De beta is niet opnieuw gemeten. Er is geen verwachting van analisten
+  gevonden van ná de cijfers over het derde kwartaal.
 - De marktwaarde van het historische aandelenrendement (koersreeksen per
   jaareinde) om een tienjaars gemiddelde koers-winstverhouding te berekenen. In
   plaats daarvan is de gerechtvaardigde koers-boekwaardeverhouding uit
   rendement, groei en kapitaalkosten afgeleid.
 
 ### Peildatum analyse
-- 2026-08-20
+- 2026-12-27 (slotkoers 23-12-2026)
 
 ---
 
@@ -1817,6 +1482,14 @@ schattingsbasis ingevuld en er is geen haallijst nodig geweest.
 
 | Titel | URL | Type |
 |---|---|---|
+| Presentatie derde kwartaal 2026 | https://www.pzu.pl/_fileserver/item/1579872 | beursmelding |
+| Jaarrekening derde kwartaal 2026 | https://www.pzu.pl/_fileserver/item/1579873 | beursmelding |
+| Koers Bank Pekao | https://www.biznesradar.pl/notowania/PEKAO | aggregator |
+| Koers Alior Bank | https://www.biznesradar.pl/notowania/ALIOR-BANK | aggregator |
+| Aandeelhouders Alior Bank | https://www.aliorbank.pl/dodatkowe-informacje/relacje-inwestorskie/akcjonariat.html | overig |
+| Stand van het plan PZU en Pekao | https://rankia.pl/fuzja-pzu-i-pekao-2026-co-dalej-z-polaczeniem/ | nieuwsartikel |
+| Damodaran, risicopremie december 2026 | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm | onderzoeksrapport |
+| Poolse 10-jaarsrente | https://tradingeconomics.com/poland/government-bond-yield | aggregator |
 | Skonsolidowane sprawozdanie finansowe Grupy PZU 2025 | https://www.pzu.pl/_fileserver/item/1567949 | jaarverslag |
 | Skonsolidowane sprawozdanie finansowe Grupy PZU 2024 | https://www.pzu.pl/_fileserver/item/1559098 | jaarverslag |
 | Skonsolidowane sprawozdanie finansowe Grupy PZU 2023 | https://www.pzu.pl/_fileserver/item/1552377 | jaarverslag |
@@ -1884,10 +1557,22 @@ schattingsbasis ingevuld en er is geen haallijst nodig geweest.
 | Datum | Versie | Wijziging |
 |---|---|---|
 | 2026-08-20 | 1.0 | Eerste publicatie. Peildatum en koers van 20 augustus 2026, dezelfde dag waarop PZU het halfjaarbericht 2026 publiceerde. |
+| 2026-12-27 | 2.0 | Bijgewerkt tot en met het derde kwartaal van 2026. Koers 67,56 (was 72,20, met 4,80 dividend erin). Fair value basis 70,01 (77,98), kansgewogen 66,07 (75,39). Oordeel HOLD blijft, score 26 (25). Plan met Bank Pekao vervallen. Som der delen, leesblokken, pre-mortem en meetpunten toegevoegd. |
 
 ---
 
 ## Opmerkingen voor Claude Code
+
+**Bij versie 2.0 (27 december 2026)**
+
+- **De koers in StockScreen is oud.** De site toonde op 27 december 73,68, terwijl het slot op 23 december 67,56 was (biznesradar.pl). Het verschil met het rapport is dus geen fout in het rapport.
+- **Waarden uit versie 1.0 waren nog met dividend.** Trek 4,80 af voordat je ze met deze vergelijkt.
+- **De DCF-opzet is dezelfde** (uitkeerbare winst, geen nettoschuld). De eindwaarde wordt nu over tien jaar teruggerekend.
+- **Lynch ging van 1 naar 2** puur door de PEG van 1,82. Met een lagere verwachting na het derde kwartaal kan dat weer 1 worden (totaal 25). Het oordeel blijft HOLD.
+- **De moat-score 3 is krap**: het verschil tussen rendement en eis is 5,8 punt, de grens is 5.
+- Sectie 2, 6 en 10 zijn niet gewijzigd. In sectie 4 en 5 zijn alleen de zinnen over het plan met Pekao aangepast; de spreads daar rekenen nog met de oude eis van 10,53%. Punt 6 hieronder (som der delen) is afgehandeld, punt 8 (dividenddatum) is achterhaald.
+
+**Bij versie 1.0 (20 augustus 2026), ongewijzigd**
 
 **1. De URL-vorm van de HOOG-bronnen kan de validator laten struikelen.** De
 regel in `validate_structure.py` eist dat HOOG-URL's "jaarverslag", "annual" of

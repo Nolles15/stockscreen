@@ -366,7 +366,7 @@
         <a href="/" {% if request.path == '/' %}class="active"{% endif %}>Dashboard</a>
         {# Analyses, tussenchecks en het scorebord zijn drie kanten van dezelfde
            pijplijn; ze delen daarom één tab met subtabs op de pagina zelf. #}
-        <a href="/analyses" {% if request.path.startswith('/analyses') or request.path.startswith('/tussenchecks') or request.path == '/scorebord' %}class="active"{% endif %}>Onderzoek</a>
+        <a href="/onderzoek" {% if request.path == '/onderzoek' or request.path.startswith('/analyses') or request.path.startswith('/tussenchecks') or request.path == '/scorebord' %}class="active"{% endif %}>Onderzoek</a>
         <a href="/methode" {% if request.path.startswith('/methode') %}class="active"{% endif %}>Methode</a>
         {# "Wat nu?" en Triage staan als hulpmiddel op de instellingenpagina;
            de tab blijft dus oplichten als je daar bent. #}

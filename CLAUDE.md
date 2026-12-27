@@ -438,6 +438,19 @@ Dit is gevaarlijker dan de dual-listings die hierboven al staan (EXOR.AS, ACOMO.
 
 **Koersen vergelijken werkt niet om dit te vinden.** Silvano noteert 4,49 PLN in Warschau en 1,11 EUR in Tallinn: dezelfde waarde, andere valuta. De koers/winst is wél valuta-onafhankelijk en loopt alleen uiteen als de winst niet bij die koers hoort.
 
+## Onderzoeksoverzicht (`/onderzoek`, 27 december 2026)
+
+Eén regel per bedrijf met tussencheck, analyse, score, koers en waarde. Dit is wat Janco wil
+zien; de knop "Onderzoek" komt hier uit. Motor: `scorebord.overzicht()`.
+
+- **"Niet voor de website" in een document sluit deze site niet uit.** Al het eigen onderzoek
+  hoort hier te staan. Interne documenten (`_…`, `METHODE`, `TEMPLATE`, `README`) houdt
+  `analyses._is_intern` tegen.
+- **Tussencheck en analyse schrijven de ticker anders** (`ALFA.L` tegen `ALFA`). Koppelen gaat
+  uitsluitend via `analyses.analyse_bij_check()`.
+- **Pence worden ponden in de parser.** Ingenta en Bioventix staan in pence; de screener niet.
+- **De publiceer-workflow in fundamenteleanalyses werkt** (`CRON_TOKEN` staat er). Pushen is genoeg.
+
 ## Analyses-pagina (`/analyses`)
 
 Toont de fundamentele analyses uit de aandelenanalyse-pipeline; publiek, geen afscherming.
@@ -456,12 +469,6 @@ leesbare tekst in `~/.claude/settings.json` als toestemmingsregel en is door een
 gegaan. Roteren is hygiëne, geen storing — Janco heeft het bewust uitgesteld. **Niet
 ongevraagd oppakken.** Wie het later doet: nieuwe waarde op Fly, in beide GitHub-repo's,
 en daarna de oude regels uit settings.json halen.
-
-**Openstaand: de publiceer-workflow is nog niet actief.** `publiceer-analyses.yml` staat in
-de fundamenteleanalyses-repo en `APP_URL` is gezet, maar `CRON_TOKEN` ontbreekt daar nog.
-Daarvoor is **geen nieuw token nodig** — de bestaande waarde volstaat; dat is een andere
-handeling dan de geparkeerde rotatie. Tot die er staat blijft `scripts/sync_analyses.py`
-plus deploy de weg.
 
 **Analyses publiceren (2026-08-20) — geen deploy meer nodig.**
 `POST /api/analyses/sync` (X-Cron-Token) neemt analyses en tussenchecks aan, zet ze in

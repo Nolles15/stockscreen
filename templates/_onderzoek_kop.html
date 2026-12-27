@@ -1,7 +1,7 @@
 {# Gedeelde kop voor de drie onderzoekspagina's: subtabs plus één feitenregel
    over de stand van de pijplijn.
 
-   Verwacht in de context: `subtab` ('analyses' | 'tussenchecks' | 'scorebord')
+   Verwacht in de context: `subtab` ('overzicht' | 'analyses' | 'tussenchecks' | 'scorebord')
    en `pijplijn` (uit engine.scorebord.pijplijn_overzicht).
 
    De feitenregel noemt bewust ook wat er níét gemeten is. Dat de
@@ -37,6 +37,9 @@
 </style>
 
 <div class="onderzoek-tabs">
+  <a href="/onderzoek" {% if subtab == 'overzicht' %}class="active"{% endif %}>
+    Overzicht
+  </a>
   <a href="/analyses" {% if subtab == 'analyses' %}class="active"{% endif %}>
     Analyses <span class="telling">({{ pijplijn.n_analyses }})</span>
   </a>
@@ -48,6 +51,7 @@
   </a>
 </div>
 
+{% if subtab != 'overzicht' %}
 <p class="onderzoek-stand">
   {{ pijplijn.n_tussenchecks }} tussenchecks:
   {{ pijplijn.verdeling_tc.get('VERDIEPEN', 0) }} VERDIEPEN ·
@@ -64,3 +68,4 @@
   {{ pijplijn.verdeling_an.get('HOLD', 0) }} HOLD ·
   {{ pijplijn.verdeling_an.get('PASS', 0) }} PASS.
 </p>
+{% endif %}

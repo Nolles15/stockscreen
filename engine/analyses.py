@@ -120,7 +120,12 @@ def _parse_score(tekst: str) -> int | None:
     """
     m = re.search(r"\*\*Totaalscore[^\n]*", tekst)
     if not m:
-        return None
+        # Sommige rapporten hebben alleen de totaalrij van de scorekaarttabel:
+        # '| **Totaal** | **18 / 45** | **PASS** |' of '| **TOTAALSCORE** | ...'.
+        rij = re.search(r"^\|\s*\**(?:totaal|totaalscore)\**\s*\|\s*\**(\d{1,2})\b",
+                        tekst, flags=re.M | re.I)
+        score = int(rij.group(1)) if rij else None
+        return score if score is not None and score <= 45 else None
     waarde = m.group(0).split(":", 1)[-1]
     waarde = re.sub(r"\([^)]*\)", "", waarde)  # uitsplitsing tussen haakjes weg
     if "=" in waarde:
@@ -281,6 +286,21 @@ def _tussencheck_koers(koers: str | None) -> tuple[float | None, str | None]:
     return _parse_getal(koers), _valuta_uit(koers)
 
 
+def _in_pence(valuta_raw: str | None, koers_raw: str | None) -> bool:
+    """Staat dit rapport in pence in plaats van ponden?
+
+    Ingenta schrijft 'GBp (pence)' als valuta, Bioventix '1764 (pence)' als
+    koers met valuta GBP. De screener rekent in ponden; zonder omrekening
+    toonde de site bij Ingenta een potentieel van +19.424%.
+    """
+    return bool(re.match(r"GB[pX]\b", (valuta_raw or "").strip())
+                or re.search(r"\bpence\b", koers_raw or ""))
+
+
+def _pond(getal: float | None) -> str | None:
+    return None if getal is None else f"GBP {getal:.2f}".replace(".", ",")
+
+
 def _sectie_id(nr: int, titel: str) -> tuple[str, str]:
     """(anker-id, kort label voor de nav)."""
     return f"sectie-{nr}", _kort(titel)
@@ -315,6 +335,7 @@ def _parse_bestand(pad: str) -> dict:
     # Valuta-bullets bevatten soms een toelichting ('EUR (notering AEX);
     # rapportage USD'); voor prefixen is alleen de eerste code bruikbaar.
     valuta = _bullet(meta_tekst, "Valuta")
+    pence = _in_pence(valuta, _bullet(meta_tekst, "Koers op peildatum"))
     if valuta:
         code = re.match(r"([A-Z]{3})\b", valuta)
         valuta = code.group(1) if code else valuta
@@ -362,7 +383,17 @@ def _parse_bestand(pad: str) -> dict:
         # Vaste kleur per ticker voor het fallback-blokje als logo.dev
         # geen logo heeft — zelfde bedrijf houdt dezelfde kleur.
         "hue": sum(ord(c) for c in ticker_uit_naam) % 360,
+        # Een tussenanalyse: korter, en zonder de vijftien vaste secties.
+        "kort": "volgt niet het hele sjabloon" in re.sub(r"\s+", " ", execsum),
     }
+    if pence:
+        for veld in ("koers_getal", "fair_value_getal", "fair_value_kansgewogen", "epv"):
+            if analyse[veld] is not None:
+                analyse[veld] = round(analyse[veld] / 100, 6)
+        analyse["scenarios"] = {k: round(v / 100, 6) for k, v in analyse["scenarios"].items()}
+        analyse["valuta"] = "GBP"
+        analyse["koers"] = _pond(analyse["koers_getal"])
+        analyse["fair_value"] = _pond(analyse["fair_value_getal"])
 
     zichtbaar = []
     for titel, inhoud in secties:
@@ -411,10 +442,21 @@ def _laad(map_pad: str, bestandsnaam: str, parser) -> dict | None:
     return document
 
 
+def _is_intern(bestandsnaam: str) -> bool:
+    """Methodiek, sjablonen en voorstellen: geen onderzoek naar een bedrijf.
+
+    Ze staan in dezelfde map als de rapporten en komen dus mee bij het
+    publiceren. Hier tegenhouden werkt ongeacht langs welke weg ze binnenkwamen.
+    """
+    return (bestandsnaam.startswith(("_", "TRANSPARANTIE_"))
+            or bestandsnaam in {"TEMPLATE.md", "METHODE.md", "README.md"})
+
+
 def _bestanden(map_pad: str) -> list[str]:
     if not os.path.isdir(map_pad):
         return []
-    return sorted(f for f in os.listdir(map_pad) if f.endswith(".md"))
+    return sorted(f for f in os.listdir(map_pad)
+                  if f.endswith(".md") and not _is_intern(f))
 
 
 # ---------------------------------------------------------------------------
@@ -484,20 +526,37 @@ def _parse_tussencheck(pad: str) -> dict:
     }
 
 
+def analyse_bij_check(check_ticker: str, analyses: list[dict]) -> dict | None:
+    """De volledige analyse van hetzelfde bedrijf als deze tussencheck.
+
+    Tussenchecks heten sinds oktober 2026 naar het Yahoo-symbool (ALFA.L),
+    analyses naar de kale ticker (ALFA). Met een beursachtervoegsel moet het
+    symbool in het rapport staan, anders zou ING.L zich aan ING.AS hechten.
+    """
+    gezocht = (check_ticker or "").strip().upper()
+    for a in analyses:
+        symbolen = re.findall(r"[A-Z0-9][A-Z0-9.\-]*", (a.get("yahoo_symbol") or "").upper())
+        if gezocht == a["ticker"].upper() or ("." in gezocht and gezocht in symbolen):
+            return a
+    return None
+
+
 def get_alle_tussenchecks() -> list[dict]:
     """Kaartgegevens van alle tussenchecks, nieuwste datum eerst.
 
     Markeert per tussencheck of er inmiddels een volledige analyse bestaat, zodat
     de pagina daarnaar kan doorlinken zodra een VERDIEPEN is uitgediept.
     """
-    met_analyse = {a["ticker"].upper() for a in get_all_summaries()}
+    analyses = get_all_summaries()
     checks = []
     for bestand in _bestanden(TUSSENCHECKS_DIR):
         check = _laad(TUSSENCHECKS_DIR, bestand, _parse_tussencheck)
         if not check:
             continue
         kaart = {k: v for k, v in check.items() if k != "secties"}
-        kaart["heeft_analyse"] = check["ticker"].upper() in met_analyse
+        analyse = analyse_bij_check(check["ticker"], analyses)
+        kaart["heeft_analyse"] = analyse is not None
+        kaart["analyse_ticker"] = analyse["ticker"] if analyse else None
         checks.append(kaart)
     return sorted(checks, key=lambda c: c.get("datum") or "", reverse=True)
 
@@ -511,7 +570,9 @@ def get_tussencheck(ticker: str) -> dict | None:
             continue
         if gezocht in (check["ticker"].upper(), check["bestand_ticker"].upper()):
             check = dict(check)
-            check["heeft_analyse"] = get_analyse(check["ticker"]) is not None
+            analyse = analyse_bij_check(check["ticker"], get_all_summaries())
+            check["heeft_analyse"] = analyse is not None
+            check["analyse_ticker"] = analyse["ticker"] if analyse else None
             return check
     return None
 

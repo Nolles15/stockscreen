@@ -158,10 +158,13 @@ def test_elk_rapport_geeft_zijn_waardeniveaus_af():
 
     Ontbreekt er één, dan zwijgt regel C1 of C2 zonder foutmelding en denk je
     dat er niets aan de hand is. Alle 29 rapporten hebben ze; dat hoort zo te
-    blijven.
+    blijven. Softronic is een korte analyse zonder scenario's; die zegt dat er
+    zelf bij, en er wordt niets verzonnen om het gat te vullen.
     """
     for a in analyses_mod.get_all_summaries():
         t = a["ticker"]
+        if t == "SOF-B":
+            continue
         assert a.get("fair_value_kansgewogen") is not None, f"{t} mist de kansgewogen waarde"
         scen = a.get("scenarios") or {}
         for naam in ("pessimistisch", "basis", "optimistisch"):
@@ -225,7 +228,43 @@ def test_elk_rapport_levert_de_vijftien_secties():
     for samenvatting in analyses:
         a = analyses_mod.get_analyse(samenvatting["ticker"])
         nummers = [s["nr"] for s in a["secties"]]
-        assert nummers == list(range(1, 16)), f"{a['ticker']}: secties {nummers}"
+        # Een korte analyse heeft er minder, maar wel aaneengesloten vanaf 1.
+        assert nummers == list(range(1, len(nummers) + 1)), f"{a['ticker']}: secties {nummers}"
+        assert len(nummers) >= 9 if a["kort"] else len(nummers) == 15, (
+            f"{a['ticker']}: {len(nummers)} secties, kort={a['kort']}")
+
+
+def test_pence_wordt_ponden():
+    """De screener rekent in ponden. Ingenta en Bioventix staan in pence, en
+    zonder omrekening toonde de site een potentieel van +19.424%."""
+    ing = analyses_mod.get_analyse("ING")
+    assert (ing["valuta"], ing["koers_getal"], ing["fair_value_getal"]) == ("GBP", 0.655, 1.025)
+    assert ing["fair_value"] == "GBP 1,02" or ing["fair_value"] == "GBP 1,03"
+    assert ing["scenarios"]["optimistisch"] == 1.283
+    bvxp = analyses_mod.get_analyse("BVXP")
+    assert (bvxp["valuta"], bvxp["koers_getal"], bvxp["fair_value_getal"]) == ("GBP", 17.64, 13.75)
+    # MEGP staat al in ponden en moet dat blijven.
+    assert analyses_mod.get_analyse("MEGP")["fair_value_getal"] == 1.11
+
+
+def test_score_ook_uit_de_totaalrij():
+    assert analyses_mod._parse_score("| **Totaal** | **18 / 45** | **PASS** |") == 18
+    assert analyses_mod._parse_score("| **TOTAALSCORE** | **31 / 45** | **HOLD** |") == 31
+    assert analyses_mod._parse_score("| Totaal activa | 412 |") is None
+
+
+def test_interne_documenten_staan_niet_op_de_site():
+    for naam in ("_VOORSTEL_x.md", "TEMPLATE.md", "METHODE.md", "README.md", "TRANSPARANTIE_1.md"):
+        assert analyses_mod._is_intern(naam), naam
+    assert not analyses_mod._is_intern("ADBE.md")
+
+
+def test_tussencheck_vindt_zijn_analyse():
+    """ALFA.L (tussencheck) en ALFA (analyse) zijn hetzelfde bedrijf."""
+    lijst = [{"ticker": "ALFA", "yahoo_symbol": "ALFA.L"}, {"ticker": "ING", "yahoo_symbol": "ING.L"}]
+    assert analyses_mod.analyse_bij_check("ALFA.L", lijst)["ticker"] == "ALFA"
+    assert analyses_mod.analyse_bij_check("ING", lijst)["ticker"] == "ING"
+    assert analyses_mod.analyse_bij_check("ING.AS", lijst) is None
 
 
 def test_overzicht_toont_alle_rapporten():
@@ -247,7 +286,8 @@ def test_detailpagina_verbergt_interne_secties():
         assert r.status_code == 200, samenvatting["ticker"]
         assert not INTERNE_KOP.search(html), f"{samenvatting['ticker']}: interne sectiekop zichtbaar"
         assert "Yahoo symbol" not in html, f"{samenvatting['ticker']}: metadata-blok zichtbaar"
-        assert html.count('class="analyse-sectie"') == 15
+        verwacht = len(analyses_mod.get_analyse(samenvatting["ticker"])["secties"])
+        assert html.count('class="analyse-sectie"') == verwacht
 
 
 def test_ticker_lookup_is_hoofdletterongevoelig_en_veilig():

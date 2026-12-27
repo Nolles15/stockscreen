@@ -98,6 +98,29 @@ def test_onderzoekskop_op_alle_drie_de_paginas():
     print("  [OK] alle drie de onderzoekspagina's dragen de kop met subtabs")
 
 
+def test_overzicht_heeft_elk_bedrijf_een_keer():
+    """Alles wat er ligt staat erop, en geen bedrijf dubbel."""
+    from engine import analyses as am
+    regels = kern.overzicht([])
+    assert {r["link_an"] for r in regels if r["link_an"]} == {
+        f"/analyses/{a['ticker']}" for a in am.get_all_summaries()}
+    assert {r["link_tc"] for r in regels if r["link_tc"]} == {
+        f"/tussenchecks/{t['ticker']}" for t in am.get_alle_tussenchecks()}
+    namen = [r["naam"].lower() for r in regels]
+    dubbel = {n for n in namen if namen.count(n) > 1}
+    assert not dubbel, f"dubbel in het overzicht: {dubbel}"
+    html = _omgeving("/onderzoek").get_template("onderzoek.html").render(
+        regels=regels, subtab="overzicht", pijplijn=kern.pijplijn_overzicht(), config={})
+    assert html.count('class="oz-rij"') == len(regels)
+
+
+def test_overzicht_vergelijkt_nooit_twee_valutas():
+    rij = {"ticker": "ADBE", "name": "Adobe Inc.", "price": 200.0, "currency": "USD"}
+    adobe = lambda rijen: next(r for r in kern.overzicht(rijen) if r["link_an"] == "/analyses/ADBE")
+    assert adobe([dict(rij)])["ruimte"] == 33.0
+    assert adobe([dict(rij, currency="EUR")])["ruimte"] is None
+
+
 def test_pijplijn_overzicht_telt():
     p = kern.pijplijn_overzicht()
     assert p["n_analyses"] > 0 and p["n_tussenchecks"] > 0
@@ -113,5 +136,7 @@ if __name__ == "__main__":
     test_scorebord_rendert()
     test_scorebord_bevat_geen_javascript()
     test_onderzoekskop_op_alle_drie_de_paginas()
+    test_overzicht_heeft_elk_bedrijf_een_keer()
+    test_overzicht_vergelijkt_nooit_twee_valutas()
     test_pijplijn_overzicht_telt()
     print("\nAlle tests scorebord-pagina geslaagd.")

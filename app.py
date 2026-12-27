@@ -328,6 +328,21 @@ def _verrijk_met_actuele_koers(analyse: dict) -> dict:
     return analyse
 
 
+@app.route("/onderzoek")
+def onderzoek_overzicht():
+    """Alles wat er onderzocht is op één pagina, één regel per bedrijf."""
+    rijen = [{"ticker": r["ticker"], "name": r.get("name"),
+              "price": r.get("price"), "currency": r.get("currency")}
+             for r in db.get_dashboard_data()]
+    return render_template(
+        "onderzoek.html",
+        regels=scorebord_mod.overzicht(rijen),
+        subtab="overzicht",
+        pijplijn=scorebord_mod.pijplijn_overzicht(),
+        config=load_config(),
+    )
+
+
 @app.route("/analyses")
 def analyses_overzicht():
     """Overzicht van de fundamentele analyses uit analyses/*.md."""
