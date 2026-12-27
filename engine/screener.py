@@ -130,6 +130,44 @@ def _calc_hist_relative(hist_mult: list[dict], market_data: dict, iqr_mult: floa
     }
 
 
+def _calc_eigen_ankers(hist_mult: list[dict], jaarrijen: list[dict], iqr_mult: float) -> dict:
+    """Wat het aandeel waard is als de markt weer zijn eigen gebruikelijke prijs betaalt.
+
+    Twee bedragen per aandeel, in de valuta van de koers:
+      waarde_pe        = eigen mediane K/W x winst per aandeel van het laatste boekjaar
+      waarde_ev_ebitda = (eigen mediane EV/EBITDA x EBITDA + nettokas) / aandelen
+
+    Waarom niet `ev_ebitda_pct` uit `_calc_hist_relative`: die zet de lopende
+    EV/EBITDA van Yahoo tegen een historie die wij uit de jaarcijfers rekenen, en
+    dat zijn twee definities. Bij Moncler gaf Yahoo 10,8 waar de jaarcijfers 7,6
+    geven (27 december 2026), en bij een notering in een andere valuta dan de
+    rapportage deelt Yahoo de ene munt door de andere. Hier komen mediaan en
+    grondslag uit dezelfde bron.
+
+    Een bedrag en geen percentage, zodat de lezer het tegen de verse koers kan
+    zetten; de koers verandert elke avond, dit alleen bij nieuwe jaarcijfers.
+
+    Ontbreekt een gegeven, dan is het anker None. Een ontbrekende nettokas telt
+    dus niet als nul: dat zou schuld wegpoetsen.
+    """
+    rij = jaarrijen[0] if jaarrijen else {}
+    uit: dict = {"waarde_pe": None, "waarde_ev_ebitda": None}
+
+    med_pe = historical_median_multiple(hist_mult, "pe_ratio", iqr_mult)
+    wpa = rij.get("eps_diluted")
+    if med_pe and wpa and wpa > 0:
+        uit["waarde_pe"] = round(med_pe * wpa, 4)
+
+    med_ev = historical_median_multiple(hist_mult, "ev_ebitda", iqr_mult)
+    ebitda, nettokas = rij.get("ebitda"), rij.get("net_cash")
+    aandelen = rij.get("shares_outstanding")
+    if med_ev and ebitda and ebitda > 0 and nettokas is not None and aandelen and aandelen > 0:
+        waarde = (med_ev * ebitda + nettokas) / aandelen
+        if waarde > 0:
+            uit["waarde_ev_ebitda"] = round(waarde, 4)
+    return uit
+
+
 def _calc_accruals(rows: list[dict]) -> Optional[float]:
     """
     Accruals ratio = (net_income - operating_cf) / total_assets.
@@ -354,6 +392,9 @@ def run_ticker(ticker: str, config: dict, persist: bool = True) -> dict:
 
     # Extra quality indicators
     hist_relative  = _calc_hist_relative(hist_mult, market_data, iqr_mult)
+    # Over de jaarrijen, niet over `calc_rows`: de historische multiples horen
+    # bij volledige boekjaren, dus de grondslag ook.
+    hist_relative.update(_calc_eigen_ankers(hist_mult, annual_rows, iqr_mult))
     accruals_ratio = _calc_accruals(calc_rows)
 
     # Quality score

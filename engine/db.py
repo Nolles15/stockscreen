@@ -1287,8 +1287,9 @@ def get_last_attempt_dates() -> dict[str, str]:
 # niemand meer kan verklaren. De WHERE-clausule hangt de aanroeper eraan.
 _DASHBOARD_SQL = """
         SELECT
-            s.ticker, s.name, s.sector, s.market, s.currency, s.added_date,
+            s.ticker, s.name, s.sector, s.market, s.currency, s.added_date, s.boekjaar_einde,
             m.price, m.market_cap, m.enterprise_value, m.last_updated,
+            m.analyst_target_raw, m.analyst_n,
             c.quality_score, c.quality_breakdown, c.piotroski_score, c.piotroski_breakdown,
             c.normalized_eps, c.normalized_ebitda, c.normalized_fcf, c.normalized_owner_earn,
             c.multiples_fv, c.graham_fv, c.perpetuity_fv, c.combined_fv,
@@ -1399,6 +1400,11 @@ def _verklein_voor_lijst(r: dict) -> dict:
 
     hist = r.get("hist_relative")
     if isinstance(hist, dict):
+        # De eigen-historie-ankers voeden de wachtrij en blijven in de cache als
+        # losse velden. `_verrijk_dashboardrijen` geeft ze niet door, dus ze
+        # maken de lading van de dashboardlijst niet groter.
+        r["waarde_pe"] = hist.get("waarde_pe")
+        r["waarde_ev_ebitda"] = hist.get("waarde_ev_ebitda")
         klein = {}
         for k in _HIST_GETOOND:
             v = hist.get(k)

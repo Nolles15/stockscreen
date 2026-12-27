@@ -680,8 +680,13 @@ def api_wachtrij():
     dezelfde rijen als het dashboard (`_dashboard_rows`, dus inclusief de
     oordeelkoppeling en de dubbelingen waar de wachtrij op filtert) en de land-
     en sectorkeuze. Kost geen databaseverkeer buiten de cache.
+
+    De prijsankers komen er hier bij, rechtstreeks uit de cache: de andere
+    tabbladen tonen ze niet, dus hoeven ze ook niet in elke dashboardrij mee.
     """
-    rijen = _dashboard_rows(load_config())
+    ankers = {r["ticker"]: {k: r.get(k) for k in wachtrij.ANKERVELDEN}
+              for r in cache.dashboard.haal(db.get_dashboard_data)}
+    rijen = [{**r, **ankers.get(r["ticker"], {})} for r in _dashboard_rows(load_config())]
     land = request.args.get("land") or ""
     sector = request.args.get("sector") or ""
     if land:

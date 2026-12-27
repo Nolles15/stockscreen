@@ -311,6 +311,20 @@ geen beslisgrootheid. Tabblad 🧭 Wachtrij (standaard open), motor
 - **Na de deploy: `POST /api/scores/recompute`.** Anders vult de kolom zich pas in
   de ronde jaarcijfers (ruim vijf dagen). Tot die tijd meldt de wachtrij onderaan
   dat het moat-profiel nog niet meeweegt en gedraagt hij zich als zonder moat.
+- **Dure compounders staan onderaan spoor 2, gemarkeerd** (27 december 2026). Duur
+  = het model zegt het én elk beschikbaar anker uit de eigen historie (K/W en
+  EV/EBITDA) ligt minstens 5% onder de koers. Het model alleen telt niet, het
+  koersdoel van analisten wordt alleen getoond. Zonder drie jaar historie of
+  zonder boekjaareinde heet niets duur. Gemeten bij de bouw: 15 van de 43
+  compounders, waaronder zes van de tien die bovenaan stonden.
+- **De eigen ankers groeien mee sinds het boekjaareinde** (omzetgroei, kap 15%).
+  De historische multiples zijn op de jaareinddatum gemeten; Yahoo geeft voor
+  halfjaarrapporteurs niets versers dan het jaarverslag. Zonder die correctie
+  heetten Keystone en Halma duur puur door een oud boekjaar.
+- **`waarde_pe` en `waarde_ev_ebitda` zitten in de JSON van `hist_relative`**, dus
+  geen nieuwe kolom. Niet `ev_ebitda_pct` gebruiken: die zet Yahoo's EV/EBITDA
+  tegen onze eigen historie, twee definities. Ook deze vullen zich pas na
+  `POST /api/scores/recompute` met `{"dry_run": false}`.
 - **Nog niet gedaan:** de trefkans per spoor wordt nog niet in de tijd bijgehouden.
 - Kansen blijft voorlopig bestaan naast de wachtrij.
 - Achtergrond: [docs/REVIEW-2026-11-eindrapport.md](docs/REVIEW-2026-11-eindrapport.md).
