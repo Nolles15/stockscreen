@@ -75,8 +75,8 @@
         {% for r in regels %}
         <tr>
           <td class="sb-ticker">
-            {% if r.tussencheck %}<a href="/tussenchecks/{{ r.ticker }}">{{ r.ticker }}</a>
-            {%- elif r.analyse %}<a href="/analyses/{{ r.ticker }}">{{ r.ticker }}</a>
+            {% if r.tussencheck %}<a href="{{ r.link_tc }}">{{ r.ticker }}</a>
+            {%- elif r.analyse %}<a href="{{ r.link_an }}">{{ r.ticker }}</a>
             {%- else %}{{ r.ticker }}{% endif %}
             <div class="sb-naam">{{ r.naam }}</div>
           </td>

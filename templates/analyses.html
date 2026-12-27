@@ -156,7 +156,7 @@
       </div>
 
       <div class="kaart-meta">
-        <div class="kaart-sector">{{ a.sector or '' }}</div>
+        <div class="kaart-sector">{{ a.sector or '' }}{% if a.kort %} · korte analyse{% endif %}</div>
       </div>
 
       <div class="kaart-cijfers">

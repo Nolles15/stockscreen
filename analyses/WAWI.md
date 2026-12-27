@@ -4,6 +4,37 @@
 
 ## Bronnen-inventaris (Stap 0.5)
 
+Versie 2.0 (27 december 2026) voegt het derde kwartaal van 2026 toe, de uitgifte van nieuwe
+aandelen in oktober, de scheepsbestellingen van oktober en december en de nieuwe contracten. De
+jaarcijfers 2017 t/m 2025 zijn niet veranderd. Nieuwe bronnen:
+
+```
+Derde kwartaal 2026 en laatste twaalf maanden — HOOG
+  Bron: Factsheet Q3 2026 (xlsx), Quarterly report Q3 2026 en presentatie (4-11-2026)
+  URL:  https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/Wallenius-Wilhelmsen-Factsheet-Q3-2026.xlsx
+        https://www.walleniuswilhelmsen.com/storage/downloads/Wallenius-Wilhelmsen-Quarterly-report-Q3-2026.pdf
+        https://www.walleniuswilhelmsen.com/storage/downloads/WAWI-Q3-26-Presentation-Final.pdf
+  Daadwerkelijk geopend: ja (xlsx volledig ingelezen)
+  Cijfers overgenomen: W&V, balans, kasstroom, tarieven, volumes, contracten,
+                       vlootlijst (93 eigen en 36 gehuurde schepen), aantal aandelen na de uitgifte
+
+Uitgifte van aandelen (6-10-2026) en scheepsbestellingen — HOOG (kwartaalrapport) en nieuwsartikelen
+  URL:  https://www.hellenicshippingnews.com/wallenius-wilhelmsen-secures-future-capacity-through-strategic-fleet-transactions/
+        https://splash247.com/wallenius-wilhelmsen-lines-up-six-car-carriers-in-300m-fleet-push/
+
+Koers 171,70 (slot 23-12-2026, laatste handelsdag vóór kerst) — AGGREGATOR
+  URL:  https://stockanalysis.com/quote/osl/WAWI/forecast/ ; zelfde koers in StockScreen
+
+USD/NOK 9,9413 (24-12-2026): https://tradingeconomics.com/norway/currency
+Amerikaanse tienjaarsrente 5,02% (22-12-2026): https://fred.stlouisfed.org/series/DGS10
+Risicopremie Damodaran 4,62% (1-12-2026): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm
+Beta 0,90 (10-12-2026): https://stockanalysis.com/quote/osl/WAWI/statistics/
+Analisten 2026-2028 (stand 4-12-2026):
+      https://www.marketscreener.com/quote/stock/WALLENIUS-WILHELMSEN-ASA-6340571/finances/
+```
+
+**Hieronder staat de inventaris van versie 1.0 (20 augustus 2026), ongewijzigd.**
+
 > Opgesteld vóór het invullen van één numeriek veld, conform METHODE.md Stap 0.5.
 > Overzichtspagina's die zijn geopend (niet geraden): de IR-hoofdpagina
 > `https://www.walleniuswilhelmsen.com/who-we-are/investors` en de
@@ -163,11 +194,11 @@ lezen (binair formaat) zijn op 2026-08-20 door Janco aangeleverd. Er staat niets
 - **Sector (GICS-achtig):** Industrie
 - **Industrie:** Zeevaart en logistiek (autotransport / RoRo)
 - **Land:** Noorwegen
-- **Peildatum analyse:** 2026-08-20
-- **Koers op peildatum:** 159,40
+- **Peildatum analyse:** 2026-12-27
+- **Koers op peildatum:** 171,70
 - **Valuta:** NOK
-- **Marktkapitalisatie:** NOK 67,4 mld (USD 7,23 mld)
-- **Marktkap in mln (lokale valuta):** 67443
+- **Marktkapitalisatie:** NOK 75,6 mld (USD 7,60 mld)
+- **Marktkap in mln (lokale valuta):** 75551
 - **Free float pct:** 23,88
 - **Indexlidmaatschap:** Oslo Børs hoofdlijst; niet geverifieerd of WAWI in de OBX-index zit — weggelaten
 - **Domein:** walleniuswilhelmsen.com
@@ -175,60 +206,40 @@ lezen (binair formaat) zijn op 2026-08-20 door Janco aangeleverd. Er staat niets
 > **Valuta-waarschuwing (METHODE STAGE 1, regel 2):** Wallenius Wilhelmsen
 > rapporteert in **USD**; het aandeel noteert in **NOK**. Alle kasstromen,
 > balansposten en de DCF zijn in **USD mln** gemodelleerd. De fair value is
-> omgerekend naar NOK tegen de spotkoers **USD/NOK 9,3280** op 2026-08-20
-> (Trading Economics). De koers van NOK 159,40 komt overeen met **USD 17,088**
-> per aandeel.
+> omgerekend naar NOK tegen **USD/NOK 9,9413** op 24 december 2026
+> (Trading Economics). De koers van NOK 171,70 komt overeen met **USD 17,271**
+> per aandeel. In augustus stond de dollar op 9,3280 kroon. Van de koersstijging
+> in kronen sinds augustus (7,7%) komt dus bijna alles door de duurdere dollar.
 
 ---
 
 ## 1. Executive summary
 
-- **Kernthese:**
-Wallenius Wilhelmsen is de grootste onafhankelijke vervoerder van auto's, vrachtwagens
-en rollend materieel over zee. Het bedrijf bezit of huurt 129 schepen met samen bijna
-900.000 autoplaatsen en vervoert daarmee ongeveer 54 miljoen kubieke meter lading per
-jaar over vijftien vaste vaarroutes. Naast het varen zelf beheert het bedrijf acht
-haventerminals en zeventig verwerkingscentra waar nieuwe auto's worden geïnspecteerd,
-gepoetst en klaargemaakt voor de dealer — een dienstenlaag die concurrenten die alleen
-schepen exploiteren niet hebben. Een derde poot vervoert militair materieel voor de
-Amerikaanse overheid onder Amerikaanse vlag, een afgeschermde nichemarkt met vaste
-contracten. De structurele groeimotor van de afgelopen jaren is de Chinese auto-export,
-die in twaalf maanden tot medio 2026 met 72% steeg tot 8,5 miljoen voertuigen en die
-per schip veel verder moet worden vervoerd dan Europese of Japanse export, waardoor
-elke auto meer scheepsruimte per jaar opeist. Daar komt bij dat de omvaart om Kaap de
-Goede Hoop, sinds de Rode Zee onveilig werd, extra vaartijd en dus extra schaarste
-creëert. Het bedrijf verdient aan langlopende contracten met autofabrikanten — de
-orderportefeuille in de scheepvaartdivisie bedraagt USD 6,5 miljard met een gemiddelde
-looptijd van 2,9 jaar — en verhoogt bij verlenging de tarieven. Tegenover die
-rugwind staat het kernrisico van elke scheepvaartsector: het orderboek voor nieuwe
-autoschepen bedraagt inmiddels ongeveer 21% van de wereldvloot, met opleveringen die
-vanaf 2028 op de markt komen en die de huidige schaarste kunnen omslaan in overcapaciteit.
-Daarbovenop is de eigen vloot oud — de 91 schepen in eigendom zijn gemiddeld 18,3 jaar
-en achttien daarvan hebben de 25 jaar al gepasseerd — waardoor de komende jaren fors
-meer geld naar vlootvernieuwing moet dan in de afgelopen vijf jaar het geval was.
-
+- **Kernthese:** Wallenius Wilhelmsen vervoert auto's en zware machines over zee met 129 schepen, en behandelt ze in eigen havens en werkplaatsen. Het bedrijf verdient nu goed, omdat er te weinig autoschepen zijn. Chinese fabrikanten voerden in negen maanden 66% meer auto's uit. Een autoschip van 6.500 plaatsen een jaar huren kost nu 95.000 tot 100.000 dollar per dag, tegen 90.000 in augustus. Wallenius sluit daarom contracten van drie jaar en verwacht tot 2029 zo goed als uitverkocht te zijn. Dat geeft zekerheid. Daar staat tegenover dat reders massaal nieuwe schepen bestellen. Het aantal bestelde schepen is nu 26% van de wereldvloot, tegen 21% in augustus. De meeste komen vanaf 2028 in de vaart. De eigen vloot is gemiddeld ruim 18 jaar oud en moet in dezelfde jaren worden vervangen. In oktober gaf het bedrijf daarom voor 300 miljoen dollar nieuwe aandelen uit.
 - **Oordeel:** **PASS**
-- **Fair value basis** (basisscenario, NOK): 129,25
-- **Fair value kansgewogen** (NOK): 135,27
-- **EPV per aandeel** (NOK): 89,75
-- **Upside pct**: −18,9
-- **Fair value scenarios:**
+- **Fair value basis** (basisscenario, NOK): 145,75
+- **Fair value kansgewogen** (NOK): 140,41
+- **EPV per aandeel** (NOK): 97,08
+- **Upside pct:** −15,1
 
 | Scenario | Fair value | Upside % | FCF groei % | WACC % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | 47,11 | −70,4 | 0,0 | 9,91 | 35 |
-| Basis | 129,25 | −18,9 | 3,0 | 8,41 | 45 |
-| Optimistisch | 303,12 | +90,2 | 5,0 | 7,91 | 20 |
+| Pessimistisch | 45,02 | −73,8 | 0,0 | 10,25 | 35 |
+| Basis | 145,75 | −15,1 | 3,0 | 8,75 | 45 |
+| Optimistisch | 295,30 | +72,0 | 5,0 | 8,25 | 20 |
 
-- **Reverse-DCF impliciete groei pct:** 5,84 (de koers vereist bijna 6% jaarlijkse
-  FCF-groei gedurende tien jaar vanaf een genormaliseerde vrije kasstroom van
-  USD 385 mln; anders geformuleerd: de markt prijst een duurzame vrije kasstroom
-  van USD 463 mln in, 20% boven mijn mid-cyclusraming)
-- **Grootste kans:** de Chinese auto-export blijft sneller groeien dan de vlootuitbreiding,
-  waardoor de tariefpiek langer aanhoudt dan het orderboek suggereert.
-- **Grootste risico:** een orderboek van circa 21% van de wereldvloot dat vanaf 2028
-  wordt opgeleverd, precies wanneer de eigen vloot van gemiddeld 18,3 jaar zelf ook
-  vervangen moet worden.
+- **Reverse-DCF impliciete groei pct:** 5,2 (jaar 1-5; 4,2 in jaar 6-10; daarna 2,0)
+
+- **Wat de koers al weet:** Van de 171,70 kroon betaal je 97 voor het bedrijf zoals het gemiddeld over goede en slechte jaren is, en 75 voor groei. Dat is 43% van de koers. Wie 171,70 betaalt en 8,75% rendement per jaar wil, rekent erop dat de vrije kasstroom in 2036 rond 700 miljoen dollar is. In een gemiddeld jaar is dat nu naar schatting 445 miljoen. Over de laatste twaalf maanden was het 559 miljoen, maar dat waren geen gemiddelde maanden. In 2020 was het nog 300 miljoen.
+- **Waar wij afwijken:** Iedereen ziet de volle schepen en de nieuwe contracten. De koers neemt aan dat het bedrijf ook na 2029 meer verdient dan vroeger. Wij rekenen met een gemiddeld jaar, omdat er vanaf 2028 veel schepen bijkomen. Het verschil is klein: ongeveer 15%. Analisten denken er heel anders over dan in augustus. Toen verwachtten ze voor 2028 een EBITDA van 1,29 miljard dollar, nu 1,78 miljard. Zo snel kan het ook weer de andere kant op gaan. Dat is de reden om niet op die schatting te bouwen.
+- **De knop:** De winst in een gemiddeld jaar. Elke 100 miljoen dollar EBITDA per jaar meer of minder is 37 kroon per aandeel waard. Elke 50 miljoen dollar per jaar aan scheepsvervanging is ruim 18 kroon waard. De EBITDA hangt vooral aan het vrachttarief per kubieke meter. Zie sectie 9.
+- **Scenario's in gewone woorden:** De koers ligt tussen het basisscenario en het optimistische scenario, dichter bij het basisscenario.
+  - Pessimistisch: de bestelde schepen komen in de vaart terwijl China meer auto's in Europa zelf gaat bouwen. De tarieven zakken, zoals tussen 2016 en 2020.
+  - Basis: tot 2029 blijft het druk. Daarna dalen de tarieven, maar niet tot het oude dieptepunt. De vloot wordt geleidelijk vervangen.
+  - Optimistisch: China blijft steeds meer auto's uitvoeren en neemt alle nieuwe schepen op. De hoge tarieven worden het nieuwe normaal.
+- **Grootste kans:** de contracten tot en met 2029 worden tegen hoge tarieven gesloten terwijl de brandstof weer goedkoper wordt.
+- **Grootste risico:** vanaf 2028 komen zoveel nieuwe schepen in de vaart dat de tarieven instorten, net als Wallenius zijn eigen dure nieuwe schepen moet betalen.
+- **Wat is er veranderd sinds versie 1.0 (20 augustus 2026):** De koers steeg van 159,40 naar 171,70. De waarde in het basisscenario steeg van 129,25 naar 145,75. Daarvan komt ongeveer 8 kroon door de duurdere dollar. De rest komt door iets betere vooruitzichten, met een hogere rente als tegenwicht. Het oordeel blijft PASS, met 25 punten in plaats van 23. **Het ligt wel precies op de grens.** De regel is: ligt de waarde meer dan 15% onder de koers, dan is het PASS. Nu is dat 15,1%. Bij een koers van 171 of lager wordt het HOLD, met 27 punten. Lees dit oordeel dus als "rond de grens tussen PASS en HOLD".
 
 ---
 
@@ -282,7 +293,12 @@ aangepaste EBITDA verdrievoudigde van USD 535 mln in 2020 naar USD 1.811 mln in 
 Het bedrijf keerde in 2023–2025 samen ruim USD 2 miljard aan dividend uit, halveerde de
 nettoschuld van USD 3,4 mrd naar USD 1,7 mrd, verkocht de terminal MIRRAT met een boekwinst
 van USD 135 mln en bestelde veertien methanol-gedreven Shaper Class-schepen bij China
-Merchants Jinling.
+Merchants Jinling. In het najaar van 2026 ging het bedrijf een stap verder. Op 6 oktober gaf het 17,1 miljoen
+nieuwe aandelen uit tegen NOK 168, goed voor 300 miljoen dollar. Op 28 oktober bestelde het vier grote
+schepen op vloeibaar gas voor 2030, met opties op acht meer; alle twaalf samen kosten ongeveer
+1,5 miljard dollar. Op 15 december kwamen daar drie nieuwe schepen (ongeveer 300 miljoen dollar) en
+drie langjarig gehuurde schepen bij. Twee schepen van bijna dertig jaar oud werden verkocht voor samen
+ruim 100 miljoen dollar.
 
 - **Bedrijfsmodel:**
 Het geld komt uit drie bronnen. De scheepvaartdivisie (72,7% van de segmentomzet 2025)
@@ -290,8 +306,9 @@ verkoopt scheepsruimte tegen een netto vrachttarief per kubieke meter; in 2025 l
 gemiddeld op USD 64,61 per cbm en over de laatste twaalf maanden op USD 62,95. Bovenop
 dat tarief komen toeslagen die brandstof, valutabewegingen en havenkosten doorberekenen —
 in 2025 goed voor USD 498 mln. Bijna alle omzet loopt via contracten met een looptijd van
-één tot vijf jaar; de contractportefeuille stond eind Q2 2026 op USD 6,5 mrd met een
-gewogen resterende looptijd van 2,9 jaar. De logistieke divisie (19,8%) verdient per
+één tot vijf jaar; de contractportefeuille stond eind september 2026 op USD 5,8 mrd met een
+gewogen resterende looptijd van 2,8 jaar. Daarna kwamen er nieuwe contracten van samen ongeveer
+USD 1,7 mrd bij. De logistieke divisie (19,8%) verdient per
 behandeld voertuig aan terminaloverslag, technische verwerking en achterlandvervoer, met
 een orderportefeuille van USD 2,7 mrd en een veel langere gemiddelde looptijd van 8,1 jaar.
 De overheidsdivisie (7,5%) vaart onder Amerikaanse vlag voor het Amerikaanse ministerie van
@@ -306,8 +323,8 @@ aparte beursvennootschap waren afgesplitst. Bij de fusie werden 203,1 miljoen ni
 Wallenius-zijde, waardoor het aandelenaantal van 220 miljoen naar 423,1 miljoen ging en
 de zeggenschap gelijkelijk over de twee families werd verdeeld. Sindsdien is de
 kapitaalstructuur nagenoeg onveranderd: het aantal uitstaande aandelen bewoog tussen
-422,3 en 423,1 miljoen, er is nauwelijks aandelencompensatie en er zijn geen emissies
-of noemenswaardige inkoopprogramma's geweest.
+422,3 en 423,1 miljoen. In oktober 2026 kwam daar verandering in: door een onderhandse uitgifte van
+17.145.000 aandelen tegen NOK 168 steeg het aantal naar 440,2 miljoen, 4% meer.
 
 - **Klantprofiel:**
 Uitsluitend B2B, en de klantenlijst is kort maar zwaar. Het zijn autofabrikanten — van de
@@ -413,10 +430,10 @@ navenant drukt.
 | 2023 | 5.149 | 2,1 | — | — | 1.225 | 23,8 | 1.807 | 35,1 | 974 | 18,9 | 2,02 | 26,3 | 422,7 |
 | 2024 | 5.308 | 3,1 | — | — | 1.289 | 24,3 | 1.869 | 35,2 | 1.066 | 20,1 | 2,30 | 13,9 | 422,6 |
 | 2025 | 5.240 | −1,3 | — | — | 1.285 | 24,5 | 1.801 | 34,4 | 1.104 | 21,1 | 2,41 | 4,8 | 422,8 |
-| TTM | 5.150 | −1,7 | — | — | 925 | 18,0 | 1.596 | 31,0 | 770 | 14,9 | 1,65 | −31,5 | 422,9 |
+| TTM (okt-25 t/m sep-26) | 5.220 | −0,4 | — | — | 842 | 16,1 | 1.523 | 29,2 | 702 | 13,4 | 1,50 | −37,8 | 422,9 |
 
 *Aangepaste EBITDA (management-maatstaf, exclusief eenmalige posten): 2017 706; 2018 601;
-2019 805; 2020 536; 2021 865; 2022 1.528; 2023 1.807; 2024 1.901; 2025 1.811; TTM 1.626.*
+2019 805; 2020 536; 2021 865; 2022 1.528; 2023 1.807; 2024 1.901; 2025 1.811; TTM 1.577.*
 
 *Brutowinst en brutomarge worden door Wallenius Wilhelmsen niet gerapporteerd — de
 winst- en verliesrekening kent geen kostprijs-van-omzetregel. De kolommen zijn daarom
@@ -433,8 +450,9 @@ zelfs lager dan de 59,2 mln in 2023 — maar het tarief per kubieke meter steeg 
 USD 48,23 in 2021 naar USD 64,61 in 2025. In een sector met vrijwel vaste kosten per
 scheepsdag valt zo'n tariefstijging vrijwel volledig door naar de winst. De keerzijde
 is nu zichtbaar: over de laatste twaalf maanden liep de EBIT terug van USD 1.285 mln naar
-USD 925 mln, doordat de bunkerprijs in het tweede kwartaal van 2026 met 48% opliep tot
-USD 770 per ton en die kosten pas met vertraging via toeslagen worden doorberekend.
+USD 842 mln. De bunkerprijs liep in 2026 op van USD 520 per ton in het eerste kwartaal naar USD 852 in
+het derde, en die kosten worden pas met vertraging doorberekend. Het derde kwartaal was alweer beter:
+een aangepaste EBITDA van USD 428 mln, tegen 361 in het tweede en 477 een jaar eerder.
 - **Omzet-CAGR:** 7,3% over 2017–2025. Vanaf het eerste volledige jaar na de fusie
   (2018–2025) is de CAGR 3,7%.
 
@@ -452,7 +470,7 @@ USD 770 per ton en die kosten pas met vertraging via toeslagen worden doorbereke
 | 2023 | 1.771 | −163 | 1.608 | 1.289 | 3,80 | 31,2 | 35,7 | 165 | — | 362 | 4 |
 | 2024 | 1.779 | −195 | 1.584 | 1.257 | 3,75 | 29,8 | −1,5 | 149 | — | 738 | 0 |
 | 2025 | 1.744 | −245 | 1.499 | 1.138 | 3,54 | 28,6 | −5,4 | 136 | — | 989 | 0 |
-| TTM | 1.424 | −339 | 1.085 | 711 | 2,57 | 21,1 | −27,6 | 141 | — | 892 | 0 |
+| TTM | 1.411 | −441 | 970 | 559 | 2,29 | 18,6 | −35,3 | 138 | — | 685 | 0 |
 
 *Aandelencompensatie (SBC) wordt door Wallenius Wilhelmsen niet als afzonderlijke regel
 in de kasstroom of de factsheet gerapporteerd. Uit het beloningsrapport 2025 blijkt dat de
@@ -464,20 +482,19 @@ kolom opgenomen; "FCF na lease" is voor dit bedrijf de veel relevantere maatstaf
 
 - **Toelichting kasstromen:**
 Twee dingen springen eruit. Het eerste is de kolom "FCF na lease". Wallenius Wilhelmsen
-huurt 38 van zijn 129 schepen in, plus terminals en vastgoed; onder IFRS 16 staan die
+huurt 36 van zijn 129 schepen in, plus terminals en vastgoed; onder IFRS 16 staan die
 huurbetalingen niet in de operationele maar in de financieringskasstroom, zodat de
-gebruikelijke berekening CFO minus capex een terugkerende kasuitgave van USD 374 mln
+gebruikelijke berekening CFO minus capex een terugkerende kasuitgave van USD 411 mln
 (laatste twaalf maanden) volledig buiten beeld laat. Wie die aftrekt, ziet dat de vrije
-kasstroom niet USD 1.085 mln maar USD 711 mln bedraagt — een derde minder. Het tweede is
+kasstroom niet USD 970 mln maar USD 559 mln bedraagt, ruim 40% minder. Het tweede is
 de capex. Die lag tussen 2020 en 2023 op USD 112 tot 163 mln per jaar, wat voor een
-vloot van 91 eigen schepen buitengewoon weinig is, en loopt nu snel op: USD 245 mln in
-2025 en USD 339 mln over de laatste twaalf maanden, met nog USD 1,4 mrd te gaan op het
-nieuwbouwprogramma. De vrije kasstroom van de afgelopen vier jaar is dus deels geleend
-van de toekomst. De daling van de operationele kasstroom van USD 1.744 mln naar
-USD 1.424 mln over twaalf maanden — meer dan 15% en daarmee toelichtingsplichtig — komt
-voor het grootste deel door de bunkerprijssprong in het tweede kwartaal van 2026 en door
-brandstofvoorraden aan boord die tijdelijk werkkapitaal vastlegden; het management noemt
-dat effect tijdelijk en de kasconversie daalde daardoor van 96% naar 78%.
+vloot van ruim 90 eigen schepen buitengewoon weinig is, en loopt nu snel op: USD 245 mln in
+2025 en USD 441 mln over de laatste twaalf maanden. Eind september stond er nog ongeveer USD 1,2 mrd open
+voor dertien bestelde schepen; de bestellingen van oktober en december komen daar bovenop. De vrije kasstroom van de afgelopen vier jaar is dus deels geleend
+van de toekomst. De operationele kasstroom daalde van USD 1.744 mln
+in 2025 naar USD 1.411 mln over de laatste twaalf maanden, 19% minder. Dat komt vooral door dure
+brandstof. In het derde kwartaal herstelde de kasstroom naar USD 470 mln, bijna gelijk aan een jaar
+eerder (482). De daling lijkt dus grotendeels tijdelijk.
 
 ### Balans-ratio's
 
@@ -493,7 +510,7 @@ dat effect tijdelijk en de kasconversie daalde daardoor van 96% naar 78%.
 | 2023 | 2.008 | 1,11 | 3.080 | 31,6 | 19,2 | 16,1 | 1,4 | 36,0 | 360 | 3.713 |
 | 2024 | 1.758 | 0,94 | 3.321 | 32,1 | 20,4 | 19,9 | 1,1 | 39,5 | 319 | 3.151 |
 | 2025 | 1.729 | 0,96 | 3.302 | 33,4 | 20,9 | 18,4 | 0,9 | 42,2 | 241 | 2.800 |
-| TTM | 2.011 | 1,26 | 3.669 | 21,0 | 14,5 | 15,6 | 1,2 | 48,8 | 236 | 2.638 |
+| 30-09-2026 / TTM | 2.119 | 1,39 | 3.524 | 19,9 | 13,1 | 14,7 | 1,1 | 47,0 | 233 | 2.645 |
 
 *Nettoschuld en bruto schuld zijn hier inclusief leaseverplichtingen, zoals Wallenius
 Wilhelmsen zelf rapporteert. ROIC is berekend als NOPAT (EBIT × (1 − effectief kastarief))
@@ -507,12 +524,13 @@ schuldgraad van 4,1 keer de EBITDA naar 0,96 keer, ruim onder de eigen doelstell
 3,0. Tegelijk moet de bruto schuld apart worden gelezen: die daalde van USD 4.128 mln
 naar USD 2.800 mln, dus de verbetering komt echt van schuldaflossing en niet alleen van
 opgepotte kas. Sterker nog, de kaspositie liep in dezelfde periode terug van USD 1.705 mln
-(2023) naar USD 627 mln medio 2026 doordat er sinds begin 2023 ruim USD 2,8 mrd aan dividend uitging (inclusief uitkeringen aan minderheidsbelangen).
-Twee posten verdienen aandacht. Ten eerste de leaseverplichting van USD 1.490 mln, meer
+(2023) naar USD 526 mln eind september 2026 doordat er sinds begin 2023 ruim USD 2,8 mrd aan dividend uitging (inclusief uitkeringen aan minderheidsbelangen).
+Twee posten verdienen aandacht. Ten eerste de leaseverplichting van USD 1.459 mln, meer
 dan de helft van de bruto schuld — dat is de ingehuurde vloot. Ten tweede de geschreven
 putoptie op het 20%-minderheidsbelang in EUKOR: die stond eind 2025 nog op USD 897 mln en
 werd in het tweede kwartaal van 2026 herwaardeerd naar USD 386 mln omdat de optie pas
-vanaf 1 januari 2031 uitgeoefend kan worden. Die ene boeking tilde het eigen vermogen van
+vanaf 1 januari 2031 uitgeoefend kan worden. In het derde kwartaal steeg hij weer naar USD 464 mln,
+omdat schepen meer waard werden. De boeking uit het tweede kwartaal tilde het eigen vermogen van
 USD 3.064 mln naar USD 3.669 mln en de solvabiliteit van 39% naar 48,8%. Het is een
 waarderingseffect, geen operationele verbetering, en de verplichting bestaat nog steeds.
 Om diezelfde reden zijn de eigen-vermogencijfers van 2023 en 2024 hier de geherformuleerde
@@ -520,23 +538,21 @@ versie uit de factsheet Q2 2026 en niet wat destijds in de jaarverslagen 2023 en
 (daar stond het eigen vermogen 2023 op USD 4.056 mln, inclusief het minderheidsbelang dat
 later naar een financiële verplichting is geherrubriceerd).
 
-### Kapitaalstructuur huidig (per 30 juni 2026, USD mln)
-- **Nettoschuld (huidig, incl. lease):** 2.011
-- **Nettoschuld (excl. lease, incl. EUKOR-put):** 906
-- **Bruto schuld (incl. lease):** 2.638
-- **Bruto schuld (excl. lease):** 1.148
-- **Cash & equivalents:** 627
-- **Lease-verplichtingen (IFRS-16):** 1.490 (1.097 langlopend, 393 kortlopend)
-- **Geschreven putoptie EUKOR-minderheidsbelang:** 386
-- **Beschikbare liquiditeit (kas + ongetrokken faciliteiten):** 1.179 (doelstelling minimaal 1.000)
-- **Gemiddelde rente %:** 5,6 (betaalde rente laatste twaalf maanden USD 153 mln op gemiddeld USD 2,7 mrd bruto schuld)
-- **Rente-dekking (EBIT/betaalde rente):** 6,1× (TTM EBIT 925 / betaalde rente 153)
+### Kapitaalstructuur huidig (per 30 september 2026, USD mln)
+- **Nettoschuld (huidig, incl. lease):** 2.119
+- **Nettoschuld (excl. lease, incl. EUKOR-put):** 1.124; na de uitgifte van aandelen in oktober 824
+- **Bruto schuld (incl. lease):** 2.645
+- **Bruto schuld (excl. lease):** 1.187
+- **Cash & equivalents:** 526
+- **Lease-verplichtingen (IFRS-16):** 1.459 (1.124 langlopend, 335 kortlopend)
+- **Geschreven putoptie EUKOR-minderheidsbelang:** 464
+- **Beschikbare liquiditeit:** 1.030 (doel minimaal 1.000), zonder de 300 uit oktober
+- **Gemiddelde rente %:** 5,4 (betaalde rente 151 over gemiddeld 2.816 bruto schuld)
+- **Rente-dekking (EBIT/betaalde rente):** 5,6x (842 / 151)
 
-**Schuldvervalprofiel (USD mln, incl. leases):** 2026: 280 · 2027: 577 · 2028: 483 ·
-2029: 329 · 2030: 235 · 2031 en later: 738. Er staat niets getrokken onder de
-kredietfaciliteiten. Van de obligaties vervalt USD 126 mln in 2027 en USD 101 mln in 2028.
-Herfinancieringsrisico is beperkt: 43 schepen zijn onbezwaard en vertegenwoordigen een
-groot deel van de door makelaars getaxeerde vlootwaarde van USD 5,0 mrd.
+**Schuldvervalprofiel (USD mln, incl. leases, stand Q3 2026):** 2026: 212 · 2027: 676 · 2028: 527 ·
+2029: 389 · 2030: 341 · 2031 en later: 882. In december kocht het bedrijf voor NOK 491 mln eigen
+obligaties terug die in 2027 aflopen. Het herfinancieringsrisico is klein.
 
 ### Non-GAAP / aanpassingen
 - **Gebruikt?** true (naast IFRS ook "aangepaste EBITDA")
@@ -562,7 +578,7 @@ groot deel van de door makelaars getaxeerde vlootwaarde van USD 5,0 mrd.
 | 2023 | −0,093 | 0,0 | 39 | 68 |
 | 2024 | −0,085 | 1,7 | 84 | 73 |
 | 2025 | −0,082 | 0,6 | 53 | 42 |
-| TTM | −0,087 | 1,8 | 45 | 47 |
+| TTM | −0,095 | 3,6 | 39 | 36 |
 
 - **Toelichting earnings quality:**
 De accruals-ratio is in elk jaar fors negatief, wat betekent dat de operationele kasstroom
@@ -573,8 +589,8 @@ verschil tussen IFRS- en aangepaste winst is in de laatste vier jaar verwaarloos
 (0 tot 1,7%), op één uitzondering na: in 2025 zit een boekwinst van USD 135 mln op de
 verkoop van een terminal in de IFRS-cijfers die het management er terecht uithaalt. De
 **kasbelastingcontrole uit METHODE regel 5** geeft geen aanleiding tot correctie: over
-2020–TTM bedroeg de betaalde belasting samen USD 289 mln tegen een gecumuleerde
-belastinglast van USD 284 mln, een verschil van minder dan 2%. Dat komt doordat het
+2020 tot en met de laatste twaalf maanden bedroeg de betaalde belasting samen USD 283 mln tegen een
+belastinglast van USD 273 mln, een verschil van minder dan 4%. Dat komt doordat het
 grootste deel van de vloot onder tonnagebelastingregimes valt, waar de heffing op
 scheepsruimte en niet op winst is gebaseerd; het effectieve tarief ligt daardoor
 structureel tussen 3,7% en 6,5% en is niet een uitgestelde-belastingvakantie die ooit
@@ -584,63 +600,59 @@ terugkomt.
 
 | Jaar | ROE % | ROIC % | ROA % | Asset turnover | WACC % (schatting) | Spread (pp) | Oordeel |
 |---|---|---|---|---|---|---|---|
-| 2017 | 5,2 | 4,3 | 1,9 | 0,38 | 8,4 | −4,1 | waardevernietigend |
-| 2018 | 2,0 | 3,0 | 0,8 | 0,55 | 8,4 | −5,4 | waardevernietigend |
-| 2019 | 3,5 | 5,0 | 1,3 | 0,50 | 8,4 | −3,4 | waardevernietigend |
-| 2020 | −11,5 | −1,3 | −4,0 | 0,39 | 8,4 | −9,7 | waardevernietigend |
-| 2021 | 6,3 | 4,4 | 2,3 | 0,50 | 8,4 | −4,0 | waardevernietigend |
-| 2022 | 22,6 | 14,0 | 9,5 | 0,60 | 8,4 | +5,6 | waardecreërend |
-| 2023 | 31,6 | 19,2 | 11,4 | 0,60 | 8,4 | +10,8 | waardecreërend |
-| 2024 | 32,1 | 20,4 | 12,7 | 0,63 | 8,4 | +12,0 | waardecreërend |
-| 2025 | 33,4 | 20,9 | 14,1 | 0,67 | 8,4 | +12,5 | waardecreërend |
-| TTM | 21,0 | 14,5 | 10,2 | 0,69 | 8,4 | +6,1 | waardecreërend |
+| 2017 | 5,2 | 4,3 | 1,9 | 0,38 | 8,8 | −4,5 | waardevernietigend |
+| 2018 | 2,0 | 3,0 | 0,8 | 0,55 | 8,8 | −5,8 | waardevernietigend |
+| 2019 | 3,5 | 5,0 | 1,3 | 0,50 | 8,8 | −3,8 | waardevernietigend |
+| 2020 | −11,5 | −1,3 | −4,0 | 0,39 | 8,8 | −10,1 | waardevernietigend |
+| 2021 | 6,3 | 4,4 | 2,3 | 0,50 | 8,8 | −4,4 | waardevernietigend |
+| 2022 | 22,6 | 14,0 | 9,5 | 0,60 | 8,8 | +5,2 | waardecreërend |
+| 2023 | 31,6 | 19,2 | 11,4 | 0,60 | 8,8 | +10,4 | waardecreërend |
+| 2024 | 32,1 | 20,4 | 12,7 | 0,63 | 8,8 | +11,6 | waardecreërend |
+| 2025 | 33,4 | 20,9 | 14,1 | 0,67 | 8,8 | +12,1 | waardecreërend |
+| TTM | 19,9 | 13,1 | 9,4 | 0,70 | 8,8 | +4,3 | waardecreërend |
 
-*De WACC is over de hele reeks op het actuele niveau van 8,41% gehouden. Dat is een
+*De WACC is over de hele reeks op het actuele niveau van 8,75% gehouden. Dat is een
 vereenvoudiging — de rente lag in 2020–2021 lager — maar het maakt de spread over de jaren
 vergelijkbaar en voorkomt dat een dalende rente waardecreatie suggereert waar die er niet was.*
 
 - **Toelichting rendement:**
 Dit is de belangrijkste tabel van de hele analyse. Wallenius Wilhelmsen verdiende in vijf
 van de negen gemeten jaren minder op zijn geïnvesteerde kapitaal dan dat kapitaal kost. De
-gemiddelde ROIC over de volledige cyclus 2017–TTM bedraagt 10,4% tegen een
-kapitaalkostenvoet van 8,4% — een marge van amper twee procentpunt, en die volledig te
+gemiddelde ROIC over de volledige cyclus 2017–TTM bedraagt 10,3% tegen een
+kapitaalkostenvoet van 8,8% — een marge van anderhalf procentpunt, en die volledig te
 danken aan de vier uitzonderlijke jaren 2022 tot en met 2025. Wie alleen naar de laatste
 vier jaar kijkt ziet een prachtig bedrijf met 19% ROIC; wie de cyclus meeneemt ziet een
 kapitaalintensieve vervoerder die over de rit heen net iets meer verdient dan zijn
 financiers eisen. Dat onderscheid bepaalt de waardering en het is de reden dat ik de
 Buffett-toets op "gedeeltelijk" laat uitkomen in plaats van op "voldoet". De teruggang in
-de laatste twaalf maanden van 20,9% naar 14,5% laat bovendien zien hoe snel de spread
+de laatste twaalf maanden van 20,9% naar 13,1% laat bovendien zien hoe snel de spread
 verdampt zodra één kostenpost — hier brandstof — tegenzit.
 
-### Waarderingsratio's (peildatum 2026-08-20, koers NOK 159,40)
+### Waarderingsratio's (peildatum 2026-12-27, koers NOK 171,70)
 
 | Maatstaf | Waarde | Toelichting |
 |---|---|---|
-| P/E (TTM) | 10,4 | op TTM-EPS van USD 1,648 |
-| P/E (boekjaar 2025) | 7,1 | op EPS USD 2,406 |
-| Forward P/E 2026 | 10,9 | op consensus-EPS USD 1,573 |
-| Forward P/E 2028 | 15,3 | op consensus-EPS USD 1,115 |
-| P/B | 1,97 | boekwaarde per aandeel USD 8,66 |
-| P/FCF (TTM) | 6,7 | op FCF USD 1.085 mln |
-| P/FCF na lease (TTM) | 10,2 | op FCF na lease USD 711 mln |
-| FCF-rendement na lease | 9,8% | |
-| EV/EBITDA (TTM, incl. lease in EV) | 5,9 | EV USD 9.627 mln |
-| EV/EBITDA (genormaliseerd) | 6,6 | op mid-cyclus adj. EBITDA USD 1.450 mln |
-| EV/Omzet | 1,87 | |
-| Dividendrendement (laatste 12 mnd gedeclareerd) | 9,5% | USD 1,62 = NOK 15,11 |
-| Dividendrendement (consensus 2026) | 6,7% | USD 1,151 = NOK 10,74 |
-| PEG | n.v.t. | consensus verwacht dalende winst t/m 2028 |
+| P/E (laatste twaalf maanden) | 11,5 | op winst per aandeel van USD 1,498 |
+| P/E (boekjaar 2025) | 7,2 | op winst per aandeel van USD 2,406 |
+| P/E 2026 (analisten) | 10,5 | op USD 1,64 |
+| P/E 2028 (analisten) | 8,9 | op USD 1,942; in augustus was dit nog 15,3 |
+| P/B | 1,99 | inclusief de uitgifte van oktober; 2,08 op de balans van 30 september |
+| P/FCF na lease | 13,6 | op USD 559 mln; was 10,2 |
+| FCF-rendement na lease | 7,4% | was 9,8% |
+| EV/EBITDA (laatste twaalf maanden, met huur als schuld) | 6,3 | EV USD 9.882 mln, EBITDA 1.577 |
+| EV/EBITDA (gemiddeld jaar) | 6,6 | op USD 1.500 mln |
+| EV/Omzet | 1,89 | |
+| Dividendrendement (laatste twaalf maanden) | 9,4% | USD 1,62 = NOK 16,10 |
+| PEG | 1,31 | verwachte winstgroei 8,8% per jaar, 2026-2028 |
 
 - **Toelichting waardering:**
-Op het eerste gezicht is dit een goedkoop aandeel: zeven keer de winst van 2025, bijna
-tien procent dividendrendement en zes keer de EBITDA. Maar dat is precies de val die Peter
-Lynch beschrijft bij cyclische bedrijven — een lage koers-winstverhouding op piekwinst is
-een waarschuwing, geen koopje. Op de winst van de laatste twaalf maanden staat de
-verhouding al op 10,4, op de consensusverwachting voor 2028 op 15,3. Ten opzichte van de
-directe concurrent Höegh Autoliners (koers-winstverhouding 6,3 in juni 2026, en met een
-EBIT-marge van 34,4% tegen 24,5% bij Wallenius Wilhelmsen) is er geen korting. Een
-historisch tienjaarsgemiddelde van de multiples kan ik niet geven: ik heb geen
-geverifieerde koersreeks van tien jaar en heb die liever leeg gelaten dan gereconstrueerd.
+Het aandeel is sinds augustus duurder geworden op alles wat al verdiend is, en goedkoper op wat analisten
+voor 2028 verwachten. Dat laatste komt niet door een lagere koers. De winstverwachting voor 2028 ging in
+vier maanden van 1,12 naar 1,94 dollar per aandeel. Zulke grote bijstellingen horen bij de scheepvaart. Een
+lage koers-winstverhouding zegt bij een reder daarom weinig: hij is het laagst als de winst het hoogst is.
+Höegh Autoliners, de meest vergelijkbare concurrent, stond begin december op 8,9 keer de winst en 7,8 keer
+de EBITDA, met een dividendrendement van 13,3%. Wallenius is op de winst dus duurder. Een
+tienjaarsgemiddelde van deze maatstaven ontbreekt, omdat er geen gecontroleerde koersreeks is.
 
 ### Dividendanalyse
 
@@ -654,7 +666,7 @@ geverifieerde koersreeks van tien jaar en heb die liever leeg gelaten dan gereco
 | 2023 | 0,86 | 473 | 43 | 4,4× | 3,6× | |
 | 2024 | 1,75 | 104 | 76 | 2,1× | 1,7× | inclusief extra dividend |
 | 2025 | 2,34 | 34 | 97 | 1,5× | 1,2× | recordbedrag USD 989 mln uitbetaald |
-| TTM | 2,11 | −10 | 128 | 1,2× | **0,80×** | uitkering overtreft vrije kasstroom na lease |
+| TTM | 1,62 | −31 | 108 | 1,4× | **0,82×** | uitkering hoger dan de vrije kasstroom na lease |
 
 - **Dividendsoorten:** halfjaarlijks regulier dividend van 30 tot 50% van de nettowinst,
   aangevuld met extra dividenden wanneer de balans dat toelaat. Het dividend over de
@@ -666,56 +678,47 @@ geverifieerde koersreeks van tien jaar en heb die liever leeg gelaten dan gereco
   extra uitkeringen. Het bestuur weegt daarbij de minimumliquiditeit van USD 1 mrd, de
   schuldgraad (<3,0×) en de solvabiliteit (>35%). Het is uitdrukkelijk **geen** progressief
   beleid: in 2020 werd het dividend zonder omhaal geschrapt.
-- **Dividendrendement:** 9,5% op de laatste twaalf maanden gedeclareerd dividend (USD 1,62),
-  12,4% op wat er de laatste twaalf maanden feitelijk is uitbetaald (USD 2,11), en 6,7% op
-  de consensusverwachting voor heel 2026 (USD 1,151). Ter vergelijking: de Noorse
-  tienjaarsstaatslening en de Amerikaanse tienjaars (4,71%) liggen ruim daaronder, maar
-  Höegh Autoliners noteerde in juni 2026 op 14,6% rendement — hoge rendementen zijn in
-  deze sector de norm en weerspiegelen dat de markt de houdbaarheid betwijfelt.
-  Een vijf- en tienjaarsgemiddelde van het rendement kan ik zonder geverifieerde
-  koershistorie niet geven en is weggelaten.
+- **Dividendrendement:** 9,4% op wat er de laatste twaalf maanden is uitbetaald (USD 1,62). Ter
+  vergelijking: de Amerikaanse staat betaalt 5,02% op een lening van tien jaar, en Höegh Autoliners stond
+  begin december op 13,3%. Hoge rendementen zijn in deze sector gewoon. Beleggers betwijfelen dat ze
+  blijven. Een vijf- en tienjaarsgemiddelde ontbreekt, omdat er geen gecontroleerde koersreeks is.
 - **Dividendgroei versus inflatie:** de samengestelde groei van USD 0,12 (2019) naar
   USD 2,34 (2025) komt op 64% per jaar uit, maar dat cijfer is misleidend omdat het start
   in een dieptepunt en eindigt in een piek. Betekenisvoller is dat het dividend in 2020 en
   2021 volledig wegviel — dit is geen dividendaristocraat maar een cyclische uitkering.
-- **Eerstvolgende dividendbesluit:** ex-dividend 25 augustus 2026, betaalbaar 16 september
-  2026, USD 0,61 per aandeel over de eerste helft van 2026 (tegen USD 1,10 een jaar eerder,
-  een daling van 45%). Het volgende besluit valt bij de jaarcijfers op 11 februari 2027.
-- **Eindoordeel dividend:** gespannen. Over de laatste twaalf maanden keerde Wallenius
-  Wilhelmsen USD 892 mln uit terwijl de vrije kasstroom ná leasebetalingen USD 711 mln
-  bedroeg — een dekkingsgraad van 0,80 keer, oftewel het dividend werd deels uit de kas
-  betaald in plaats van uit de kasstroom, wat ook zichtbaar is in de kaspositie die van
-  USD 1.071 mln naar USD 627 mln zakte. Dat is een bewuste keuze bij een lage schuldgraad
-  en geen noodsignaal, maar het is niet vol te houden zodra de USD 1,4 mrd aan
-  nieuwbouwtermijnen op tafel komt. Het al 45% verlaagde halfjaardividend is daarvan het
-  eerste bewijs. Het dividend draagt bij aan de these voor een inkomensbelegger die een
-  cyclische uitkering accepteert, maar wie een stabiele stroom zoekt is hier verkeerd.
+- **Eerstvolgende dividendbesluit:** bij de jaarcijfers op 9 februari 2027. Het laatste dividend van USD 0,61
+  werd op 16 september 2026 uitbetaald, tegen USD 1,10 een jaar eerder.
+- **Eindoordeel dividend:** gespannen. Over de laatste twaalf maanden ging er USD 685 mln naar de eigen
+  aandeelhouders. De vrije kasstroom na huur van schepen was USD 559 mln. Het verschil kwam uit de kas. Op
+  16 september betaalde het bedrijf nog een extra dividend van ongeveer USD 100 mln. Drie weken later haalde
+  het USD 300 mln op met nieuwe aandelen. Aandeelhouders kregen dus geld en zagen hun deel van het bedrijf
+  kort daarna met 4% krimpen. Met de scheepsbestellingen van oktober en december erbij ligt een lager
+  dividend in 2027 en 2028 voor de hand. Wie een vast inkomen zoekt, is hier verkeerd.
 
 ### Sector-specifieke KPI's (transport & logistiek)
 
 | KPI | Eenheid | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | TTM |
 |---|---|---|---|---|---|---|---|---|
-| Volume (na eliminatie) | mln cbm | 47,1 | 56,8 | 59,0 | 59,2 | 54,2 | 53,7 | 54,1 |
-| Netto vrachttarief | USD/cbm | 41,35 | 48,23 | 55,73 | 55,41 | 61,94 | 64,61 | 62,95 |
-| TC-resultaat per dag | USD 1.000 | 20,4 | 26,4 | 42,7 | 47,7 | 49,4 | 49,4 | 45,4 |
-| Vlootkosten per dag | USD | 6.417 | 7.043 | 7.283 | 7.673 | 7.787 | 8.182 | 8.211 |
-| Bunkerprijs | USD/ton | 401 | 501 | 789 | 629 | 634 | 557 | 589 |
-| Aantal schepen (scheepvaart) | stuks | 129 | 122 | 119 | 116 | 114 | 116 | 119 |
-| Aandeel High & Heavy + breakbulk | % volume | 30,2 | 31,2 | 30,5 | 27,3 | 23,4 | 22,8 | 23,9 |
-| Orderportefeuille scheepvaart | USD mrd | — | — | — | — | — | 7,4 | 6,5 |
+| Volume (na eliminatie) | mln cbm | 47,1 | 56,8 | 59,0 | 59,2 | 54,2 | 53,7 | 53,7 |
+| Netto vrachttarief | USD/cbm | 41,35 | 48,23 | 55,73 | 55,41 | 61,94 | 64,61 | 62,7 |
+| TC-resultaat per dag | USD 1.000 | 20,4 | 26,4 | 42,7 | 47,7 | 49,4 | 49,4 | 44,1 |
+| Vlootkosten per dag | USD | 6.417 | 7.043 | 7.283 | 7.673 | 7.787 | 8.182 | — |
+| Bunkerprijs | USD/ton | 401 | 501 | 789 | 629 | 634 | 557 | 665 |
+| Aantal schepen (scheepvaart) | stuks | 129 | 122 | 119 | 116 | 114 | 116 | 118 |
+| Aandeel High & Heavy + breakbulk | % volume | 30,2 | 31,2 | 30,5 | 27,3 | 23,4 | 22,8 | 24,7 |
+| Orderportefeuille scheepvaart | USD mrd | — | — | — | — | — | 7,4 | 5,8 |
 
 - **Toelichting sector-KPI's:**
-De motor van de winstexplosie is niet volume maar prijs: het volume ligt in 2025 met
-53,7 mln cbm nog altijd 9% onder het niveau van 2023, terwijl het netto vrachttarief in
-diezelfde twee jaar met 17% steeg en het tijdcharterresultaat per scheepsdag ruim
-verdubbelde ten opzichte van 2020. Twee KPI's kleuren dat beeld inmiddels donkerder. De
-orderportefeuille van de scheepvaartdivisie liep in vier kwartalen terug van USD 8,7 mrd
-(Q2 2025) naar USD 6,5 mrd, en het tijdcharterresultaat per dag daalde van een piek van
-USD 52.100 in het vierde kwartaal van 2022 naar USD 41.100 in Q2 2026. Tegelijk stijgen de vlootkosten per
-scheepsdag onafgebroken, van USD 6.204 in Q1 2020 naar USD 8.142 nu. Het aandeel
-hoogwaardige High & Heavy-lading — machines waarvoor per kubieke meter meer wordt betaald
-— kromp van 30% naar 24% van het volume, wat de mix ongunstiger maakt dan het gemiddelde
-tarief suggereert.
+De hoge winst komt van de prijs en niet van meer vracht. Het volume was de laatste twaalf maanden 53,7
+miljoen kubieke meter, 9% minder dan in 2023. Het tarief per kubieke meter lag 13% hoger. In het derde
+kwartaal van 2026 was het tarief 64,44 dollar, vrijwel gelijk aan heel 2025. De opbrengst per scheepsdag steeg naar
+45.380 dollar, na 41.100 in het tweede kwartaal. In 2025 was dat 49.400. De contractportefeuille voor
+zeevervoer daalde in vijf kwartalen van 8,7 naar 5,8 miljard dollar. Dat is minder erg dan het lijkt:
+na 30 september kwamen er contracten voor ongeveer 1,7 miljard bij, tegen vergelijkbare tarieven. Van
+de ruimte voor 2027 was begin november nog zo'n 40% niet verkocht. Het aandeel zware machines herstelde
+naar 26% in het derde kwartaal, na 23% een jaar eerder. Daar verdient Wallenius meer aan dan aan auto's.
+*De kolom TTM loopt van oktober 2025 tot en met september 2026. De bunkerprijs en het aandeel zware machines
+zijn gemiddelden van vier kwartalen. De vlootkosten zijn voor deze periode niet opgenomen.*
 
 ---
 
@@ -727,24 +730,22 @@ tarief suggereert.
 | Naam | Sterkte | Toelichting |
 |---|---|---|
 | Immateriële activa | sterk | De echte immateriële bezitting is niet een merk of een patent maar de wettelijke afscherming van de Amerikaanse overheidsdivisie: onder de Jones Act en de daaraan gekoppelde regels mag militair materieel alleen door schepen onder Amerikaanse vlag met Amerikaanse bemanning worden vervoerd. Dat segment leverde in 2025 USD 153 mln aangepaste EBITDA op USD 411 mln omzet — een marge van 37%, de hoogste van de drie divisies — en buitenlandse concurrenten kunnen er per definitie niet in. Daarbuiten is er geen noemenswaardige merkkracht: autofabrikanten kopen vervoer op prijs en betrouwbaarheid. |
-| Overstapkosten | middel | Overstappen kost een fabrikant geen geld maar wel tijd en risico. De logistieke contracten hebben een gewogen resterende looptijd van 8,1 jaar, omdat een verwerkingscentrum naast de haven fysiek is ingericht op het model en het accessoirepakket van één fabrikant. Voor het zeevervoer zelf zijn de overstapkosten veel lager: de contracten lopen gemiddeld 2,9 jaar en concurrenten bieden bij elke vernieuwing mee. |
+| Overstapkosten | middel | Overstappen kost een fabrikant geen geld maar wel tijd en risico. De logistieke contracten hebben een gewogen resterende looptijd van 8,1 jaar, omdat een verwerkingscentrum naast de haven fysiek is ingericht op het model en het accessoirepakket van één fabrikant. Voor het zeevervoer zelf zijn de overstapkosten veel lager: de contracten lopen gemiddeld 2,8 jaar en concurrenten bieden bij elke vernieuwing mee. |
 | Netwerkeffecten | zwak | Er is geen echt netwerkeffect. Een extra klant maakt de dienst niet waardevoller voor bestaande klanten. Wat er wél is, is een dichtheidsvoordeel: vijftien vaste routes met hoge frequentie zijn alleen rendabel bij voldoende volume, en meer volume maakt hogere frequentie mogelijk. Dat is schaal, geen netwerk. |
 | Kostenvoordeel | middel | Met bijna 900.000 autoplaatsen is Wallenius Wilhelmsen ongeveer 15 tot 17% van de wereldwijde autoschipvloot en daarmee de grootste onafhankelijke speler. Dat levert inkoopmacht op brandstof, spreiding van dokkosten en de mogelijkheid retourlading te vinden — de vlootkosten per scheepsdag van USD 8.142 zijn beheerst gebleven. Maar het is geen structureel kostenvoordeel dat een nieuwkomer niet kan kopen: wie vandaag schepen bestelt bij een Chinese werf krijgt zuiniger, grotere en dus goedkopere tonnage dan de gemiddeld 18 jaar oude vloot van Wallenius Wilhelmsen. |
-| Efficiënte schaal | middel | De markt is geconcentreerd en de toetredingsdrempel is kapitaal: een modern schip van 9.300 autoplaatsen kost ruim USD 130 mln en werven zijn tot ver in het decennium volgeboekt. Dat beperkt het aantal spelers. De keerzijde is dat de bestaande spelers zelf massaal bestellen — het orderboek is ongeveer 21% van de vloot — waardoor de efficiënte schaal wordt opgerekt door de sector zelf en niet door nieuwkomers. |
+| Efficiënte schaal | middel | De markt is geconcentreerd en de toetredingsdrempel is kapitaal: een modern schip van 9.300 autoplaatsen kost ruim USD 130 mln en werven zijn tot ver in het decennium volgeboekt. Dat beperkt het aantal spelers. De keerzijde is dat de bestaande spelers zelf massaal bestellen — het orderboek is ongeveer 26% van de vloot — waardoor de efficiënte schaal wordt opgerekt door de sector zelf en niet door nieuwkomers. |
 
 - **Kwantitatief bewijs:** de ROIC-reeks is de scherpste toets en die valt gemengd uit.
-  Over 2017–TTM gemiddeld 10,4% tegen een kapitaalkostenvoet van 8,4%; vijf van de negen
-  jaren onder de kapitaalkosten; de laatste vier jaar 14% tot 21%. Marges zijn evenmin
-  stabiel: de EBIT-marge liep van −2,8% (2020) naar 24,5% (2025) en alweer terug naar 18,0%
-  over de laatste twaalf maanden. Het marktaandeel is stabiel maar niet groeiend: de eigen
-  scheepscapaciteit ging van 778.000 autoplaatsen begin 2020 naar 817.000 medio 2026,
-  ongeveer 5% groei, terwijl de wereldvloot in dezelfde periode sneller uitbreidde. Een
-  bedrijf met een brede slotgracht laat geen vijf verliesjaren op kapitaalbasis zien.
+  Over 2017 tot en met nu is het rendement op kapitaal (ROIC) gemiddeld 10,3%, tegen een vereist rendement
+  van 8,8%. In vier van de negen boekjaren en de laatste twaalf maanden lag het duidelijk hoger, in de andere
+  vijf jaren lager. De EBIT-marge liep van −2,8% (2020) naar 24,5% (2025) en terug naar 16,1% nu.
+  Het marktaandeel is stabiel en groeit niet. Een bedrijf met een brede bescherming tegen concurrenten
+  heeft geen vijf jaren waarin het minder verdient dan zijn kapitaal kost.
 - **Duurzaamheid:** vijf jaar voor de logistieke contracten en de overheidsdivisie, minder
-  dan vijf jaar voor het zeevervoer. De contractportefeuille van 2,9 jaar is precies de
+  dan vijf jaar voor het zeevervoer. De contractportefeuille van 2,8 jaar is precies de
   horizon waarop de huidige tarieven zijn vastgelegd; daarna geldt de markt van dat moment.
-- **Erosierisico's:** het orderboek van circa 21% van de wereldvloot is de duidelijkste
-  bedreiging, met opleveringen die vanaf 2028 landen. Daarnaast bouwen Chinese
+- **Erosierisico's:** het orderboek van circa 26% van de wereldvloot is de duidelijkste
+  bedreiging. In het derde kwartaal van 2026 alleen al werden 49 schepen besteld, de meeste voor 2028 en later. Daarnaast bouwen Chinese
   autofabrikanten hun eigen vloten — BYD, Chery en SAIC hebben schepen besteld en varen
   inmiddels zelf — wat precies de groeimarkt aantast die de afgelopen jaren de winst droeg.
   Ook Hyundai Glovis, de logistieke arm van de grootste EUKOR-klant, breidt uit. Ten slotte
@@ -784,7 +785,7 @@ tarief suggereert.
 | 2023 | 362 | 4 | 116 | 163 |
 | 2024 | 738 | 0 | 480 | 195 |
 | 2025 | 989 | 0 | 569 | 245 |
-| TTM | 892 | 0 | 360 | 339 |
+| TTM | 685 | 0 | — | 441 |
 
 - **M&A-track-record:** Wallenius Wilhelmsen heeft in de onderzochte periode nauwelijks
   overgenomen en vooral opgeruimd. De grootste transacties zijn desinvesteringen: de
@@ -794,6 +795,15 @@ tarief suggereert.
   en deels door de bijzondere waardevermindering van USD 29 mln op de logistieke goodwill
   in 2022 — dat laatste is de enige duidelijke waardevernietiging in de reeks. Er zijn geen
   grote acquisities gedaan op de top van de cyclus, wat in deze sector een compliment is.
+- **Nieuwe schepen in 2026.** Het bedrijf koopt nu wel schepen, en nieuwe schepen zijn duur. Vier schepen op
+  vloeibaar gas (met opties op acht meer) kosten rond USD 12.600 per autoplaats. Drie kleinere schepen kosten
+  rond USD 14.200 per autoplaats. Daar is iets voor te zeggen: de vloot is oud, de vier grote schepen
+  komen pas in 2030 en de opties hoeven niet te worden gebruikt. Tegelijk gaan twee schepen van bijna dertig jaar oud
+  weg voor meer dan USD 100 mln, een hoge prijs. Toch is dit het gedrag dat in deze sector vaker verkeerd
+  afliep: iedereen bestelt in dezelfde goede jaren.
+- **Uitgifte van aandelen in oktober 2026.** De prijs was NOK 168, ruim boven de waarde in dit rapport. Dat is
+  voor de bestaande aandeelhouders gunstig. De volgorde is minder fraai: drie weken eerder was er
+  nog een extra dividend betaald.
 - **Beloning:** de CEO ontving over 2025 USD 1.721.000, opgebouwd uit USD 797.000 vast
   salaris, USD 352.000 jaarbonus en USD 413.000 langetermijnbeloning. Ten opzichte van het
   gemiddelde basissalaris in het bedrijf van USD 68.100 is dat een verhouding van ongeveer
@@ -822,15 +832,15 @@ tarief suggereert.
 | 2024-05 | Erik Nøklebye | Directielid | VERKOOP | 10.102 | 112,00 |
 
 - **Insider netto:** NETTO KOPER, maar de bedragen zijn klein. Alle open-markt aankopen
-  vonden plaats tussen NOK 106 en NOK 112, ruim onder de huidige koers van NOK 159,40;
+  vonden plaats tussen NOK 106 en NOK 112, ruim onder de huidige koers van NOK 171,70;
   in 2025 en 2026 zijn geen open-markt aankopen door de directie gemeld. De overdracht
   door de CEO in september 2025 is een herstructurering naar een eigen vennootschap, geen
   economische transactie. Het signaal is dus zwak: insiders kochten toen het aandeel
   goedkoop was en hebben op het huidige niveau niet bijgekocht.
 - **Oordeel management:** **STERK**
 - **Toelichting:** Het bestuur heeft in vier jaar gedaan wat je van een cyclisch bedrijf op
-  de top wilt zien. De nettoschuld ging van USD 3,4 mrd naar USD 1,7 mrd, de schuldgraad
-  van 4,1 naar onder 1,0, er werd niet overgenomen op de piek maar verkocht (MIRRAT, met
+  de top wilt zien. De nettoschuld ging van USD 3,4 mrd naar USD 1,7 mrd eind 2025, de schuldgraad
+  van 4,1 naar onder 1,0 (nu 1,4 met een nettoschuld van USD 2,1 mrd), er werd niet overgenomen op de piek maar verkocht (MIRRAT, met
   boekwinst), en de overtollige kas ging naar aandeelhouders in plaats van naar prestige.
   De beloningsstructuur hangt met 60% van de langetermijncomponent aan het rendement op
   geïnvesteerd kapitaal, wat precies de maatstaf is die in deze sector telt. Ook de
@@ -850,15 +860,12 @@ tarief suggereert.
 
 ## 6. Sector & concurrentie
 
-- **Sector-groeivooruitzicht:** de analistenconsensus voor Wallenius Wilhelmsen zelf gaat
-  uit van kríimp: omzet van USD 5.327 mln (2026) naar USD 4.989 mln (2028) en EBITDA van
-  USD 1.564 mln naar USD 1.287 mln. Voor de onderliggende markt is het beeld tweeledig.
-  Aan de vraagzijde groeide de Chinese voertuigexport in de twaalf maanden tot medio 2026
-  met 72% tot 8,5 miljoen eenheden en verwacht het management dat 2026 boven de tien
-  miljoen uitkomt. Aan de aanbodzijde staat het orderboek voor autoschepen op ongeveer 21%
-  van de wereldvloot, met opleveringen die grotendeels vanaf 2028 landen. Een
-  onafhankelijke, betrouwbaar gedateerde raming van de sectorgroei in procenten per jaar
-  heb ik niet gevonden die aan de bronvereisten voldoet; die is daarom weggelaten.
+- **Sector-groeivooruitzicht:** de vraag groeit hard, het aanbod binnenkort ook. China voerde in de eerste
+  negen maanden van 2026 8,2 miljoen auto's uit, 66% meer dan een jaar eerder. Aan de andere kant is er 26%
+  van de wereldvloot aan nieuwe schepen besteld. De meeste komen vanaf 2028. Analisten verwachten voor
+  Wallenius een EBITDA van 1.595 miljoen dollar in 2026, 1.866 in 2027 en 1.781 in 2028. In augustus was
+  dat voor 2028 nog 1.287. Een onafhankelijk en gedateerd cijfer voor de groei van de hele sector is niet
+  gevonden. Voor de beslissing telt vooral wie er sneller groeit: de lading of de vloot. Voor 2027 lijkt dat nog de lading te zijn, daarna niet meer vanzelf.
 
 - **Porter five forces:**
   - **Rivaliteit: HOOG.** Ongeveer tien serieuze deep-sea spelers — Wallenius Wilhelmsen,
@@ -877,9 +884,8 @@ tarief suggereert.
     lokale productie in de afzetmarkt. Chinese fabrikanten die fabrieken bouwen in Hongarije,
     Spanje of Mexico halen structureel volume uit de vaart.
   - **Macht leveranciers: MIDDEL.** De grootste inkooppost is brandstof en die prijs is
-    ongecontroleerd — in Q2 2026 steeg de bunkerprijs 48% in één kwartaal en kostte
-    USD 31 mln EBITDA. Toeslagmechanismen vangen dat met vertraging op. Werven hebben
-    momenteel de macht (volle orderboeken, gestegen nieuwbouwprijzen) en 38 ingehuurde
+    ongecontroleerd — in Q2 2026 steeg de bunkerprijs 48% in één kwartaal, in Q3 nog eens 11%. Toeslagmechanismen vangen dat met vertraging op. Werven hebben
+    momenteel de macht (volle orderboeken, gestegen nieuwbouwprijzen) en 36 ingehuurde
     schepen moeten tegen markttarieven worden verlengd in een chartermarkt die het
     management zelf "krap" noemt.
   - **Macht afnemers: HOOG.** De afnemers zijn enkele tientallen grote autoconcerns die
@@ -898,8 +904,8 @@ tarief suggereert.
 
 | Concurrent | Ticker | Omzetgroei % (2025) | EBIT-marge % (2025) | Nettowinst (USD mln, 2025) | P/E | Marktaandeel % |
 |---|---|---|---|---|---|---|
-| Wallenius Wilhelmsen | WAWI.OL | −1,3 | 24,5 | 1.104 | 10,4 (TTM) | ~15–17 (CEU) |
-| Höegh Autoliners | HAUTO.OL | +4,0 | 34,4 | 513 | 6,3 (jun 2026) | — |
+| Wallenius Wilhelmsen | WAWI.OL | −1,3 | 24,5 | 1.104 | 11,5 (TTM) | ~15–17 (CEU) |
+| Höegh Autoliners | HAUTO.OL | +4,0 | 34,4 | 513 | 8,9 (dec 2026) | — |
 | NYK Line | — | — | — | — | — | — |
 | Mitsui O.S.K. Lines | — | — | — | — | — | — |
 | Hyundai Glovis | — | — | — | — | — | — |
@@ -918,12 +924,11 @@ autoplaatsen volgens de Q2 2026-presentatie).*
 - **Positie-toelichting:** Wallenius Wilhelmsen is groter en breder dan Höegh Autoliners,
   maar Höegh verdient beter: 34,4% EBIT-marge tegen 24,5% in 2025, omdat Höegh puur
   scheepvaart is met een jongere vloot en geen logistieke divisie die op 12% EBITDA-marge
-  draait. Toch noteert Höegh op een lagere koers-winstverhouding (6,3 in juni 2026 tegen
-  10,4 voor Wallenius Wilhelmsen op TTM-basis) en een hoger dividendrendement (14,6% tegen
-  9,5%). De premie die Wallenius Wilhelmsen geniet is dus niet verdiend met marge maar met
-  spreiding: de logistieke portefeuille met 8,1 jaar looptijd en de wettelijk afgeschermde
-  Amerikaanse overheidsdivisie maken de kasstroom minder cyclisch dan die van een pure
-  reder. Of die premie 65% mag bedragen is de vraag waar deze analyse op uitkomt.
+  draait. Höegh is op de winst goedkoper (8,9 tegen 11,5) en betaalt meer dividend (13,3% tegen 9,4%). Op de
+  EBITDA is Höegh juist duurder (7,8 tegen 6,3). Beide hadden in het derde kwartaal minder winst dan een
+  jaar eerder: de EBITDA van Höegh daalde met 25%, die van Wallenius met 10%. Wallenius heeft de meeste
+  spreiding, door de logistiek met contracten van gemiddeld 8 jaar en het vervoer voor de Amerikaanse
+  overheid. Dat rechtvaardigt een iets hogere prijs, maar geen grote premie.
 
 ### TAM/SAM/SOM
 - **TAM (mln lokale valuta):** — (geen verifieerbare, gedateerde raming gevonden; alle
@@ -942,7 +947,7 @@ autoplaatsen volgens de Q2 2026-presentatie).*
   nauwelijks veranderd (778.000 autoplaatsen in Q1 2020 tegen 817.000 in de
   scheepvaartdivisie nu, ongeveer 5% groei tegenover een sneller groeiende wereldvloot).
   De relevante groeivraag is daarmee niet of de markt groeit, maar of de vloot sneller
-  groeit dan de lading: bij een orderboek van circa 21% van de vloot en een volume dat bij
+  groeit dan de lading: bij een orderboek van circa 26% van de vloot en een volume dat bij
   Wallenius Wilhelmsen sinds 2023 met 9% is gedáald, is een aanname van structurele
   volumegroei niet houdbaar. Vandaar `groei_plausibel: false` — de groei in het
   basisscenario komt van prijs en inflatie, niet van marktaandeel of volume.
@@ -951,150 +956,94 @@ autoplaatsen volgens de Q2 2026-presentatie).*
 
 ## 7. Analyse-frameworks (9 frameworks, SCORES 1-5)
 
+De regels van de scorekaart zijn van boven naar beneden gelezen; de eerste regel die klopt, telt.
+
 ### Graham
 - **Oordeel:** GEDEELTELIJK
-- **Graham number:** 17,92 USD (NOK 167,15) — √(22,5 × EPS 1,648 × boekwaarde 8,66)
-- **Margin of safety %:** 4,6 (ten opzichte van het Graham-getal)
-- **Toelichting:** Op de klassieke Graham-toetsen komt Wallenius Wilhelmsen verrassend
-  goed weg. De koers-winstverhouding van 10,4 op de laatste twaalf maanden ligt onder de
-  grens van 15, de koers-boekwaardeverhouding van 1,97 net onder 2,0 maar boven Grahams
-  eigen grens van 1,5, de schuldgraad is met minder dan één keer de EBITDA laag en er is
-  een structureel dividend. Het Graham-getal komt uit op NOK 167,15, vier procent boven de
-  koers — dus wel positief, maar zonder de veiligheidsmarge van 30% die Graham eiste.
-  Waar Graham zelf zou zijn afgehaakt is de winststabiliteit: hij eiste tien jaar zonder
-  verlies en Wallenius Wilhelmsen boekte in 2020 USD 301 mln verlies. De rubriek uit
-  METHODE H9 laat dat criterium buiten beschouwing en geeft op koers-winst onder 15 én
-  koers-boekwaarde onder 2,0 een score van 4.
-- **Score (1-5):** **4**
+- **Graham number:** 16,73 USD (NOK 166,34): √(22,5 × winst per aandeel 1,498 × boekwaarde 8,31)
+- **Margin of safety %:** −3,1
+- **Toelichting:** Graham wilde een lage prijs voor winst en bezit. Je betaalt 11,5 keer de winst; zijn grens was 15. De koers is 1,99 keer de boekwaarde, net onder de grens van 2,0 in de scorekaart. Dat is inclusief het geld van de aandelenuitgifte in oktober. Er is dividend en de schuld is laag. Toch zou Graham zelf hier waarschijnlijk niet kopen. Hij wilde tien jaar zonder verlies, en in 2020 verloor Wallenius 301 miljoen dollar. Ook zijn veiligheidsmarge ontbreekt: het Graham-getal ligt 3% onder de koers.
+- **Score (1-5):** **4** (P/E lager dan 15 en P/B lager dan 2,0)
 
 ### Buffett / Munger
 - **Oordeel:** GEDEELTELIJK
 - **ROIC structureel boven WACC?** false
-- **Toelichting:** Buffett zoekt een uitzonderlijk bedrijf tegen een redelijke prijs, en de
-  toets die daarvoor telt is of het rendement op geïnvesteerd kapitaal structureel boven de
-  kapitaalkosten ligt. Bij Wallenius Wilhelmsen is dat over de volle cyclus niet zo: het
-  gemiddelde over 2017 tot en met de laatste twaalf maanden bedraagt 10,4% tegen een
-  kapitaalkostenvoet van 8,4%, en in vijf van de negen gemeten jaren lag het rendement
-  eronder. De laatste vier jaar zijn schitterend — 14% tot 21% — maar dat is precies wat je
-  bij een cyclisch bedrijf op de top verwacht. Begrijpelijk is het bedrijf zeker: het vaart
-  auto's over zee en dat kan iedereen navertellen. Voorspelbaar is het niet, en dat is bij
-  Buffett de zwaardere eis. De prijs is met een verhouding koers tot vrije kasstroom na
-  lease van 10,2 niet extreem, maar wel op een kasstroom die zelf op de top staat.
+- **Toelichting:** Buffett zoekt een bedrijf dat jaar na jaar meer verdient dan zijn kapitaal kost. Dat lukt hier alleen in goede jaren. Gemiddeld was het rendement op kapitaal 10,3%, tegen een vereist rendement van 8,8%. In vijf van de negen boekjaren lag het eronder. De laatste vier jaren waren uitstekend, met 14 tot 21%. Over de laatste twaalf maanden is het alweer gezakt naar 13,1%. Het bedrijf is eenvoudig te begrijpen, maar niet te voorspellen. Je betaalt 13,6 keer de vrije kasstroom na huur van schepen. Dat is niet duur, maar het is wel de kasstroom van een goed jaar.
 - **Score (1-5):** **2**
 
 ### Peter Lynch
 - **Categorie:** Cyclical
 - **Oordeel:** NEUTRAAL
-- **PEG-ratio:** n.v.t. (de analistenconsensus verwacht een dalende winst per aandeel van
-  USD 1,573 in 2026 naar USD 1,115 in 2028; bij negatieve verwachte groei is de PEG-ratio
-  niet gedefinieerd)
-- **Toelichting:** Dit is een leerboekvoorbeeld van wat Lynch een cyclical noemt, en zijn
-  belangrijkste waarschuwing bij die categorie is dat een lage koers-winstverhouding het
-  einde van de rit markeert en niet het begin. Op de winst van 2025 noteert het aandeel op
-  7,1 keer de winst; op de consensusverwachting voor 2028 op 15,3 keer. Het verhaal is
-  helder — meer Chinese auto's, langere vaarten, te weinig schepen — maar juist de
-  helderheid van dat verhaal heeft de koers in twaalf maanden 58% hoger gezet, en Lynch
-  kocht cyclicals wanneer het verhaal slecht was. De rubriek in METHODE H9 kent bij een
-  PEG boven 2,0 of een niet-berekenbare PEG door negatieve verwachte groei de laagste score
-  toe; de eerste treffer van boven is hier score 1.
-- **Score (1-5):** **1**
+- **PEG-ratio:** 1,31 (11,5 gedeeld door 8,8% verwachte winstgroei per jaar, 2026 tot 2028)
+- **Toelichting:** Lynch waarschuwde dat een lage koers-winstverhouding bij een cyclisch bedrijf vaak het einde van de goede tijd aankondigt. Analisten verwachten nu dat de winst per aandeel groeit van 1,64 dollar in 2026 naar 1,94 in 2028. In augustus verwachtten ze nog een daling. Daardoor gaat de score van 1 naar 3. Dat verschil komt dus helemaal uit een nieuwe schatting, niet uit geld dat al verdiend is. In 2028 komen juist de nieuwe schepen in de vaart. Deze drie punten zijn daarom de zwakste van de scorekaart.
+- **Score (1-5):** **3**
 
 ### Phil Fisher
 - **Oordeel:** GEMIDDELD
-- **Toelichting:** Fisher zocht bedrijven met producten met langjarig groeipotentieel, een
-  onderzoekscultuur, verdedigde marges en een integere leiding. Van de drie harde criteria
-  in de rubriek scoort Wallenius Wilhelmsen er twee. De marge wordt beschermd door de
-  contractstructuur — een orderportefeuille van USD 6,5 mrd met 2,9 jaar looptijd in
-  scheepvaart en USD 2,7 mrd met 8,1 jaar in logistiek — en door de wettelijk afgeschermde
-  Amerikaanse overheidsdivisie. De integriteit van het management beoordeel ik als sterk,
-  op grond van de transparante guidanceverlaging in mei 2026 en een consequent
-  kapitaalbeleid. Het derde criterium, onderzoek en ontwikkeling boven het sectorgemiddelde,
-  is niet van toepassing: een reder heeft geen R&D-budget in de klassieke zin. Wat er wél
-  is, is een investering in decarbonisatie — veertien methanol-gedreven en
-  ammoniak-gerede schepen, en een aandeel LNG en biobrandstof dat in Q2 2026 op 11,1% van
-  het totale brandstofverbruik stond — maar dat is vlootinvestering, geen innovatiecultuur.
+- **Toelichting:** Fisher wilde een beschermde marge, een eerlijke leiding en onderzoek naar nieuwe producten. Twee van de drie zijn er. De marge wordt voor een paar jaar beschermd door contracten van 5,8 miljard dollar in het zeevervoer en 2,6 miljard in de logistiek. De leiding is open over tegenvallers en bouwde de schuld af. Een onderzoeksbudget heeft een reder niet. Wel investeert Wallenius in schepen op methanol en vloeibaar gas. Dat verlaagt het brandstofverbruik, maar het zijn schepen die een concurrent bij dezelfde werf kan bestellen.
 - **Score (1-5):** **4**
 
 ### Magic Formula (Greenblatt)
 - **Oordeel:** GEMIDDELD
-- **Earnings yield %:** 9,6 (EBIT laatste twaalf maanden USD 925 mln / ondernemingswaarde USD 9.627 mln)
-- **Return on capital %:** 16,0 (EBIT USD 925 mln / (netto werkkapitaal USD 353 mln + netto vaste activa USD 5.409 mln))
-- **Toelichting:** Greenblatt zoekt bedrijven die veel verdienen op hun operationele
-  kapitaal én goedkoop zijn. Op de eerste as scoort Wallenius Wilhelmsen matig: een
-  rendement op operationeel kapitaal van 16% is voor Greenblatts maatstaven laag, want zijn
-  favoriete bedrijven halen 50% of meer. Dat is inherent aan de sector — een reder heeft
-  bijna zes miljard aan schepen nodig om vijf miljard omzet te maken en dat is het
-  tegenovergestelde van kapitaalarm. Op de tweede as, de winstopbrengst van 9,6%, doet het
-  bedrijf het wel goed en ruim boven de rentestand. De combinatie levert volgens de rubriek
-  een score van 3: goedkoop genoeg, maar niet het soort kapitaalefficiëntie waar de Magic
-  Formula naar op zoek is.
+- **Earnings yield %:** 8,5 (bedrijfswinst van 842 miljoen gedeeld door een ondernemingswaarde van 9.882 miljoen, met huur als schuld)
+- **Return on capital %:** 14,6
+- **Toelichting:** Greenblatt combineert veel winst op weinig kapitaal met een lage prijs. De prijs is redelijk: de bedrijfswinst is 8,5% van de hele ondernemingswaarde, tegen een rente van 5% op Amerikaanse staatsleningen. Het kapitaal is het zwakke punt. Een reder heeft bijna zes miljard dollar aan schepen, terminals en werkkapitaal nodig om 842 miljoen te verdienen. Dat is 14,6 cent per dollar. Bij Puig is dat 45 cent. Beide cijfers zijn lager dan in augustus, toen het 9,6% en 16,0% was.
 - **Score (1-5):** **3**
 
 ### Moat
-- **Score (1-5):** **3** — NARROW MOAT. Eén tot twee categorieën zijn duidelijk aanwezig
-  (de wettelijk beschermde Amerikaanse overheidsdivisie en de langlopende logistieke
-  contracten) en de gemiddelde ROIC-WACC-spread over de laatste vijf jaar bedraagt 7,4
-  procentpunt, boven de drempel van 5 die de rubriek voor score 3 stelt. Over de volledige
-  negenjarige cyclus is die spread echter slechts 2,0 procentpunt — dat is de reden dat het
-  bij NARROW blijft en niet naar WIDE gaat.
+- **Score (1-5):** **3** (NARROW MOAT; één sterke categorie, het beschermde vervoer voor de Amerikaanse overheid; over vijf jaar gemiddeld lag het rendement 8,7 procentpunt boven het vereiste rendement, over de hele cyclus maar 1,5)
 
 ### Management
-- **Score (1-5):** **4** — kapitaalallocatie GOED (schuld gehalveerd, geen overnames op de
-  top, verkoop met boekwinst, kas naar aandeelhouders), prikkels aligned (60% van de
-  langetermijnbeloning aan rendement op geïnvesteerd kapitaal) en geen actuele controverses.
-  Score 5 valt af omdat het uitstekende kapitaalbeleid pas vier jaar loopt en de
-  uitvoerende directie zelf nauwelijks aandelen bezit.
+- **Score (1-5):** **4** (kapitaal goed besteed, beloning gekoppeld aan rendement op kapitaal, geen lopende controverses; geen 5 omdat de directie zelf bijna geen aandelen heeft en nu duur schepen bestelt)
 
 ### Fair Value DCF
-- **Score (1-5):** **1** — het basisscenario komt uit op NOK 129,25 tegen een koers van
-  NOK 159,40, een neerwaarts verschil van 18,9%. De rubriek kent bij een neerwaarts
-  verschil boven 15% de laagste score toe.
+- **Score (1-5):** **1** (de waarde van NOK 145,75 ligt 15,1% onder de koers; vanaf 15% is de score 1)
 
 ### Fair Value IPO-gecorr.
-- **Score (1-5):** **1** — de notering dateert van 24 juni 2010 en bestaat dus ruim langer
-  dan tien jaar; de huidige vennootschap is daarvan de juridische voortzetting.
-  De rubriek schrijft dan voor: score gelijk aan Fair Value DCF basis, dus 1. Er is geen
-  IPO-correctie toegepast; zie de pre-IPO-check in sectie 8.
+- **Score (1-5):** **1** (notering sinds 2010, dus geen correctie; gelijk aan Fair Value DCF)
 
 ### Scorekaart totaal
-- **Totaalscore:** **23**
+
+| Framework | Score | Was in augustus | Oordeel |
+|---|---|---|---|
+| Graham | 4 / 5 | 4 | P/E 11,5 en P/B 1,99 |
+| Buffett / Munger | 2 / 5 | 2 | Rendement niet elk jaar boven de kapitaalkosten |
+| Peter Lynch | 3 / 5 | 1 | PEG 1,31 door hogere schattingen |
+| Phil Fisher | 4 / 5 | 4 | Contracten beschermen de marge |
+| Magic Formula | 3 / 5 | 3 | Earnings yield 8,5% |
+| Moat | 3 / 5 | 3 | NARROW MOAT |
+| Management | 4 / 5 | 4 | Schuld afgebouwd, directie met weinig aandelen |
+| Fair Value DCF | 1 / 5 | 1 | 15,1% onder de koers |
+| Fair Value IPO-gecorr. | 1 / 5 | 1 | Gelijk aan DCF |
+| **Totaal** | **25 / 45** | **23** | **PASS** |
+
+- **Totaalscore:** 25
 - **Max:** 45
-- **Eindoordeel:** **PASS** (totaal 23 < 24, én Fair Value DCF-score = 1 — beide regels
-  wijzen dezelfde kant op)
-- **Samenvatting:** Wallenius Wilhelmsen is een goed geleid, financieel sterk bedrijf in een
-  structureel onaantrekkelijke sector, en het aandeel is na een koersstijging van 58% dit
-  jaar vooruitgelopen op wat de kasstroom over een volle cyclus kan dragen. De kwaliteit
-  scoort redelijk — management 4, moat 3, Graham 4 — maar de waardering is de doorslaggevende
-  factor: het basisscenario geeft NOK 129,25 tegen een koers van NOK 159,40, en de
-  waarde zonder groei (EPV) ligt op NOK 89,75, oftewel 44% onder de koers. De voornaamste
-  onzekerheid is niet de vraag maar het aanbod: een orderboek van circa 21% van de
-  wereldvloot dat vanaf 2028 landt, precies wanneer de eigen vloot van gemiddeld 18,3 jaar
-  zelf vervangen moet worden. Twee aannames dragen het oordeel en het is eerlijk om te
-  zeggen bij welke waarden het kantelt. Bij een genormaliseerde capex van USD 500 mln in
-  plaats van USD 550 mln komt de basiswaarde op NOK 148,60 en wordt het oordeel HOLD (25/45);
-  bij een genormaliseerde risicovrije rente van 3,10% in plaats van de spotrente van 4,71%
-  komt de WACC op 7,02%, de basiswaarde op NOK 169,80 en het oordeel eveneens op HOLD
-  (27/45). Onder de gekozen, gedocumenteerde aannames is het PASS. De katalysatorkalender
-  helpt de these op korte termijn niet: het halfjaardividend is met 45% verlaagd, de
-  orderportefeuille kromp in een jaar van USD 8,7 naar USD 6,5 mrd en de eerstvolgende
-  toets is Q3 op 4 november 2026. Gezien de cyclische kasstroom is een veiligheidsmarge van
-  30% het minimum; dat brengt het koopniveau op NOK 87,33.
+- **Eindoordeel:** **PASS** (het totaal is 24 of hoger, maar een score van 1 op Fair Value DCF geeft altijd PASS)
+- **Samenvatting:** Dit is een goed geleide reder met weinig schuld in een sector die nu heel goed draait. Het oordeel hangt aan één regel. De waarde ligt 15,1% onder de koers en de grens is 15%. Bij een koers van 171 kroon of lager gaan twee scores van 1 naar 2, wordt het totaal 27 en is het oordeel HOLD. Een dag met een lagere koers of een iets duurdere dollar is daarvoor genoeg. Behandel dit dus niet als een duidelijke afwijzing. De richting is wel helder: er zit geen veiligheidsmarge in de koers. Wie nu koopt, rekent erop dat de goede jaren langer duren dan vroeger. De grootste onzekerheid is hoeveel nieuwe schepen de markt vanaf 2028 aankan. De jaarcijfers van 9 februari geven het eerste houvast, met de verwachting voor 2027. Door de sterke schommelingen past hier een veiligheidsmarge van 30%.
 
 ---
 
 ## 8. Risico's
 
-| # | Omschrijving | Kans | Impact | DCF-aanname geraakt | Toelichting |
-|---|---|---|---|---|---|
-| 1 | Vlootoverschot vanaf 2028: het orderboek voor autoschepen bedraagt circa 21% van de wereldvloot | HOOG | GROOT | FCF-groei fase 1 en 2, EBITDA-marge | Dit is het kernrisico en het is geen speculatie maar een zichtbaar feit: de schepen zijn besteld en de opleveringsdata liggen vast. Het management noemt zelf 21% van de wereldwijde RoRo-capaciteit met opleveringen vanaf 2030, terwijl marktbronnen voor 2028 al een aanzienlijke instroom melden. In een sector waar de vraag met enkele procenten per jaar groeit, drukt een capaciteitsuitbreiding van die orde de tarieven, en de tarieven zijn precies wat de winstexplosie van 2022–2025 heeft veroorzaakt. De analistenconsensus verwerkt dit al: EBITDA van USD 1.564 mln in 2026 naar USD 1.287 mln in 2028. |
-| 2 | Vlootveroudering: 91 eigen schepen met een gemiddelde leeftijd van 18,3 jaar, waarvan 18 ouder dan 25 jaar | HOOG | GROOT | genormaliseerde capex | De capex lag tussen 2020 en 2023 op USD 112 tot 163 mln per jaar, terwijl vervanging van 650.000 eigen autoplaatsen tegen nieuwbouwprijzen over een levensduur van 25 jaar op circa USD 390 mln per jaar uitkomt. Er is dus jarenlang onder de vervangingswaarde geïnvesteerd en dat vlaagt de gerapporteerde vrije kasstroom. Er staat nog USD 1,4 mrd aan nieuwbouwtermijnen open. Deze post alleen al verlaagt de genormaliseerde vrije kasstroom met ongeveer USD 360 mln per jaar ten opzichte van het gemiddelde van de laatste zes jaar. |
-| 3 | Afhankelijkheid van de Chinese auto-export en handelsbarrières | MIDDEN | GROOT | omzetgroei, volume | Ruim de helft van het volume vertrekt uit Azië en de groei van de laatste jaren komt vrijwel volledig uit China. Twee ontwikkelingen kunnen dat afknijpen: importheffingen in de Europese Unie en de Verenigde Staten op Chinese elektrische auto's, en de verplaatsing van Chinese productie naar fabrieken in Europa, Mexico en Zuidoost-Azië, waardoor de lange zeereis vervalt. Chinese fabrikanten bouwen bovendien hun eigen vloten en halen zo volume van de markt. |
-| 4 | Bunkerprijs en het conflict in het Midden-Oosten | HOOG | MIDDEL | EBITDA-marge | In het tweede kwartaal van 2026 steeg de gemiddelde bunkerprijs met 48% tot USD 770 per ton en kostte dat USD 31 mln EBITDA, omdat de toeslagmechanismen pas met een kwartaal vertraging aanslaan. Het bedrijf mijdt de Rode Zee sinds december 2024 en vaart om Kaap de Goede Hoop — dat kost brandstof maar creëert tegelijk schaarste. Een de-escalatie die de Rode Zee heropent is daarmee paradoxaal genoeg negatief voor de tarieven. |
-| 5 | EUKOR: aflopend Hyundai/Kia-contract eind 2029 en de put/call op het 20%-minderheidsbelang | MIDDEN | GROOT | omzet, nettoschuld | EUKOR is opgericht rond het vervoer voor Hyundai en Kia, die tegelijk 20% van EUKOR bezitten. Het oceaanvervoercontract loopt tot december 2029 en de put/call op het minderheidsbelang kan pas vanaf 1 januari 2031 worden uitgeoefend — die volgorde is bewust en beschermt de relatie tot na de contractvervaldatum, maar hij dekt de these niet daarna. De verplichting staat na herwaardering in Q2 2026 voor USD 386 mln op de balans, tegen USD 897 mln eind 2025. |
-| 6 | Herziening van charterkosten voor 38 ingehuurde schepen in een krappe markt | HOOG | MIDDEL | genormaliseerde FCF | Van de 129 schepen zijn er 38 ingehuurd. De huidige lease-uitgaven bedragen circa USD 460 mln per jaar inclusief rente, gebaseerd op contracten uit een goedkopere periode. Eenjarige tijdcharters voor schepen van 6.500 autoplaatsen liggen inmiddels rond USD 90.000 per dag, een verdubbeling ten opzichte van het dieptepunt; het management noemde de chartermarkt in mei 2026 zelf als reden voor de guidanceverlaging. Bij verlenging tegen die niveaus loopt de kostenbasis structureel op. |
-| 7 | Regelgeving rond CO2: EU ETS, FuelEU Maritime en het IMO Net-Zero Framework | MIDDEN | MIDDEL | EBITDA-marge, capex | De stemming van de Internationale Maritieme Organisatie over het Net-Zero Framework, met verplichte emissiereducties en afkoop via "Remedial Units", is in oktober 2025 met twaalf maanden uitgesteld tot oktober 2026; invoering kan op zijn vroegst 1 maart 2028. De onzekerheid zelf is het probleem: investeringsbeslissingen over brandstoftype moeten nu worden genomen. Een oude vloot met hoge verbruikscijfers wordt onder elk carbonregime duurder. |
-| 8 | Zeggenschapsconcentratie en beperkte verhandelbaarheid | LAAG | MIDDEL | (geen directe DCF-aanname; wel waarderingskorting) | Twee families houden samen 75,7% en de free float bedraagt 23,88%. Minderheidsaandeelhouders hebben geen invloed op strategie, dividendbeleid of een eventuele overname, en het aandeel is dun verhandeld. Er is in deze analyse geen expliciete illiquiditeitskorting toegepast omdat het dagvolume ruim boven de drempel van 50.000 aandelen ligt (circa 500.000 stuks), maar de kans dat de koers een controlepremie ooit realiseert is klein. |
-| 9 | Mededingingsverleden | LAAG | MIDDEL | (reputatie; geen DCF-aanname) | WWL en EUKOR waren onderdeel van het autoschipkartel waarvoor de Europese Commissie in februari 2018 zes vervoerders samen EUR 207 mln beboette, met vergelijkbare schikkingen in de Verenigde Staten en Australië. De zaken zijn afgewikkeld en volledig voorzien, en er is sindsdien geen herhaling, maar in een sector met weinig spelers en identieke klanten blijft toezicht een staand risico. |
+### Pre-mortem
+Het was december 2029 en het aandeel stond op 60 kroon. Vanaf 2028 kwamen er elke maand nieuwe autoschepen in de vaart. BYD en andere Chinese merken bouwden inmiddels auto's in Hongarije, Spanje en Turkije, en voerden een deel zelf uit met eigen schepen. De Rode Zee was weer open, zodat elke reis korter werd en er nog meer schepen vrijkwamen. Klanten vroegen bij het vernieuwen van hun contract om een lager tarief en kregen dat. Wallenius moest juist toen de grote schepen op gas betalen. Het contract met Hyundai werd kleiner. Het dividend werd geschrapt, net als in 2020.
+
+### Risicoregister
+
+| # | Omschrijving | Kans | Impact | Blijvend verlies | DCF-aanname geraakt | Toelichting |
+|---|---|---|---|---|---|---|
+| 1 | Te veel schepen vanaf 2028 | HOOG | GROOT | JA | EBITDA in een gemiddeld jaar | Het aantal bestelde schepen is 26% van de wereldvloot, tegen 21% in augustus. In het derde kwartaal werden er 49 besteld. Elke 100 miljoen dollar minder EBITDA kost 37 kroon per aandeel. Tussen 2016 en 2021 verdiende Wallenius door zo'n overschot minder dan zijn kapitaal kostte. |
+| 2 | De eigen vloot is oud en vervanging is duur | HOOG | GROOT | JA | investeringen | De 93 eigen schepen zijn gemiddeld ruim 18 jaar oud en 18 ervan ouder dan 25 jaar. Vervanging kost naar schatting 350 miljoen dollar per jaar, terwijl het bedrijf tussen 2020 en 2023 minder dan 165 miljoen per jaar uitgaf. De reeds bestelde schepen verlagen de kasstroom tot en met 2030. |
+| 3 | Chinese auto-export valt terug | MIDDEN | GROOT | JA | omzet en tarief | China voerde in negen maanden 66% meer auto's uit. Importheffingen en fabrieken in Europa kunnen die groei omdraaien. Chinese fabrikanten laten bovendien eigen schepen bouwen. Een groei van dit tempo houdt nooit jaren aan. De maandcijfers van de Chinese autovereniging laten een omslag als eerste zien. |
+| 4 | Dure brandstof | HOOG | MIDDEL | NEE | EBITDA-marge | Brandstof kostte in het derde kwartaal 852 dollar per ton, tegen 520 aan het begin van het jaar. Klanten betalen mee, maar later. Het verschil drukt de winst een paar kwartalen en komt daarna grotendeels terug. Stijgt de prijs jarenlang door, dan loopt de vergoeding steeds achter. |
+| 5 | De Rode Zee gaat weer open | MIDDEN | GROOT | NEE | tarieven | Schepen varen nu om Afrika heen. Dat kost tijd en houdt de markt krap. Bij kortere reizen komen er in één keer schepen vrij. Contracten tot en met 2029 dempen het effect voor Wallenius, maar niet bij nieuwe contracten. Oudere schepen gaan dan als eerste uit de vaart. |
+| 6 | Hyundai en Kia: contract tot eind 2029 en het recht om 20% van EUKOR te verkopen | MIDDEN | GROOT | JA | omzet, nettoschuld | EUKOR vaart vooral voor Hyundai en Kia, die zelf 20% bezitten. Zij kunnen dat belang vanaf 2031 aan Wallenius verkopen. Die verplichting staat voor 464 miljoen dollar op de balans en steeg in een kwartaal met 78 miljoen. Stijgt de waarde van schepen verder, dan loopt het bedrag op. |
+| 7 | Gehuurde schepen worden duurder | HOOG | MIDDEL | NEE | huurkosten | Van de 129 schepen zijn er 36 gehuurd. Een schip van 6.500 plaatsen kost nu 95.000 tot 100.000 dollar per dag. Aflopende huurcontracten moeten tegen dat soort prijzen worden vernieuwd. Bij een deel van de schepen heeft Wallenius het recht om ze tegen een oude, lage prijs te kopen. Dat verzacht dit risico. |
+| 8 | Nieuwe aandelen terwijl het dividend doorgaat | MIDDEN | MIDDEL | JA | aantal aandelen | In oktober kwamen er 17,1 miljoen aandelen bij. Worden de opties op acht extra schepen gebruikt, dan is er opnieuw veel geld nodig. Een tweede uitgifte in een slechtere markt zou tegen een lagere koers zijn. De families kunnen dan meedoen, kleine aandeelhouders vaak niet. |
+| 9 | Regels voor CO2-uitstoot | MIDDEN | MIDDEL | NEE | brandstof, investeringen | De stemming over wereldwijde regels werd opnieuw uitgesteld, nu tot oktober 2027. In Europa betaalt het bedrijf al voor uitstoot. Een oude vloot is onder elke strengere regel in het nadeel. Nieuwe schepen op methanol en gas verkleinen dat nadeel, maar pas over een paar jaar. |
+| 10 | Twee families beslissen | LAAG | MIDDEL | NEE | geen directe | De families Wilhelmsen en Wallenius hadden vóór de uitgifte van oktober samen 75,7%. Andere aandeelhouders hebben weinig invloed op dividend of een overname. Tot nu toe liepen hun belangen gelijk met die van andere aandeelhouders. De families krijgen immers hetzelfde dividend per aandeel. |
+| 11 | Verleden met prijsafspraken | LAAG | MIDDEL | NEE | geen | In 2018 kregen zes autoschiprederijen samen 207 miljoen euro boete van de Europese Commissie. Dat is afgehandeld en er is geen herhaling bekend. Er zijn maar ongeveer tien grote spelers met dezelfde klanten. Toezichthouders blijven daarom opletten. Een nieuwe zaak zou vooral de goede naam bij autofabrikanten schaden. |
 
 **Verplicht risico-item — pre-IPO financial engineering:** *niet geconstateerd, en niet van
 toepassing.* Er is geen recente beursgang: de notering dateert van 24 juni 2010, toen de
@@ -1110,17 +1059,10 @@ kasuitkering. Een IPO-gecorrigeerde fair value is daarom identiek aan de basiswa
 
 ## 9. These invalide bij
 
-Deze these — dat de koers vooruitloopt op de kasstroom die het bedrijf over een volledige
-cyclus kan verdienen — is weerlegd wanneer het netto vrachttarief in 2027 en 2028 boven
-USD 65 per kubieke meter blijft terwijl het volume weer boven 57 miljoen kubieke meter
-stijgt, want dan is de krapte structureel en niet cyclisch. Zij is eveneens weerlegd
-wanneer de orderportefeuille van de scheepvaartdivisie weer boven USD 8 miljard komt met
-een looptijd langer dan drie jaar, of wanneer het bedrijf laat zien dat de vloot met
-aanzienlijk minder dan USD 500 miljoen per jaar op peil te houden is — bijvoorbeeld doordat
-de oudste achttien schepen zonder omzetverlies uit de vaart kunnen. Omgekeerd is de these
-te voorzichtig gebleken als het bedrijf de veertien Shaper-schepen oplevert en de aangepaste
-EBITDA daarna boven USD 1,6 miljard stabiliseert in plaats van naar de door analisten
-verwachte USD 1,3 miljard te zakken.
+- Netto vrachttarief: twee kwartalen achter elkaar onder 58 dollar per kubieke meter betekent dat het pessimistische scenario begint; een heel jaar boven 67 dollar betekent dat deze analyse te voorzichtig is (derde kwartaal 2026: 64,44) · kwartaalrapport van Wallenius Wilhelmsen · elk kwartaal, eerstvolgende op 9 februari 2027
+- Aangepaste EBITDA in de verwachting voor 2027: onder 1,45 miljard of boven 1,75 miljard dollar · jaarcijfers · 9 februari 2027
+- Contractportefeuille zeevervoer: onder 5 miljard dollar eind 2027, of juist boven 8 miljard met een looptijd van meer dan drie jaar · kwartaalrapport · elk kwartaal
+- Bestelde schepen in de sector: boven 30% van de wereldvloot · presentatie bij de kwartaalcijfers van Wallenius Wilhelmsen · elk kwartaal
 
 ---
 
@@ -1155,14 +1097,17 @@ verwachte USD 1,3 miljard te zakken.
 
 | Datum ca. | Omschrijving | Richting | Impact |
 |---|---|---|---|
-| 2026-08 | Ex-dividend 25 augustus, uitbetaling 16 september: USD 0,61 over de eerste helft van 2026, 45% lager dan de USD 1,10 een jaar eerder | NEGATIEF | KLEIN |
-| 2026-10 | Stemming van de Internationale Maritieme Organisatie over het Net-Zero Framework, uitgesteld vanaf oktober 2025 | BINAIR | MIDDEL |
-| 2026-11 | Kwartaalcijfers Q3 2026 op 4 november: eerste toets of de bunkertoeslagen de brandstofkosten daadwerkelijk terughalen en of de kasconversie herstelt van 78% | NEUTRAAL | MIDDEL |
-| 2026-Q4 | Afronding van de contractonderhandelingen voor 2027; het management meldt langere looptijden en hogere tarieven bij Chinese klanten, maar de orderportefeuille kromp in een jaar van USD 8,7 naar USD 6,5 mrd | POSITIEF | GROOT |
-| 2026-Q4 | Oplevering van de eerste Shaper Class-schepen bij China Merchants Jinling | POSITIEF | MIDDEL |
-| 2027-02 | Jaarcijfers 2026 op 11 februari 2027, met guidance voor 2027 en het slotdividend | NEUTRAAL | GROOT |
-| 2027-2028 | Instroom van sectorbrede nieuwbouw uit een orderboek van circa 21% van de wereldvloot | NEGATIEF | GROOT |
-| 2027-H2 | Oplevering van de vier vergrote Shaper-schepen van 11.700 autoplaatsen, de grootste autoschepen ter wereld | POSITIEF | MIDDEL |
+| 9 februari 2027 | Jaarcijfers 2026, verwachting voor 2027 en dividendvoorstel | BINAIR | GROOT |
+| eerste kwartaal 2027 | Laatste contracten voor 2027; begin november was nog 40% van de ruimte niet verkocht | POSITIEF | GROOT |
+| 29 april 2027 | Aandeelhoudersvergadering en besluit over het dividend | NEUTRAAL | KLEIN |
+| 4 mei 2027 | Cijfers eerste kwartaal: dalen de brandstofkosten en komt de vertraagde vergoeding binnen? | NEUTRAAL | MIDDEL |
+| 10 augustus 2027 | Cijfers tweede kwartaal en halfjaardividend | NEUTRAAL | MIDDEL |
+| oktober 2027 | Nieuwe stemming over wereldwijde regels voor CO2-uitstoot van schepen | BINAIR | MIDDEL |
+| 3 november 2027 | Cijfers derde kwartaal, met een eerste blik op de contracten na 2029 | NEUTRAAL | MIDDEL |
+| vanaf 2028 | Veel nieuwe autoschepen in de hele sector komen in de vaart | NEGATIEF | GROOT |
+
+De belangrijkste datum is 9 februari. Analisten rekenen op een EBITDA van 1,87 miljard dollar in 2027. Geeft
+het bedrijf een lagere verwachting, dan valt de reden weg waarom de schattingen dit najaar zo zijn verhoogd.
 
 ---
 
@@ -1171,319 +1116,212 @@ verwachte USD 1,3 miljard te zakken.
 ### DCF-invoeren
 
 ```
-Basis            fcf=385  shares=423.105  net_cash=-906.3  gross_debt=1147.7  revenue=5150.3
-                 koers=17.088  ipo_jaar=2010
-WACC             rf=4.71  erp=4.23  beta=0.99  crp=0.00  size_premium=0.00
-                 cost_of_debt_pretax=5.60  tax_rate=4.50
-Pessimistisch    g1=0.0  g2=1.0  gt=1.5  wacc_adj=1.50  kans=35
-Basis            g1=3.0  g2=2.5  gt=2.0  wacc_adj=0.00  kans=45
-Optimistisch     g1=5.0  g2=3.5  gt=2.5  wacc_adj=-0.50  kans=20
-EPV              norm_ebit_margin=15.40  maintenance_capex=1010  da=671.2
-                 norm_ebitda_margin=28.16
-Multiples        pe=10.37  pb=1.97  p_fcf=10.18  peg=null
-Rendement        roic=14.5  earnings_yield=9.6  roc_greenblatt=16.0
-Kwalitatief      moat_oordeel=NARROW  moat_categorieen_sterk=1  management_oordeel=STERK
-                 capital_allocation=GOED  insider_alignment_pct=0.008
-                 roic_wacc_spread_5j_plus=false  structureel_dividend=true  debt_equity=0.16
+Basis            fcf=445 shares=440.016 net_cash=-824.15 gross_debt=1186.56 revenue=5220.5
+                 koers=17.271 ipo_jaar=2010
+WACC             rf=5.02 erp=4.62 beta=0.93 crp=0.00 size_premium=0.0
+                 cost_of_debt_pretax=5.40 tax_rate=4.50
+Pessimistisch    g1=0.00 g2=1.00 gt=1.50 wacc_adj=1.50 kans=35 fcf=255
+Basis            g1=3.00 g2=2.50 gt=2.00 wacc_adj=0.00 kans=45 fcf=445
+Optimistisch     g1=5.00 g2=3.50 gt=2.50 wacc_adj=-0.50 kans=20 fcf=665
+EPV              norm_ebit_margin=15.40 maintenance_capex=1000 da=680.3
+                 norm_ebitda_margin=28.73
+Multiples        pe=11.53 pb=1.99 p_fcf=13.59 peg=1.31
+Rendement        roic=13.1 earnings_yield=8.5 roc_greenblatt=14.6
+Kwalitatief      moat_oordeel=NARROW moat_categorieen_sterk=1 management_oordeel=STERK
+                 capital_allocation=GOED insider_alignment_pct=0.008
+                 roic_wacc_spread_5j_plus=false structureel_dividend=true debt_equity=0.16
 Eenheid          bedragen in USD mln; koers en fair value per aandeel in USD
-                 (fair value omgerekend naar NOK tegen USD/NOK 9,3280)
+                 (omgerekend naar NOK tegen USD/NOK 9,9413)
 ```
 
-> **Let op bij het narekenen (stage 2):** `net_cash` is negatief omdat het nettoschuld is,
-> en die is hier **exclusief leaseverplichtingen maar inclusief de EUKOR-putverplichting
-> van USD 386 mln**: 1.147,7 (bruto schuld excl. lease) − 627,4 (kas) + 386,0 = 906,3.
-> Die keuze hoort onlosmakelijk bij de FCF-definitie hieronder — zie de toelichting op de
-> leasebehandeling. `p_fcf` is op de vrije kasstroom **ná** leasebetalingen.
-> `moat_categorieen_sterk=1`: geen van de vijf categorieën scoort "sterk"; drie scoren
-> "middel", wat het NARROW-oordeel draagt.
+> **Let op bij het narekenen (stage 2).** Elk scenario heeft een eigen startkasstroom, zie `fcf=` op de drie
+> scenarioregels. In versie 1.0 ontbrak dat in dit blok. Huur van schepen is van de kasstroom afgetrokken en
+> zit daarom **niet** in de nettoschuld. `net_cash` = −(1.186,56 schuld zonder huur − 526,46 kas − 300,0
+> aandelenuitgifte van 6 oktober + 464,05 EUKOR-verplichting) = −824,15. `shares` is het aantal na de uitgifte,
+> 440.249.938 min 233.817 eigen aandelen. `p_fcf` is na huur.
 
 ### WACC-componenten
-- **Risicovrije rente %:** 4,71
-- **Bron risicovrije rente:** Amerikaanse tienjaars staatsobligatie (constante looptijd),
-  FRED-reeks DGS10, waarde per 18 augustus 2026. **De kasstromen zijn in USD gemodelleerd,
-  dus is de Amerikaanse en niet de Noorse staatsrente de juiste risicovrije voet** — dit is
-  METHODE H7 stap 4A: de valuta van de kasstromen bepaalt de rente, niet het vestigingsland.
-- **Type:** spot (nominaal). De spotrente van 4,71% ligt ongeveer 165 basispunten boven het
-  tienjaarsgemiddelde van de Amerikaanse tienjaars, waarmee de drempel van 150 basispunten
-  uit METHODE H7 stap 4A wordt overschreden. Ik hanteer de spotrente als hoofdvariant, omdat
-  de gebruikte impliciete risicopremie van Damodaran tegen dezelfde spotrente is gemeten en
-  het inconsistent zou zijn de rente te normaliseren en de premie niet. De genormaliseerde
-  variant is opgenomen in de gevoeligheidsanalyse: bij een risicovrije rente van 3,10%
-  komt de WACC op 7,02% en de basiswaarde op NOK 169,80.
-- **ERP (equity risk premium) %:** 4,23
-- **Bron ERP:** Aswath Damodaran, "Historical Implied Equity Risk Premiums", impliciete
-  premie per 1 januari 2026 (pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html)
-- **Beta (adjusted, Blume):** 0,99
-- **Bron beta:** ruwe vijfjaars maandbeta van 0,98 (Yahoo Finance, WAWI.OL), omgerekend met
-  de Blume-aanpassing (0,67 × 0,98 + 0,33 × 1,00 = 0,99). Kruiscontrole met een bottom-up
-  beta: een ongehefboomde sectorbeta voor zeevaart van circa 0,80, geherhefboomd naar de
-  schuld-eigenvermogenverhouding van Wallenius Wilhelmsen (16% exclusief lease), geeft 0,90;
-  inclusief lease als schuld 1,05. De regressiebeta ligt daar tussenin en is gebruikt.
-- **Type beta:** vijfjaars maandelijkse regressie (Blume-aangepast). Het bedrijf is ruim
-  langer dan vijf jaar genoteerd en het gemiddelde dagvolume ligt rond 500.000 aandelen,
-  ruim boven de drempel van 100.000 uit METHODE H7 stap 4D — een bottom-up beta is dus niet
-  verplicht.
-- **Country risk premium %:** 0,00. Noorwegen heeft de hoogste kredietbeoordeling (Aaa/AAA)
-  en daarmee een landenrisicopremie van nul in de systematiek van Damodaran. De blootstelling
-  aan opkomende markten — ruim de helft van het volume vertrekt uit Azië, met daarnaast
-  Zuid-Amerika en het Midden-Oosten — is níet via een opslag in de WACC verwerkt maar via
-  de expliciet hogere kapitaalkostenvoet in het pessimistische scenario (+150 basispunten)
-  en het bovengemiddelde kansgewicht dat dat scenario krijgt. Dat is een bewuste keuze: een
-  omzetgewogen landenrisicopremie zou hier een schijnprecisie zijn, omdat de omzet per
-  handelsroute en niet per land wordt gerapporteerd.
-- **Size premium %:** null (marktkapitalisatie USD 7,23 mrd, ruim boven de drempel van EUR 2 mrd)
-- **Cost of equity %:** 8,90
-- **Schuldkosten na belasting %:** 5,35 (5,60% vóór belasting × (1 − 4,50%))
-- **E/V gewicht %:** 86,3
-- **D/V gewicht %:** 13,7
-- **WACC %:** **8,41**
-- **Sector WACC % (referentie Damodaran):** de wereldwijde kapitaalkostentabel voor
-  zeevaart en transport ligt in de bandbreedte 7,5–8,5%; de uitkomst van 8,41% valt daar
-  aan de bovenkant binnen. Een exacte waarde per 2026 is niet uit de bron te halen zonder
-  het Excel-bestand en is daarom niet als getal opgenomen.
-- **Illiquiditeitskorting %:** null (gemiddeld dagvolume circa 500.000 aandelen, boven de
-  drempel van 50.000)
+- **Risicovrije rente %:** 5,02
+- **Bron risicovrije rente:** Amerikaanse staatsobligatie, 10 jaar, 22 december 2026 (FRED, DGS10). De
+  kasstromen zijn in dollar, dus hoort daar de Amerikaanse rente bij
+- **Type:** spot, nominaal
+- **ERP (equity risk premium) %:** 4,62
+- **Bron ERP:** Damodaran, impliciete risicopremie per 1 december 2026 (was 4,23)
+- **Beta (adjusted, Blume):** 0,93 (0,67 × 0,90 + 0,33)
+- **Bron beta:** StockAnalysis, vijfjaars beta van 0,90 op 10 december 2026 (was 0,98)
+- **Type beta:** regressie over vijf jaar, aangepast volgens Blume
+- **Country risk premium %:** 0,00 (Noorwegen heeft de hoogste kredietscore; het risico van Azië zit in het
+  pessimistische scenario, dat een hogere WACC en 35% kans krijgt)
+- **Size premium %:** null
+- **Cost of equity %:** 9,32
+- **Schuldkosten vóór belasting %:** 5,40 (150,8 betaalde rente over gemiddeld 2.816 schuld)
+- **Schuldkosten na belasting %:** 5,16
+- **E/V gewicht %:** 86,5
+- **D/V gewicht %:** 13,5
+- **WACC %:** 8,75
+- **Sector WACC %:** 7,5 tot 8,5 voor zeevaart (Damodaran, begin 2026, bij een lagere rente en risicopremie)
+- **Illiquiditeitskorting %:** null
 
 ### DCF model-specs
-- **Model type:** 2-fase (5 jaar + 5 jaar) met Gordon-eindwaarde
-- **FCF-definitie:** FCFF (free cash flow to firm), verdisconteerd tegen de WACC
-- **Basis FCF:** USD 385 mln (genormaliseerd, mid-cyclus)
-- **Basis FCF na SBC:** USD 385 mln (aandelencompensatie is bij dit bedrijf niet
-  afzonderlijk gerapporteerd en materieel verwaarloosbaar; zie de toelichting bij de
-  kasstroomtabel)
-- **FCF-type:** *Genormaliseerde FCF USD 385 mln (mid-cyclus), leases als operationele kost*
-- **Groei fase 1 %:** 3,0 (jaar 1–5)
-- **Groei fase 2 %:** 2,5 (jaar 6–10)
+- **Model type:** 2-fase (jaar 1-5 en 6-10), daarna een eindwaarde
+- **FCF-definitie:** vrije kasstroom voor alle geldgevers (FCFF), na huur van schepen
+- **Basis FCF:** 445 (USD mln, gemiddeld jaar)
+- **Basis FCF na SBC:** 445; beloning in aandelen is hier verwaarloosbaar
+- **FCF-type:** Genormaliseerde FCFF 445 mln (gemiddeld jaar), huur als gewone kosten
+- **Groei fase 1 % (jaar 1-5):** 3,0
+- **Groei fase 2 % (jaar 6-10):** 2,5
 - **Terminal groei %:** 2,0
 - **Terminal methode:** Gordon growth
-- **Exit multiple gebruikt (EV/EBITDA):** 6,0
-- **Bron exit multiple:** eigen berekening op basis van de peer-bandbreedte. Wallenius
-  Wilhelmsen noteert zelf op 5,9× de aangepaste EBITDA van de laatste twaalf maanden
-  (ondernemingswaarde inclusief leaseschuld); Höegh Autoliners en de Japanse lijnvaarders
-  bewegen historisch tussen 4× en 6×. 6,0× is het bovenste deel van die reeks.
-- **Terminal value Gordon growth:** USD 8.034 mln (nominaal, jaar 10)
-- **Terminal value exit multiple:** USD 8.700 mln (6,0 × genormaliseerde aangepaste EBITDA
-  van USD 1.450 mln)
-- **Terminal value % van totaal:** 55,1
-- **Terminal implied EV/EBITDA:** 5,5× (eindwaarde USD 8.034 mln gedeeld door de naar jaar
-  10 doorgegroeide genormaliseerde EBITDA). Ruim onder de grens van 20× die METHODE als
-  alarmdrempel noemt, en consistent met de exit-multiple-controle: beide methoden komen
-  binnen 8% van elkaar uit.
-- **Terminal groei consistentie:** een eindgroei van 2,0% vereist bij een langetermijn-ROIC
-  van circa 10% een herinvesteringsvoet van 20% van de NOPAT. De genormaliseerde NOPAT
-  bedraagt USD 757 mln, zodat 20% neerkomt op USD 151 mln aan netto-uitbreidingsinvestering
-  bovenop de vervangingsinvestering van USD 550 mln — dat past ruimschoots binnen de USD 1,4
-  mrd aan reeds vastgelegde nieuwbouwtermijnen. Bovendien ligt 2,0% onder de verwachte
-  nominale BBP-groei van de Verenigde Staten, de economie waarvan de rente de discontovoet
-  bepaalt. De aanname is dus haalbaar en conservatief.
-- **Mid-year convention:** true
-- **Aandelen uitstaand (mln):** 423,105
-- **Nettoschuld huidig:** USD 906,3 mln (exclusief lease, inclusief EUKOR-put)
+- **Exit multiple gebruikt:** 6,0 keer EBITDA
+- **Bron exit multiple:** gelijk aan versie 1.0; Wallenius staat nu op 6,3 en Höegh op 7,8
+- **Terminal value Gordon growth:** 8.820
+- **Terminal value exit multiple:** 11.805 op 6,0 keer een EBITDA van 1.967 in jaar 10, met huur als schuld. Na aftrek van de huurverplichting van nu (1.459) is dat 10.346
+- **Terminal value % van totaal:** 52,4
+- **Terminal implied EV/EBITDA:** 4,5
+- **Terminal groei consistentie:** 2% groei bij een rendement van 10% vraagt een vijfde van de winst. Dat past binnen de investeringen van 510 miljoen per jaar
+- **Mid-year convention:** true (kasstromen halverwege het jaar, eindwaarde teruggerekend over 10 jaar)
+- **Aandelen uitstaand (mln):** 440,016
+- **Nettoschuld huidig:** 824 zonder huur, met de EUKOR-verplichting en de opbrengst van de aandelenuitgifte
 
 ### DCF-toelichting
 
-Drie keuzes bepalen deze waardering en het is belangrijk dat ze alle drie zichtbaar zijn.
+**Huur van schepen.** Een reder die schepen huurt, moet dat blijven doen. Daarom is de huur, 490 miljoen dollar per
+jaar met rente, van de kasstroom afgetrokken. De huurverplichting op de balans telt dan niet ook nog
+eens als schuld. Beide doen zou dezelfde schepen twee keer aftrekken.
 
-**Ten eerste de leasebehandeling.** Wallenius Wilhelmsen huurt 38 van zijn 129 schepen in,
-plus terminals en vastgoed, met een leaseverplichting van USD 1.490 mln op de balans en
-huurbetalingen van ongeveer USD 460 mln per jaar inclusief rente. Er zijn twee correcte
-manieren om daarmee om te gaan en één foute. Fout is de leaseverplichting bij de
-nettoschuld optellen én de huurbetalingen ook nog van de kasstroom aftrekken — dan betaal
-je twee keer voor dezelfde schepen. Correct is óf de lease als schuld behandelen (dan
-telt hij mee in de nettoschuld en laat je de betalingen buiten de kasstroom), óf de lease
-als operationele kost behandelen (dan trek je de betalingen af en houd je hem uit de
-nettoschuld). Ik kies het tweede, om één inhoudelijke reden: de ingehuurde schepen zijn
-geen eindige verplichting maar een permanent onderdeel van de vloot. De huidige contracten
-lopen gemiddeld drie tot vier jaar; daarna wordt opnieuw gehuurd, tegen de tarieven van dat
-moment. Wie alleen de bestaande verplichting van USD 1.490 mln als schuld aftrekt, waardeert
-een bedrijf dat na 2030 gratis 38 schepen tot zijn beschikking heeft. De nettoschuld in dit
-model is daarom USD 906 mln — bruto schuld exclusief lease minus kas plus de
-EUKOR-putverplichting van USD 386 mln, die als reële toekomstige uitkoopverplichting wel
-degelijk in de ondernemingswaarde thuishoort.
+**De startkasstroom is die van een gemiddeld jaar:**
 
-**Ten tweede de cycliciteitsnormalisatie (METHODE H7, regel 1 tot en met 5).** Dit is een
-cyclisch bedrijf en de meest recente vrije kasstroom is dus uitdrukkelijk géén startpunt.
-De aangepaste EBITDA bewoog over de laatste zeven jaar tussen USD 536 mln (2020, dal) en
-USD 1.901 mln (2024, piek); ik hanteer een mid-cyclusniveau van USD 1.450 mln. Dat is niet
-willekeurig gekozen: de gemiddelde aangepaste EBITDA-marge over 2020 tot en met de laatste
-twaalf maanden bedraagt 29,7% en toegepast op de huidige omzet van USD 5.150 mln geeft dat
-USD 1.530 mln, terwijl de analistenconsensus voor 2026, 2027 en 2028 gemiddeld USD 1.432
-mln bedraagt. De USD 1.450 mln ligt daar precies tussenin. De omzetschaal-controle uit
-regel 2c is uitgevoerd: de huidige omzet ligt 10% boven het zevenjaarsgemiddelde van
-USD 4.676 mln, ruim onder de drempel van 30%, dus herschaling is niet nodig. De
-margecontrole uit regel 4 klopt eveneens: de mediane vrije-kasstroommarge na lease van
-16,5% toegepast op de huidige omzet geeft USD 850 mln, tegen USD 830 mln als eenvoudig
-gemiddelde — een verschil van 2,4%.
+| Post (USD mln) | Pessimistisch | Basis | Optimistisch | Basis in versie 1.0 |
+|---|---|---|---|---|
+| EBITDA in een gemiddeld jaar | 1.200 | 1.500 | 1.750 | 1.450 |
+| Belasting | −45 | −55 | −65 | −55 |
+| Huur van schepen | −450 | −490 | −510 | −460 |
+| Investeringen | −450 | −510 | −510 | −550 |
+| **Vrije kasstroom** | **255** | **445** | **665** | **385** |
 
-**Ten derde de genormaliseerde investeringen, en dit is de zwaarste aanname van de
-analyse.** Van de USD 1.450 mln genormaliseerde EBITDA gaat USD 55 mln naar kasbelasting,
-USD 460 mln naar leasebetalingen en USD 550 mln naar investeringen, wat op USD 385 mln
-vrije kasstroom uitkomt. Die USD 550 mln is meer dan het dubbele van wat het bedrijf sinds 2020
-gemiddeld uitgaf (USD 190 mln per jaar) en dat vraagt om verantwoording. De
-vlootlijst uit de factsheet levert die: de 91 eigen schepen tellen samen 650.000
-autoplaatsen en zijn gemiddeld 18,3 jaar oud, met achttien schepen boven de 25 jaar. Tegen
-nieuwbouwprijzen van ongeveer USD 15.000 per autoplaats kost vervanging USD 9,75 mrd,
-oftewel USD 390 mln per jaar over een levensduur van 25 jaar; daar komen circa USD 110 mln
-aan dokkosten en circa USD 50 mln aan logistieke investeringen bij. De USD 1,4 mrd aan
-resterende nieuwbouwtermijnen bevestigt de orde van grootte. **De gerapporteerde vrije
-kasstroom van de afgelopen jaren is dus voor een belangrijk deel geleend van de toekomst,
-en het verschil tussen de gekozen basis van USD 385 mln en de vrije kasstroom van de
-laatste twaalf maanden op dezelfde definitie (USD 782 mln) bedraagt 51%. Conform METHODE
-regel 3 is dat een uitdrukkelijke rode vlag** — niet omdat de berekening onzeker is, maar
-omdat wie op de gerapporteerde kasstroom afgaat een fair value krijgt die twee keer zo hoog
-uitvalt. In de gevoeligheidstabel hieronder is precies zichtbaar wat een andere aanname
-oplevert.
+- **EBITDA 1.500.** De gemiddelde marge van 2020 tot nu is 29,5%. Op de huidige omzet geeft dat 1.540.
+  Over de laatste twaalf maanden was het 1.577. Analisten verwachten 1.595, 1.866 en 1.781 voor 2026 tot en
+  met 2028. Het basisscenario ligt daar bewust onder, want die drie jaren zijn geen gemiddelde jaren. De
+  schatting voor 2028 sprong bovendien in vier maanden van 1.287 naar 1.781.
+- **Investeringen 510.** De bestellingen van dit najaar laten zien wat schepen kosten: tussen 12.600 en 14.200
+  dollar per autoplaats. In augustus is met 15.000 gerekend. Ongeveer 650.000 eigen plaatsen die 25 jaar meegaan
+  kosten dan rond 350 per jaar. Daar komt 110 voor onderhoud in het dok en 50 voor de logistiek bij.
+- De belasting die het bedrijf betaalt is vrijwel gelijk aan de belasting in de winstrekening (sectie 3).
 
-De eindwaarde draagt 55,1% van de totale ondernemingswaarde, ruim onder de grens van 75%,
-en de impliciete eindmultiple van 5,5 keer de EBITDA ligt onder de multiple waarop het
-aandeel vandaag noteert — de waardering leunt dus niet op een optimistisch eindbeeld.
+De kasstroom over de laatste twaalf maanden was op dezelfde manier gerekend hoger. Dat komt doordat er toen minder
+in schepen werd geïnvesteerd dan op de lange duur nodig is.
 
-### 5-jaars projectie (USD mln)
+### 5-jaars projectie (basisscenario, USD mln)
 
 | Jaar | Omzet | Omzetgroei % | EBITDA | EBIT | EBIT-marge % | NOPAT | Capex | Lease | ΔNWC | Kasbelasting | FCFF |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026 | 5.230 | 1,6 | 1.442 | 771 | 14,7 | 736 | −540 | −450 | 0 | −55 | 397 |
-| 2027 | 5.230 | 0,0 | 1.465 | 787 | 15,0 | 751 | −545 | −455 | 0 | −56 | 409 |
-| 2028 | 5.200 | −0,6 | 1.488 | 803 | 15,4 | 767 | −550 | −460 | 0 | −57 | 421 |
-| 2029 | 5.250 | 1,0 | 1.511 | 819 | 15,6 | 783 | −555 | −465 | 0 | −58 | 433 |
-| 2030 | 5.350 | 1,9 | 1.535 | 836 | 15,6 | 799 | −560 | −470 | 0 | −59 | 446 |
+| 2027 | 5.300 | 1,5 | 1.523 | 837 | 15,8 | 799 | 514 | 495 | 0 | 56 | 458 |
+| 2028 | 5.380 | 1,5 | 1.547 | 854 | 15,9 | 816 | 518 | 500 | 0 | 57 | 472 |
+| 2029 | 5.460 | 1,5 | 1.571 | 871 | 16,0 | 832 | 522 | 505 | 0 | 58 | 486 |
+| 2030 | 5.542 | 1,5 | 1.596 | 889 | 16,0 | 849 | 526 | 510 | 0 | 59 | 501 |
+| 2031 | 5.625 | 1,5 | 1.621 | 907 | 16,1 | 866 | 530 | 515 | 0 | 60 | 516 |
 
-*Zo leest u deze tabel: de vrije kasstroom is berekend als **EBITDA minus kasbelasting minus
-capex minus leasebetalingen**, en groeit vanaf de genormaliseerde basis van USD 385 mln met
-3% per jaar. EBIT en NOPAT staan er ter controle bij; de afschrijvingen bedragen circa
-USD 671 mln in 2026 oplopend naar USD 699 mln in 2030, zodat NOPAT plus afschrijvingen
-minus capex, lease en het verschil tussen kas- en winstbelasting dezelfde uitkomst geeft.
-De aandelencompensatiekolom uit het sjabloon is vervangen door de leasekolom, omdat
-aandelencompensatie bij dit bedrijf verwaarloosbaar is en de leasebetalingen dat juist niet
-zijn. De verandering in werkkapitaal staat op nul: het werkkapitaal bedraagt structureel
-circa USD 353 mln en vertoont over de hele reeks geen richting. Het genormaliseerde
-EBITDA-niveau van jaar 1 (USD 1.442 mln) sluit aan op de mid-cyclusraming van USD 1.450 mln
-en de EBIT-marge convergeert naar de 15,4% die ook in de EPV-berekening is gebruikt.*
+De kasstroom is EBITDA min belasting, investeringen en huur. Dit is een glad pad door een gemiddeld jaar, geen
+voorspelling per jaar. In werkelijkheid zullen 2027 en 2028 waarschijnlijk hoger uitkomen en de jaren
+daarna lager. Beloning in aandelen heeft geen eigen kolom, omdat het bedrijf die niet apart meldt.
 
 ### Scenarios
 
-| Scenario | FCF-groei % (fase 1) | WACC % | Fair value (NOK) | Upside % | Kans % |
+| Scenario | FCF-groei % (fase 1) | WACC % | Fair value | Upside % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | 0,0 | 9,91 | 47,11 | −70,4 | 35 |
-| Basis | 3,0 | 8,41 | 129,25 | −18,9 | 45 |
-| Optimistisch | 5,0 | 7,91 | 303,12 | +90,2 | 20 |
+| Pessimistisch | 0,0 | 10,25 | 45,02 | −73,8 | 35 |
+| Basis | 3,0 | 8,75 | 145,75 | −15,1 | 45 |
+| Optimistisch | 5,0 | 8,25 | 295,30 | +72,0 | 20 |
 
-**Onderbouwing van de scenario's en de kansverdeling.** In het pessimistische scenario
-landt het orderboek en zakt de aangepaste EBITDA naar mid-cyclus USD 1.200 mln, met een
-investeringsniveau dat meedaalt naar USD 480 mln (goedkopere nieuwbouw in een zwakke markt,
-uitgestelde bestellingen) en leasekosten van USD 420 mln: vrije kasstroom USD 260 mln, geen
-groei in fase 1 en een kapitaalkostenvoet 150 basispunten hoger. In het optimistische
-scenario absorbeert de Chinese exportgroei de nieuwe capaciteit en houdt de aangepaste
-EBITDA USD 1.750 mln aan: vrije kasstroom USD 645 mln en 5% groei. De kansverdeling wijkt
-bewust af van de standaard 25/50/25 naar **35/45/20**. Reden: het aanbodrisico is niet
-speculatief maar contractueel vastgelegd — die schepen zijn besteld en de opleveringsdata
-liggen vast — terwijl het optimistische scenario een aanhoudende exportgroei vereist die
-bovendien door importheffingen en lokale productie wordt bedreigd. De koers is dit jaar al
-58% gestegen, waardoor de asymmetrie in het risico naar beneden wijst.
+*Fair value in NOK.*
 
-- **Kansgewogen fair value (NOK):** 135,27 (0,35 × 47,11 + 0,45 × 129,25 + 0,20 × 303,12)
+- **Kansgewogen fair value:** 140,41
+- **Kansen:** gelijk aan versie 1.0. Het pessimistische scenario krijgt 35%, omdat de extra schepen al besteld zijn. Er is meer besteld dan in augustus, maar er zijn ook meer contracten tot 2029.
+- **Koers naast de scenario's:** De koers ligt 26 kroon boven het basisscenario en 124 onder het
+  optimistische. De markt rekent dus op een gemiddeld jaar dat iets beter is dan hier, niet op een blijvende
+  hoogconjunctuur.
+- **Toets van het pessimistische scenario:** Dit scenario rekent met een EBITDA van 1.200 miljoen dollar. In
+  2020 was het 536 en in 2021, een gewoon jaar met te veel schepen, lag het rendement op kapitaal op 4,4%.
+  Het bedrijf heeft dus veel slechtere jaren gehad dan dit scenario. Het verschil is dat de tarieven nu 56%
+  hoger zijn dan in 2020 en dat er contracten tot 2029 liggen. Zakt de EBITDA blijvend onder ongeveer 1.050
+  miljoen, dan is er in dit model bijna niets meer over voor aandeelhouders.
 
 ### Reverse DCF
-- **Impliciete groei %:** 5,84
-- **Historische FCF CAGR %:** 12,0 (vrije kasstroom na lease van USD 300 mln in 2020 naar
-  USD 711 mln over de laatste twaalf maanden, zes jaar) — maar dat startpunt is het
-  coronadal en de reeks is daarmee niet representatief
-- **Consensus groei %:** negatief (EBITDA volgens consensus van USD 1.564 mln in 2026 naar
-  USD 1.287 mln in 2028, oftewel −8,9% per jaar)
-- **Interpretatie:** Om de huidige koers van NOK 159,40 te rechtvaardigen moet de
-  genormaliseerde vrije kasstroom van USD 385 mln bijna zes procent per jaar groeien,
-  tien jaar lang. Anders geformuleerd, en dat is de eerlijker vergelijking: de markt prijst
-  een duurzame vrije kasstroom van USD 463 mln in tegen bescheiden groei — twintig procent
-  meer dan mijn mid-cyclusraming. Dat is geen absurde inprijzing en dat is precies het punt:
-  het verschil tussen mijn oordeel en de markt is geen fundamenteel meningsverschil over
-  het bedrijf, maar een verschil van twintig procent in de schatting van wat de vloot over
-  een volle cyclus verdient nadat je hem netjes hebt vervangen. Wie gelooft dat de Chinese
-  exportgolf structureel is en dat vervanging goedkoper kan dan USD 550 mln per jaar, komt
-  op de huidige koers uit. Wie het orderboek en de vlootleeftijd zwaarder weegt, niet.
+- **Impliciete groei %:** 5,2 in jaar 1-5, 4,2 in jaar 6-10, daarna 2,0
+- **Historische FCF CAGR %:** 11 (van 300 in 2020 naar 559 over de laatste twaalf maanden, na huur); het startjaar was een dieptepunt
+- **Consensus groei %:** 8,8 winst per aandeel per jaar (2026-2028)
+- **Eindbeeld:** de vrije kasstroom moet in 2036 rond 703 miljoen dollar zijn. Het kan ook anders: meteen 515 miljoen in een gemiddeld jaar, met de gewone 3% groei
+- **Interpretatie:** Het verschil met de markt is klein. De koers klopt als een gemiddeld jaar 515 miljoen
+  oplevert in plaats van 445. Dat is 70 miljoen dollar op een omzet van ruim 5 miljard. Over de laatste twaalf
+  maanden was het 559, maar toen waren de tarieven hoog en de investeringen laag. Wie gelooft dat er
+  door China blijvend meer te vervoeren is, komt makkelijk op de koers uit. Wie zwaarder weegt dat er 26% aan
+  schepen bij komt, niet.
 
 ### EPV (Bruce Greenwald)
-- **Genormaliseerde EBIT-marge %:** 15,40 (gemiddelde over 2019–TTM, de periode vanaf de
-  invoering van IFRS 16 waarin de marges onderling vergelijkbaar zijn)
-- **Genormaliseerde NOPAT:** USD 757,5 mln
-- **Maintenance capex:** USD 1.010 mln — dit is bewust hóger dan de afschrijvingen van
-  USD 671 mln, omdat het naast de vervangingsinvestering van USD 550 mln voor de eigen
-  vloot ook de jaarlijkse charterkosten van USD 460 mln bevat. Dat is dezelfde
-  leasebehandeling als in de DCF; zou ik hier alleen de USD 550 mln aanhouden, dan zou de
-  EPV een bedrijf waarderen dat 38 schepen gratis in de vaart heeft.
-- **Adjusted earnings power:** USD 418,7 mln (NOPAT 757,5 + afschrijvingen 671,2 − 1.010,0)
-- **EPV per aandeel:** NOK 89,75 (USD 9,62)
-- **Groeipremie %:** 44,0 (basiswaarde uit de DCF ten opzichte van de EPV). De koers ligt
-  77,6% boven de EPV.
-- **Interpretatie:** De EPV is de waarde van het bedrijf zonder enige groei — puur wat de
-  huidige vloot en het huidige contractenboek in een stabiele toestand kunnen verdienen. Die
-  komt uit op NOK 89,75, ruim onder de koers. Dat betekent dat de markt op dit moment
-  ongeveer NOK 70 per aandeel betaalt voor groei die nog moet komen. Bij een bedrijf met een
-  ROIC die over de cyclus amper twee procentpunt boven de kapitaalkosten ligt, is groei
-  bovendien maar beperkt waardevol: elke extra dollar omzet vereist bijna evenveel extra
-  kapitaal als hij oplevert.
+- **Genormaliseerde EBIT-marge %:** 15,40 (gemiddelde vanaf 2019)
+- **Genormaliseerde NOPAT:** 767,8
+- **Maintenance capex:** 1.000 (510 investeringen en 490 huur)
+- **Adjusted earnings power:** 448,1 (767,8 min 1.000 plus 680,3 afschrijving)
+- **EPV per aandeel:** 97,08 (USD 9,76)
+- **Groeipremie %:** 50,1 (basisscenario ten opzichte van de EPV)
+- **De koers in twee stukken:** Van de 171,70 kroon betaal je 97,08 voor het bedrijf in een gemiddeld jaar zonder
+  groei, en 74,62 voor groei. Dat is 43%. Over de hele cyclus verdient Wallenius maar 1,5 procentpunt
+  meer op zijn kapitaal dan dat kapitaal kost. Groei voegt hier dus weinig waarde toe. Dat maakt de 74,62 kroon
+  het kwetsbare deel van de koers.
 
 ### Andere methoden
-- **DDM uitgevoerd?** false. Het dividend is geen stabiele, voorspelbare stroom maar een
-  restpost die in 2020 en 2021 volledig wegviel en in 2026 alweer met 45% is verlaagd. Een
-  dividenddiscontomodel zou hier meer schijnzekerheid dan inzicht opleveren.
-- **SOTP uitgevoerd?** false. De drie segmenten zijn operationeel verweven — de logistieke
-  divisie en de overheidsdivisie leunen op dezelfde vloot en dezelfde terminals, met
-  USD 248 mln aan interne eliminaties in 2025 — en een som-der-delen zou die verwevenheid
-  wegdefiniëren.
+- **DDM uitgevoerd?** false; het dividend verviel in 2020 en 2021 en schommelt sterk
+- **SOTP uitgevoerd?** false; de onderdelen gebruiken dezelfde schepen en terminals
 
 ### Synthese fair value
-- **Bandbreedte laag:** 89,75 (EPV — waarde zonder groei)
-- **Bandbreedte centraal:** 124,76 (gewogen synthese)
-- **Bandbreedte hoog:** 170,90 (7,0 × genormaliseerde EBITDA; komt vrijwel samen met de
-  DCF-uitkomst van NOK 169,80 bij een genormaliseerde risicovrije rente van 3,10%)
+- **Bandbreedte laag:** 80,93
+- **Bandbreedte centraal:** 138,12
+- **Bandbreedte hoog:** 217,28
 - **Methode-gewichten:**
-  - DCF %: 45
-  - EPV %: 20
-  - Multiples %: 35
+  - DCF: 45%
+  - EPV: 20%
+  - Multiples: 35%
 - **Margin of safety vereist %:** 30
-- **Koopniveau:** 87,33 (124,76 × 0,70)
-- **Synthese-toelichting:** De drie methoden komen dichter bij elkaar dan de losse cijfers
-  suggereren. De discounted cashflow geeft NOK 129,25, een waardering op zes keer de
-  genormaliseerde EBITDA geeft NOK 139,00 en de waarde zonder groei NOK 89,75. Ik weeg de
-  DCF met 45% het zwaarst, maar geef de multiples bewust 35% in plaats van de gebruikelijke
-  bijrol, omdat de kapitaalkostenvoet van 8,41% die uit de rubriek rolt voor een cyclische
-  reder aan de lage kant aanvoelt en marktmultiples de rendementseis bevatten die
-  beleggers werkelijk hanteren. De EPV krijgt 20% als ondergrens-anker. Dat brengt de
-  synthese op NOK 124,76 tegen een koers van NOK 159,40 — de markt betaalt 28% boven de
-  gewogen waardering en 78% boven de waarde zonder groei. Bij een cyclisch bedrijf met een
-  ROIC die over de volle rit slechts twee procentpunt boven de kapitaalkosten ligt, is een
-  veiligheidsmarge van 30% het minimum; interessant wordt het aandeel dus rond NOK 87, wat
-  vrijwel samenvalt met de waarde zonder groei. Dat is geen toeval maar de kern van de
-  these: pas onder de EPV krijgt een belegger de cyclus er gratis bij.
+- **Koopniveau:** 96,69
+
+**Synthese-toelichting.** De gewichten zijn gelijk aan versie 1.0. De kasstroomberekening geeft 145,75 kroon, een
+gemiddeld jaar zonder groei 97,08 en een waardering op zes keer een EBITDA van 1.500 miljoen 151,76. Samen is
+dat 138,12. De lage en hoge grens gebruiken het pessimistische en het optimistische scenario, met vijf en zeven
+keer de EBITDA. Bij een bedrijf dat zo schommelt hoort een veiligheidsmarge van 30%. Dan wordt het
+interessant rond 97 kroon, bijna gelijk aan de waarde zonder groei. Analisten zijn veel positiever: hun gemiddelde
+koersdoel is 212,66 kroon.
 
 ### Gevoeligheid (DCF)
 
-**FCF-groei ↔ WACC** (fair value in NOK, basis-FCF USD 385 mln; fase 2 = 80% van fase 1)
+**Groei en WACC** (NOK; startkasstroom 445; jaar 6-10 op 80% van de groei, in de basisregel 2,5%):
 
-| Groei fase 1 \ WACC | 7,0% | 7,5% | 8,0% | 8,5% | 9,0% | 9,5% |
+| Groei \ WACC | 7,5% | 8,0% | 8,75% | 9,25% | 9,75% | 10,25% |
 |---|---|---|---|---|---|---|
-| 0,0% | 105,4 | 97,4 | 90,3 | 84,0 | 78,5 | 73,5 |
-| 1,5% | 140,4 | 127,4 | 116,4 | 107,0 | 98,9 | 91,7 |
-| 3,0% | 169,9 | 152,9 | 138,8 | 126,8 | 116,5 | 107,6 |
-| 4,5% | 191,8 | 172,5 | 156,4 | 142,8 | 131,1 | 121,1 |
-| 6,0% | 216,1 | 194,2 | 176,0 | 160,6 | 147,4 | 136,0 |
+| 0,0% | 143,4 | 130,7 | 115,1 | 106,5 | 99,0 | 92,4 |
+| 1,5% | 161,6 | 147,1 | 129,4 | 119,6 | 111,1 | 103,6 |
+| 3,0% | 182,5 | 166,0 | **145,7** | 134,6 | 124,9 | 116,4 |
+| 4,5% | 204,4 | 185,7 | 162,8 | 150,3 | 139,4 | 129,8 |
+| 6,0% | 229,4 | 208,2 | 182,4 | 168,2 | 155,8 | 145,0 |
 
-**De tweede gevoeligheid is belangrijker dan de eerste.** Omdat de waardering staat of valt
-met twee genormaliseerde grootheden — de mid-cyclus EBITDA en de vervangingsinvestering —
-staat hieronder wat andere aannames opleveren (fair value in NOK, basisscenario, WACC 8,41%):
+**EBITDA en investeringen** (NOK; WACC 8,75%). Deze tabel is belangrijker dan de vorige:
 
-| Capex \ genorm. adj. EBITDA | 1.250 | 1.350 | 1.450 | 1.550 | 1.650 |
-|---|---|---|---|---|---|
-| 450 | 90,5 | 129,2 | **168,0** | 206,8 | 245,5 |
-| 500 | 71,1 | 109,9 | **148,6** | 187,4 | 226,2 |
-| 550 | 51,7 | 90,5 | **129,2** | 168,0 | 206,8 |
-| 600 | 32,3 | 71,1 | **109,9** | 148,6 | 187,4 |
-| 650 | 13,0 | 51,7 | **90,5** | 129,2 | 168,0 |
+| Investeringen \ EBITDA | 1.300 | 1.400 | 1.500 | 1.600 | 1.700 | 1.800 |
+|---|---|---|---|---|---|---|
+| 460 | 90,3 | 127,3 | 164,2 | 201,2 | 238,1 | 275,0 |
+| 510 | 71,9 | 108,8 | **145,7** | 182,7 | 219,6 | 256,6 |
+| 560 | 53,4 | 90,3 | 127,3 | 164,2 | 201,2 | 238,1 |
 
-De koers van NOK 159,40 wordt gerechtvaardigd bij een combinatie van ongeveer USD 1.500 mln
-mid-cyclus EBITDA en USD 500 mln investeringen, of USD 1.450 mln EBITDA en USD 460 mln
-investeringen. Dat zijn geen onvoorstelbare getallen — ze zijn optimistischer dan mijn
-basis, maar liggen binnen het bereik van wat een belegger redelijkerwijs kan aannemen.
+| Variant op het basisscenario | Fair value (NOK) |
+|---|---|
+| Hoofdvariant | 145,75 |
+| Startkasstroom van versie 1.0 (385) | 123,59 |
+| Verkoop van twee oude schepen meegerekend (ongeveer 100 miljoen dollar) | 148,01 |
+| Waarde van de koopopties op gehuurde schepen meegerekend (ongeveer 500 miljoen dollar volgens het bedrijf) | 157,05 |
+| Rente van 3,10% in plaats van 5,02% | 198,39 |
+
+De verkoop en de koopopties zijn niet in de hoofdvariant verwerkt. De opties zijn alleen iets waard zolang schepen zo
+duur blijven als nu. **Elk van deze twee varianten zou het oordeel wel van PASS naar HOLD brengen.** Een EBITDA van 1.600
+in plaats van 1.500 ook.
 
 ---
 
@@ -1508,7 +1346,8 @@ basis, maar liggen binnen het bereik van wat een belegger redelijkerwijs kan aan
 | 2023 | Wallenius Wilhelmsen Annual Report 2023 + Factsheet Q2 2026 (geherformuleerd) | https://www.walleniuswilhelmsen.com/storage/images/WWAnnualReport2023.pdf | HOOG |
 | 2024 | Wallenius Wilhelmsen Annual Report 2024 + Factsheet Q4 2024 (xlsx) | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/WAWI_2024-Annual-report.pdf | HOOG |
 | 2025 | Wallenius Wilhelmsen Annual Report 2025 + Factsheet Q4 2025 (xlsx) | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/2025-Annual-report-document.pdf | HOOG |
-| 2026 (H1/TTM) | Wallenius Wilhelmsen Quarterly Report Q2 2026 + Factsheet Q2 2026 (xlsx) | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/Wallenius-Wilhelmsen-Quarterly-report-Q2-2026.pdf | HOOG |
+| 2026 (9M/TTM) | Wallenius Wilhelmsen Quarterly Report Q3 2026 + Factsheet Q3 2026 (xlsx) | https://www.walleniuswilhelmsen.com/storage/downloads/Wallenius-Wilhelmsen-Quarterly-report-Q3-2026.pdf | HOOG |
+| 2026 (H1) | Wallenius Wilhelmsen Quarterly Report Q2 2026 + Factsheet Q2 2026 (xlsx) | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/Wallenius-Wilhelmsen-Quarterly-report-Q2-2026.pdf | HOOG |
 
 **Alle elf jaren zijn HOOG.** Er is geen enkel jaar op een aggregator gebaseerd.
 
@@ -1531,6 +1370,11 @@ basis, maar liggen binnen het bereik van wat een belegger redelijkerwijs kan aan
 
 | Datum | Omschrijving | URL |
 |---|---|---|
+| 2026-12-15 | Drie nieuwe schepen gekocht, drie gehuurd, twee oude verkocht | https://www.hellenicshippingnews.com/wallenius-wilhelmsen-secures-future-capacity-through-strategic-fleet-transactions/ |
+| 2026-11-04 | Kwartaalrapport Q3 2026 | https://www.walleniuswilhelmsen.com/storage/downloads/Wallenius-Wilhelmsen-Quarterly-report-Q3-2026.pdf |
+| 2026-11-04 | Presentatie Q3 2026 | https://www.walleniuswilhelmsen.com/storage/downloads/WAWI-Q3-26-Presentation-Final.pdf |
+| 2026-11-04 | Factsheet Q3 2026 (xlsx) | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/Wallenius-Wilhelmsen-Factsheet-Q3-2026.xlsx |
+| 2026-11-04 | Transcript telefonische toelichting Q3 2026 | https://stockanalysis.com/quote/osl/WAWI/transcripts/485280-q3-2026/ |
 | 2026-08-11 | Kwartaalrapport Q2 2026 | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/Wallenius-Wilhelmsen-Quarterly-report-Q2-2026.pdf |
 | 2026-08-11 | Presentatie Q2 2026 | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/WAWI-Q2-26-presentation-Final.pdf |
 | 2026-08-11 | Factsheet Q2 2026 (xlsx) | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/Wallenius-Wilhelmsen-Factsheet-Q2-2026.xlsx |
@@ -1593,12 +1437,14 @@ basis, maar liggen binnen het bereik van wat een belegger redelijkerwijs kan aan
 - **De landenrisicopremie is op nul gezet** (Noorwegen, Aaa). De blootstelling aan opkomende
   markten is via de scenario-WACC verwerkt in plaats van via een omzetgewogen opslag, omdat
   de omzet per handelsroute en niet per land wordt gerapporteerd.
-- **De koers is de slotkoers van 2026-08-20** volgens twee onafhankelijke bronnen
-  (MarketScreener en Investtech, beide NOK 159,40). StockAnalysis en Yahoo Finance gaven op
-  dat moment verouderde gecachte koersen uit mei en juli 2026 en zijn daarom niet gebruikt.
+- **De beursmelding van de scheepsaankopen op 15 december** staat op newsweb.oslobors.no en ging niet open. De
+  gegevens komen uit twee vakbladen.
+- **Aandeelhouders na de uitgifte van oktober.** Een nieuwe lijst is niet gevonden. De percentages in sectie 2 zijn
+  van vóór de uitgifte.
+- **De koers is de slotkoers van 23 december 2026**, de laatste handelsdag in Oslo vóór kerst.
 
 ### Peildatum analyse
-- 2026-08-20
+- 2026-12-27 (slotkoers 23 december 2026: NOK 171,70)
 
 ---
 
@@ -1606,6 +1452,14 @@ basis, maar liggen binnen het bereik van wat een belegger redelijkerwijs kan aan
 
 | Titel | URL | Type |
 |---|---|---|
+| Quarterly report Q3 2026 | https://www.walleniuswilhelmsen.com/storage/downloads/Wallenius-Wilhelmsen-Quarterly-report-Q3-2026.pdf | beursmelding |
+| Quarterly presentation Q3 2026 | https://www.walleniuswilhelmsen.com/storage/downloads/WAWI-Q3-26-Presentation-Final.pdf | beursmelding |
+| Factsheet Q3 2026 (xlsx) | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/Wallenius-Wilhelmsen-Factsheet-Q3-2026.xlsx | beursmelding |
+| Transcript telefonische toelichting Q3 2026 | https://stockanalysis.com/quote/osl/WAWI/transcripts/485280-q3-2026/ | aggregator |
+| Hellenic Shipping News — scheepstransacties december 2026 | https://www.hellenicshippingnews.com/wallenius-wilhelmsen-secures-future-capacity-through-strategic-fleet-transactions/ | nieuwsartikel |
+| Splash247 — zes autoschepen voor 300 miljoen dollar | https://splash247.com/wallenius-wilhelmsen-lines-up-six-car-carriers-in-300m-fleet-push/ | nieuwsartikel |
+| StockAnalysis — koers en koersdoelen WAWI (december 2026) | https://stockanalysis.com/quote/osl/WAWI/forecast/ | aggregator |
+| Damodaran — impliciete risicopremie 1-12-2026 | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm | databron |
 | Wallenius Wilhelmsen Annual report 2025 | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/2025-Annual-report-document.pdf | jaarverslag |
 | Wallenius Wilhelmsen Annual report 2024 | https://www.walleniuswilhelmsen.com/storage/images/Investor-relations/WAWI_2024-Annual-report.pdf | jaarverslag |
 | Wallenius Wilhelmsen Annual report 2023 | https://www.walleniuswilhelmsen.com/storage/images/WWAnnualReport2023.pdf | jaarverslag |
@@ -1651,32 +1505,23 @@ basis, maar liggen binnen het bereik van wat een belegger redelijkerwijs kan aan
 | Datum | Versie | Wijziging |
 |---|---|---|
 | 2026-08-20 | 1.0 | Eerste publicatie |
+| 2026-12-27 | 2.0 | Koers NOK 171,70 (was 159,40), dollar 9,9413 kroon (was 9,3280). Derde kwartaal, aandelenuitgifte, nieuwe schepen en contracten toegevoegd. Rente 5,02%, risicopremie 4,62%, beta 0,93, WACC 8,75% (was 8,41%). Startkasstroom 445 (was 385): EBITDA 1.500 (was 1.450), huur 490 (was 460), investeringen 510 (was 550). Eindwaarde teruggerekend over 10 in plaats van 9,5 jaar. Startkasstroom per scenario in het invoerblok gezet; tegenspraak over de sterke moat-categorie hersteld. Basis 145,75 (was 129,25), kansgewogen 140,41 (was 135,27), optimistisch 295,30 (was 303,12). Scorekaart 25 (was 23). Leesblokken, pre-mortem en meetpunten toegevoegd. Oordeel blijft PASS, op de grens met HOLD |
 
 ---
 
 ## Opmerkingen voor Claude Code
 
-1. **Leasebehandeling wijkt bewust af van de standaardformule.** De nettoschuld in de
-   DCF-invoeren (USD 906,3 mln) is *exclusief* leaseverplichtingen en *inclusief* de
-   EUKOR-putoptie; de basis-FCF van USD 385 mln is navenant *ná* leasebetalingen van
-   USD 460 mln. Wie de leaseverplichting van USD 1.490 mln alsnog bij de nettoschuld optelt
-   zonder de FCF terug te corrigeren, telt dubbel en krijgt een fair value die circa 40%
-   te laag uitkomt. De balanstabel in sectie 3 rapporteert de nettoschuld wél inclusief
-   lease (USD 2.011 mln), zoals het bedrijf zelf doet — dat verschil is opzettelijk en
-   staat op beide plaatsen toegelicht.
-2. **Het eindoordeel ligt op de grens.** Totaal 23/45 tegen een HOLD-drempel van 24, en de
-   Fair Value DCF-score van 1 komt bij een neerwaarts verschil van 18,9% tegen een drempel
-   van 15%. Bij een genormaliseerde capex van USD 500 mln of een genormaliseerde risicovrije
-   rente van 3,10% kantelt het oordeel naar HOLD. Dit staat expliciet in de
-   scorekaart-samenvatting.
-3. **Valuta:** alles in het DCF-blok is in USD; de fair values in de tabellen zijn in NOK
-   tegen 9,3280. Controleer bij het narekenen dat `dcf_calculator.py` de USD-uitkomst
-   teruggeeft en dat de omrekening naar NOK apart gebeurt.
-4. **Nieuwe betrouwbare bron voor de bronnenlijst in METHODE.md:** de kwartaal-factsheets in
-   xlsx van Wallenius Wilhelmsen bevatten zes jaar kwartaaldata met volledige kasstroom,
-   segment-P&L, vlootlijst per schip en ESG-data. Ze zijn niet via fetch leesbaar (binair)
-   en horen meteen op de haallijst. Datzelfde geldt waarschijnlijk voor andere Noorse
-   uitgevers die factsheets publiceren.
-5. **Structureel onbetrouwbaar gebleken voor koersen op de peildatum:** stockanalysis.com en
-   finance.yahoo.com leverden bij WAWI gecachte koersen van weken tot maanden oud.
-   MarketScreener en Investtech gaven de juiste slotkoers en bevestigden elkaar.
+1. **Het oordeel ligt op de grens.** Totaal 25, maar Fair Value DCF is 1 en dat geeft PASS. De waarde ligt 15,1% onder de koers, de grens is 15%. Bij een koers van NOK 171,47 of lager wordt het 27 en HOLD. Ook de dollarkoers kan het laten kantelen. Reken dus met precies 9,9413 en 171,70.
+2. **Elk scenario heeft een eigen startkasstroom** (255, 445 en 665). `dcf_calculator.py` moet per scenario met die waarde rekenen. In versie 1.0 stonden de 260 en 645 alleen in de tekst.
+3. **Huur zit in de kasstroom, niet in de schuld.** De nettoschuld in het model is 824,15. De tabel in sectie 3 toont 2.119, met huur en zonder de EUKOR-verplichting. Dat verschil is bewust.
+4. **P/B is 1,99 met de aandelenuitgifte van oktober en 2,08 op de balans van 30 september.** In het tweede geval zou de score voor Graham lager zijn. Het oordeel verandert daardoor niet, want dat hangt aan de DCF-score.
+5. **De verkoopregels op StockScreen veranderen.** Kansgewogen gaat van 135,27 naar 140,41 en optimistisch van 303,12 naar 295,30. De koers van 171,70 ligt boven de kansgewogen waarde.
+6. **Rekenwijze eindwaarde:** nu over 10 jaar, gelijk aan `dcf_calculator.py`. Met die rekenwijze was de waarde in augustus 126,03 geweest in plaats van 129,25.
+7. **De factsheet in xlsx was dit keer zelf te downloaden.** De link staat in sectie 13.
+8. **Volgende update:** jaarcijfers op 9 februari 2027. Let op de verwachting voor 2027, de contracten, de EUKOR-verplichting en het aantal bestelde schepen.
+
+---
+
+## Leesbewijs (stap 0)
+- Kop STAP 0.5 uit METHODE.md, letterlijk: "STAP 0.5 — VERPLICHTE BRONNEN-INVENTARIS (VÓÓR JE ÉÉN WOORD VAN HET RAPPORT SCHRIJFT)"
+- Aantal genummerde secties volgens TEMPLATE.md: 15

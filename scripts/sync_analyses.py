@@ -39,11 +39,8 @@ REPO = Path(__file__).resolve().parent.parent
 EXCLUDE_NAMEN = {"TEMPLATE.md", "METHODE.md", "README.md"}
 EXCLUDE_PREFIX = ("TRANSPARANTIE_", "_")
 
-# Een document dat zegt dat het niet voor de website is, blijft van de
-# openbare pagina af. Gezocht in het begin van het bestand. Gezien op 9 dec 2026:
-#   SOF.md  "Dit is geen pipeline-analyse: geen website"
-#   BOAT.md "Opgesteld volgens METHODE.md (stage 1), niet bedoeld voor de website."
-NIET_VOOR_SITE = ("geen pipeline-analyse", "niet bedoeld voor de website")
+# "Niet bedoeld voor de website" in een document sluit deze site NIET uit: Janco wil
+# al het eigen onderzoek hier zien (27 december 2026).
 
 # (submap in research/, doelmap in de repo, omschrijving)
 SETS = [
@@ -53,13 +50,8 @@ SETS = [
 
 
 def is_document(pad: Path) -> bool:
-    if (pad.suffix != ".md" or pad.name in EXCLUDE_NAMEN
-            or pad.name.startswith(EXCLUDE_PREFIX)):
-        return False
-    with open(pad, encoding="utf-8", errors="replace") as f:
-        begin = f.read(2000)
-    begin = begin.lower()
-    return not any(zin in begin for zin in NIET_VOOR_SITE)
+    return not (pad.suffix != ".md" or pad.name in EXCLUDE_NAMEN
+                or pad.name.startswith(EXCLUDE_PREFIX))
 
 
 def gewijzigd(bron: Path, doel: Path) -> bool:

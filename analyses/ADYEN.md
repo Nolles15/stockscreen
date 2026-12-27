@@ -2,6 +2,32 @@
 
 ## Bronnen-inventaris (Stap 0.5)
 
+Versie 2.0 (27 december 2026) voegt de cijfers over het derde kwartaal van 2026 toe, de lagere
+margeverwachting en de wisselingen in de leiding. De jaarcijfers 2015 t/m juni 2026 zijn niet
+veranderd. Adyen geeft in een kwartaalbericht alleen omzet, volume en personeel, geen winst of balans.
+De laatste volledige cijfers zijn dus van 30 juni 2026. Nieuwe bronnen:
+
+```
+Derde kwartaal 2026 (omzet, volume, FTE, vooruitzicht) — HOOG
+  Bron: Q3 2026 Business Update (28-10-2026), webpagina en PDF
+  URL:  https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0
+        https://media.ffycdn.net/eu/adyen/dfb86zC9WHUzrC5zRj2Y.pdf
+  Winst, balans en kasstroom Q3: GEEN BRON BESCHIKBAAR (Adyen publiceert die niet per kwartaal)
+
+Leiding — HOOG (persberichten Adyen)
+  URL:  https://www.adyen.com/press-and-media/4fgxvm
+        https://www.adyen.com/press-and-media/niclas-neglen-to-join-adyen-as-new-chief-financial-officer
+
+Koers 846,40 (slot 24-12-2026) en verwachtingen van analisten — AGGREGATOR
+  URL:  https://www.marketscreener.com/quote/stock/ADYEN-N-V-44211922/finances/ ; Yahoo Finance geeft dezelfde koers
+
+Nederlandse tienjaarsrente 3,38% (24-12-2026): https://tradingeconomics.com/netherlands/government-bond-yield
+Risicopremie Damodaran 4,62% (1-12-2026): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm
+Beta 1,87 (december 2026): https://stockanalysis.com/quote/ams/ADYEN/statistics/
+```
+
+**Hieronder staat de inventaris van versie 1.0 (13 augustus 2026), ongewijzigd.**
+
 *Opgesteld vóór het invullen van één numeriek veld, conform METHODE.md Stap 0.5.*
 
 **Werkwijze en een structurele blokkade.** Adyen host al zijn jaarverslagen en
@@ -186,11 +212,11 @@ halen. Zie sectie 13 voor de volledige lijst.
 - **Sector (GICS-achtig):** Financieel
 - **Industrie:** Betaaltechnologie / merchant acquiring (licensed credit institution)
 - **Land:** Nederland
-- **Peildatum analyse:** 2026-08-13
-- **Koers op peildatum:** 972,10
+- **Peildatum analyse:** 2026-12-27
+- **Koers op peildatum:** 846,40
 - **Valuta:** EUR
-- **Marktkapitalisatie:** EUR 30,7 mld
-- **Marktkap in mln (lokale valuta):** 30686
+- **Marktkapitalisatie:** EUR 26,7 mld
+- **Marktkap in mln (lokale valuta):** 26718
 - **Free float pct:** — (niet verifieerbaar; zie sectie 13)
 - **Indexlidmaatschap:** AEX (gewicht 3,13% per 31-3-2026)
 - **Domein:** adyen.com
@@ -199,40 +225,31 @@ halen. Zie sectie 13 voor de volledige lijst.
 
 ## 1. Executive summary
 
-- **Kernthese**: Adyen bouwt en exploiteert één zelfgeschreven betaalplatform waarop
-grote internationale bedrijven hun betalingen online, in de winkel en in apps afhandelen.
-Waar concurrenten hun aanbod door overnames aan elkaar hebben geknoopt, draait alles bij
-Adyen op dezelfde codebase en op eigen bankvergunningen. Dat levert een kostenvoordeel op
-dat zichtbaar is in de cijfers: over 2025 bleef 53% van de netto-omzet als EBITDA over,
-tegenover 2,6% bij Worldline en 13,1% bij Nexi. De omzet groeide tussen 2018 en 2025 met
-gemiddeld 31,4% per jaar en in de eerste helft van 2026 met 21% op constante-valutabasis.
-De groei komt vrijwel volledig uit bestaande klanten die een steeds groter deel van hun
-betaalvolume verleggen: het aandeel van Adyen bij een klant loopt van onder 20% in de
-eerste jaren naar boven 40% na tien jaar. Het bedrijf heeft geen rentedragende schuld en
-bijna EUR 4,9 mld eigen kas. Daar staat tegenover dat Stripe met een verwerkt volume van
-USD 1,9 biljoen inmiddels ruim groter is dan Adyen en dat de tarieven per transactie al
-zes jaar dalen, van 21,9 naar 16,2 basispunten.
-
-- **Oordeel**: **HOLD**
-- **Fair value basis** (basisscenario, EUR): 1.062,04
-- **Fair value kansgewogen**: 1.008,64
-- **EPV per aandeel** (Earnings Power Value, zonder groeipremie): 444,65
-- **Upside pct**: 9,3
-- **Fair value scenarios**:
+- **Kernthese:** Adyen verwerkt betalingen voor grote bedrijven als Uber, Spotify en H&M, online en in de winkel. Alles draait op één zelfgebouwd systeem en op eigen bankvergunningen. Daardoor kost een extra betaling bijna niets en houdt Adyen ruim de helft van de omzet over, vóór rente, belasting en afschrijving. De omzet groeide in het derde kwartaal met 23%. Toch daalde de koers in oktober op één dag met meer dan 11%. Adyen verlaagde toen de winstmarge voor 2026 van ongeveer 52% naar 50%. Het schrapte ook het doel van meer dan 55% in 2028, dat het vijf weken eerder nog had bevestigd. Het geld gaat naar extra personeel en eigen datacenters. Op 31 december vertrekt bovendien oprichter Pieter van der Does. Het bedrijf groeit dus nog hard, maar beleggers moeten opnieuw leren hoeveel het gaat verdienen.
+- **Oordeel:** **HOLD**
+- **Fair value basis** (basisscenario, EUR): 1.007,85
+- **Fair value kansgewogen** (EUR): 974,47
+- **EPV per aandeel** (EUR): 432,60
+- **Upside pct:** 19,1
 
 | Scenario | Fair value | Upside % | FCF groei % | WACC % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | 590,70 | −39,2 | 7,69 | 12,28 | 30 |
-| Basis | 1.062,04 | +9,3 | 17,75 | 11,28 | 45 |
-| Optimistisch | 1.414,04 | +45,5 | 20,83 | 10,53 | 25 |
+| Pessimistisch | 601,37 | −28,9 | 10,0 | 12,95 | 30 |
+| Basis | 1.007,85 | +19,1 | 18,9 | 11,95 | 45 |
+| Optimistisch | 1.362,09 | +60,9 | 22,9 | 11,20 | 25 |
 
-- **Reverse-DCF impliciete groei pct**: 15,97
-- **Grootste kans**: De verschuiving van betaalverwerker naar volledige financiële
-infrastructuur — banking, issuing, capital, billing en loyalty — verbreedt de omzet per
-klant en verlengt de groeiperiode ver voorbij het huidige tarievenpad.
-- **Grootste risico**: Stripe verwerkt inmiddels meer volume dan Adyen en drukt samen met
-de tariefstaffels de take rate; blijft die daling doorgaan zonder compensatie uit
-financiële producten, dan verdampt de helft van de waarde in dit model.
+- **Reverse-DCF impliciete groei pct:** 14,6 (jaar 1-5; 8,8 in jaar 6-10; daarna 2,5)
+
+- **Wat de koers al weet:** Van de 846,40 euro betaal je 433 voor het bedrijf zoals het nu is, met zijn spaargeld. De andere 414 betaal je voor groei, 49% van de koers. Wie nu koopt en 12% rendement per jaar wil, rekent erop dat Adyen in 2036 ongeveer 3,0 miljard euro vrije kasstroom heeft. In 2026 is dat naar schatting 1,0 miljard. De kasstroom moet dus in tien jaar verdrievoudigen. Tussen 2018 en 2025 werd hij zes keer zo groot.
+- **Waar wij afwijken:** Iedereen heeft gezien dat de marge omlaag ging en de oprichter vertrekt. De koers doet alsof de marge niet meer terugkomt en de groei snel afneemt. Wij denken dat de marge langzaam weer stijgt, naar 53,5% in 2031, omdat de kosten per betaling zo laag zijn. Dat is minder dan het oude plan van 55% in 2028. Blijft de marge altijd 50%, dan is het aandeel nog 936 euro waard. Ook dan is de koers te laag. De afwijking gaat dus vooral over de groei: wij rekenen op 20% in 2027 en daarna elk jaar iets minder.
+- **De knop:** De omzetgroei. Elk procentpunt minder kasstroomgroei per jaar in de eerste vijf jaar kost ongeveer 43 euro per aandeel. Groeit de omzet elk jaar 2 procentpunt minder, dan is de waarde 903 euro. De marge telt minder zwaar mee. Zie sectie 9.
+- **Scenario's in gewone woorden:** De koers ligt tussen het pessimistische scenario en het basisscenario, dichter bij het basisscenario.
+  - Pessimistisch: Stripe wint de grote klanten en Adyen moet zijn tarieven verlagen. De groei zakt in vijf jaar naar 7% en de marge blijft onder 50%.
+  - Basis: bestaande klanten blijven meer betalingen bij Adyen onderbrengen. De groei gaat van 20% langzaam naar 7% over tien jaar.
+  - Optimistisch: winkels en softwareplatforms blijven hard groeien, en de investeringen van nu leveren in 2028 al hogere marges op.
+- **Grootste kans:** betalingen in winkels en via softwareplatforms, die in het derde kwartaal met 29% en 46% groeiden.
+- **Grootste risico:** de marge bleek minder zeker dan het bedrijf zei. Gebeurt dat ook met de groei, dan komt de koers dicht bij het pessimistische scenario van 601 euro.
+- **Wat is er veranderd sinds versie 1.0 (13 augustus 2026):** De koers daalde van 972,10 naar 846,40, dus met 13%. De waarde daalde van 1.062,04 naar 1.007,85, met 5%. Dat komt door een hogere rente, een hogere risicopremie en de lagere marge. Ook is een vergeten post hersteld: 384 miljoen euro die nog voor de twee overnames betaald moest worden, 12 euro per aandeel. De score voor de leiding ging van 4 naar 3. Door de lagere koers stegen drie andere scores. Het totaal is nu 30 (was 29) en het oordeel blijft HOLD. Dit oordeel is stevig: pas onder ongeveer 24 of boven 32 punten zou het veranderen.
 
 ---
 
@@ -280,7 +297,9 @@ sturen en een aanwervingsgolf van 551 mensen in één halfjaar. Op de beleggersd
 8 november 2023 verlaagde Adyen zijn groeidoelstelling en temperde het de aanwervingen;
 op 11 november 2025 verhoogde het de margedoelstelling naar boven 55% in 2028. In 2026
 deed Adyen zijn eerste twee overnames ooit: Talon.One voor EUR 750 mln en Orb voor
-USD 335 mln, beide afgerond op 1 juli 2026.
+USD 335 mln, beide afgerond op 1 juli 2026. Op 28 oktober 2026 volgde een tweede moeilijke dag. Adyen
+verlaagde de margeverwachting voor 2026 naar 50% en trok het doel van meer dan 55% in 2028 in. Het aandeel
+verloor ruim 11%. Eind december 2026 stapt Van der Does op als co-CEO. Hij blijft adviseur.
 
 - **Bedrijfsmodel**: Adyen rekent per transactie een vaste processing fee plus een
 percentage van het bedrag, en filtert de doorbelaste scheme- en interchangekosten eruit.
@@ -316,7 +335,7 @@ grote klant vertekende in 2025 wel de volumegroei.
 - **Oprichtingsjaar**: 2006
 - **IPO-datum**: 2018-06-13
 - **IPO-koers** (EUR): 240,00
-- **Personeel** (FTE): 5.020 per 30-6-2026 (4.771 per 31-12-2025)
+- **Personeel** (FTE): 5.596 per 30-9-2026, met de twee overnames; 5.020 per 30-6-2026 (4.771 per 31-12-2025)
 - **Landen actief**: 30 kantoren in 23 landen (per augustus 2026); 29 kantoren in 21
   landen per ultimo 2025
 - **Klantconcentratie**: circa 300 klanten leveren ongeveer 60% van de omzetgroei; het
@@ -353,6 +372,10 @@ Netto-omzet per commerciële pijler, H1 2026.
 | Unified Commerce | 32,1 | Retailers, horeca en food & beverage die winkel en webshop op één systeem afhandelen. EUR 417,7 mln (+25%); 486 klanten verwerken op schaal via beide kanalen. |
 | Platforms | 12,7 | Softwarebedrijven die betalingen en financiële producten in hun eigen aanbod inbouwen. EUR 165,5 mln (+37%), de snelste groeier; 293.000 actieve eindklanten, +51% j-o-j. |
 
+Derde kwartaal van 2026: Digital EUR 387,4 mln (+16%), Unified Commerce EUR 250,5 mln (+29%) en Platforms
+EUR 100,2 mln (+46%). De twee kleinere onderdelen leveren nu bijna de helft van de omzet en groeien veel
+harder dan het oudste onderdeel. Dat maakt Adyen minder afhankelijk van een paar grote internetbedrijven.
+
 ### Aandeelhouders (top 5)
 Laatste geverifieerde meldingen uit het AFM-register substantiële deelnemingen; de
 percentages dateren van de meldingsdatum en zijn geen actuele stand.
@@ -361,7 +384,7 @@ percentages dateren van de meldingsdatum en zijn geen actuele stand.
 |---|---|---|
 | Temasek Holdings (Ossa, Bayfront, Havelock, Aranda) | 6,73 (melding 5-6-2025) | Institutioneel (staatsfonds) |
 | BlackRock, Inc. | 4,98 stemrecht (melding 13-9-2021) | Institutioneel |
-| Pieter van der Does (medeoprichter, co-CEO) | 2,93 | Oprichter |
+| Pieter van der Does (medeoprichter, co-CEO tot 31-12-2026) | 2,93 | Oprichter |
 | Norges Bank Investment Management | 2,95 | Institutioneel |
 | Partners in Equity III B.V. | 2,67 (melding 18-11-2020) | Institutioneel |
 
@@ -403,6 +426,11 @@ betekenisloos omdat hij meebeweegt met kosten die volledig worden doorgegeven.
 Halfjaarcijfers ter controle: H1 2026 netto-omzet EUR 1.302,9 mln (+19% gerapporteerd,
 +21% constante valuta), EBITDA EUR 641,5 mln (+18%), marge 49%, nettowinst EUR 544,1 mln
 (+13%), EPS basic EUR 17,24.
+
+Derde kwartaal 2026 (alleen omzet en volume bekend): netto-omzet EUR 738,1 mln, 23% meer dan een jaar eerder.
+Zonder wisselkoersen was dat 22%, en zonder de twee overnames ongeveer 20%. Het volume steeg met 30% naar EUR 451,1
+mrd. Over negen maanden is de omzet EUR 2.041,0 mln. Voor heel 2026 houdt Adyen vast aan 21 tot 23% groei. De
+EBITDA-marge komt uit op 50% in plaats van ongeveer 52%.
 
 - **Toelichting resultaten**: De omzet is tussen 2015 en 2025 met gemiddeld 37,4% per jaar
 gegroeid en tussen 2018 en 2025 met 31,4% — een reeks van tien jaar zonder één krimpjaar,
@@ -561,18 +589,18 @@ gemiddeld over begin- en eindstand. NOPAT = EBIT × (1 − 23,5%).
 
 | Jaar | ROE % | ROIC % | ROA % | WACC % (schatting) | Spread (pp) | Oordeel |
 |---|---|---|---|---|---|---|
-| 2019 | 28,1 | 88,5 | 9,1 | 11,3 | +77,2 | Extreme waardecreatie |
-| 2020 | 25,0 | 98,7 | 7,7 | 11,3 | +87,4 | Extreme waardecreatie |
-| 2021 | 31,0 | 144,6 | 9,5 | 11,3 | +133,3 | Extreme waardecreatie |
-| 2022 | 26,7 | 121,6 | 8,4 | 11,3 | +110,3 | Extreme waardecreatie |
-| 2023 | 25,0 | 95,7 | 8,1 | 11,3 | +84,4 | Extreme waardecreatie |
-| 2024 | 25,0 | 129,6 | 8,8 | 11,3 | +118,3 | Extreme waardecreatie |
-| 2025 | 22,3 | 158,5 | 9,0 | 11,3 | +147,2 | Extreme waardecreatie |
-| TTM | 20,1 | 92,5 | 8,3 | 11,3 | +81,2 | Extreme waardecreatie |
+| 2019 | 28,1 | 88,5 | 9,1 | 12,0 | +76,5 | Extreme waardecreatie |
+| 2020 | 25,0 | 98,7 | 7,7 | 12,0 | +86,7 | Extreme waardecreatie |
+| 2021 | 31,0 | 144,6 | 9,5 | 12,0 | +132,6 | Extreme waardecreatie |
+| 2022 | 26,7 | 121,6 | 8,4 | 12,0 | +109,6 | Extreme waardecreatie |
+| 2023 | 25,0 | 95,7 | 8,1 | 12,0 | +83,7 | Extreme waardecreatie |
+| 2024 | 25,0 | 129,6 | 8,8 | 12,0 | +117,6 | Extreme waardecreatie |
+| 2025 | 22,3 | 158,5 | 9,0 | 12,0 | +146,5 | Extreme waardecreatie |
+| TTM | 20,1 | 92,5 | 8,3 | 12,0 | +80,5 | Extreme waardecreatie |
 
 - **Toelichting rendement**: Adyen verdient structureel acht tot veertien keer zijn
 kapitaalkosten op het kapitaal dat werkelijk in de operatie zit, en dat is geen
-eenmalig verschijnsel: de spread is in geen enkel jaar sinds de beursgang onder de 77
+eenmalig verschijnsel: de spread is in geen enkel jaar sinds de beursgang onder de 76
 procentpunten gezakt, ook niet in het slechte jaar 2023. De verklaring is dat het bedrijf
 nauwelijks kapitaal nodig heeft — de vaste activa bedragen EUR 652 mln en het werkkapitaal
 EUR 34 mln, tegenover EUR 2,6 mrd omzet. Het rendement op eigen vermogen daalt wél
@@ -580,32 +608,28 @@ gestaag, van 31,0% in 2021 naar 20,1% nu, maar dat is een boekhoudkundig effect:
 winst wordt volledig ingehouden en stapelt zich op als kas die nauwelijks meer dan de
 risicovrije rente opbrengt. Precies dat is het zwakke punt in de kapitaalallocatie.
 
-### Waarderingsratio's (peildatum 13-8-2026, koers EUR 972,10)
+### Waarderingsratio's (peildatum 27-12-2026, koers EUR 846,40)
 
 | Maatstaf | Huidig | Toelichting |
 |---|---|---|
-| P/E (TTM, verwaterd) | 27,3 | EPS TTM EUR 35,58 |
-| Forward P/E | 24,5 | StockAnalysis, 11-8-2026 |
-| P/FCF (Adyen-definitie) | 26,8 | FCF TTM EUR 1.145,8 mln |
-| P/FCF (na kasbelasting, DCF-basis) | 31,2 | Basis-FCFF EUR 984,8 mln |
-| FCF-rendement | 3,21% | op basis-FCFF |
-| EV/EBITDA | 19,2 | EV EUR 25.787,7 mln (marktkap minus eigen nettokas) |
-| EV/omzet | 10,0 | |
-| P/B | 5,19 | boekwaarde EUR 187,18 per aandeel |
+| P/E (TTM, verwaterd) | 23,8 | EPS TTM EUR 35,58 |
+| P/E 2026 en 2028 (analisten) | 22,5 en 15,5 | winst per aandeel 37,60 en 54,52 (MarketScreener) |
+| P/FCF (Adyen-definitie) | 23,3 | FCF TTM EUR 1.145,8 mln |
+| P/FCF (na kasbelasting, DCF-basis) | 26,7 | Basis-FCFF 2026 EUR 999 mln |
+| FCF-rendement | 3,74% | op basis-FCFF |
+| EV/EBITDA | 16,5 | EV EUR 22.204 mln (marktkap minus eigen kas, na de overnames) |
+| EV/omzet | 8,6 | |
+| P/B | 4,52 | boekwaarde EUR 187,18 per aandeel |
 | Dividendrendement | 0,00% | Adyen keert geen dividend uit |
-| PEG | 1,37 | P/E gedeeld door 20% verwachte groei (Investor Day-doelstelling) |
-| Graham number | 387,10 | EUR 387,10 tegenover een koers van EUR 972,10 |
+| PEG | 1,17 | P/E gedeeld door 20,4% winstgroei per jaar (analisten, 2026-2028) |
+| Graham number | 387,10 | tegenover een koers van EUR 846,40 |
 
-- **Toelichting waardering**: Adyen noteert op 19,2 keer EBITDA en 27,3 keer de winst,
-tegenover een sector waarin PayPal op 7,8 keer EBITDA staat, Fiserv op 6,9 en Worldline op
-6,7. Die vergelijking is misleidend: die drie groeien niet of krimpen, terwijl Adyen 21%
-groeit met een marge van 52%. De relevante peers zijn de groeiers, en daar staat Adyen
-juist goedkoop: Toast noteert op 37,3 keer EBITDA en Block op 30,6. Belangrijker dan de
-peervergelijking is de eigen historie: het aandeel staat 39% onder de top van twaalf
-maanden geleden (52-weeksbereik EUR 772,40 tot EUR 1.600,80) terwijl de winst per aandeel
-in diezelfde periode is gestegen. Let bij externe bronnen op de enterprise value —
-gangbare databronnen trekken de volledige kaspositie van EUR 12,4 mrd af en komen op
-EUR 18,8 mrd, maar EUR 8,1 mrd daarvan is geld van klanten.
+- **Toelichting waardering**: Adyen kost 16,5 keer de EBITDA en 23,8 keer de winst. In augustus was dat 19,2 en
+27,3. Oudere betaalbedrijven zijn veel goedkoper: PayPal, Fiserv en Worldline stonden in augustus tussen 6,7
+en 7,8 keer de EBITDA. Die groeien nauwelijks of krimpen. Jongere groeiers als Toast en Block stonden toen
+boven 30 keer. Adyen zit daar tussenin. De koers ligt 43% onder de hoogste stand van de afgelopen twaalf maanden
+(1.485) en 10% boven de laagste (772,40). Let op bij andere websites: die trekken vaak alle kas van de
+beurswaarde af, ook de miljarden die van klanten zijn. Adyen lijkt daar goedkoper dan het is.
 
 ### Sector-specifieke KPI's (technologie/betalingen)
 
@@ -620,6 +644,10 @@ EUR 18,8 mrd, maar EUR 8,1 mrd daarvan is geld van klanten.
 | FTE (ultimo) | 1.182 | 1.747 | 2.180 | 3.332 | 4.196 | 4.345 | 4.771 | 5.020 |
 | Netto-omzet per FTE (EUR '000) | 420 | 392 | 459 | 399 | 388 | 459 | 496 | 513 |
 | Rule of 40 (omzetgroei % + EBITDA-marge %) | 98,6 | 96,6 | 109,3 | 87,6 | 67,9 | 72,5 | 71,1 | 70,2 |
+
+**Derde kwartaal 2026:** volume EUR 451,1 mrd, netto-omzet EUR 738,1 mln, dus ongeveer 16,4 basispunten per
+verwerkte euro (eigen berekening). Dat is iets meer dan de 16,2 van het eerste halfjaar, mede door de twee
+overnames. Personeel: 5.596 FTE.
 
 - **Toelichting sector-KPI's**: Twee reeksen vertellen samen het hele verhaal. Het volume
 groeit onverstoord door — van EUR 240 mrd in 2019 naar EUR 1.394 mrd in 2025 — terwijl de
@@ -636,9 +664,8 @@ comfortabel boven de drempel, al is de piek van 109 uit 2021 ver weg.
 ### Dividendanalyse
 
 Adyen keert **geen dividend** uit en heeft dat sinds de beursgang in 2018 nooit gedaan. Er
-is ook nooit een aandeleninkoopprogramma geweest. Het jaarverslag 2025 formuleert het
-beleid expliciet: *"The current dividend policy is not to pay dividends, as retained
-earnings are used to support and finance the growth strategy of the Company."* De
+is ook nooit een aandeleninkoopprogramma geweest. Volgens het jaarverslag 2025 houdt
+Adyen de winst in om de groei te betalen. De
 uitkeerbare reserves bedroegen ultimo 2025 EUR 4.171,8 mln, dus de beperking is een keuze,
 geen noodzaak.
 
@@ -677,11 +704,12 @@ kapitaalallocatiekeuze die met een groeiende kasberg steeds meer uitleg vraagt.
 | Efficiënte schaal | zwak | De markt is enorm — McKinsey raamt de wereldwijde betaalopbrengsten op USD 2,5 biljoen in 2024 — en biedt ruimte aan tientallen spelers. Er is geen natuurlijke bovengrens die concurrentie afremt. Integendeel: Stripe verwerkte in 2025 USD 1,9 biljoen en Checkout.com USD 300 mrd, beide met dubbelcijferige groei. |
 
 - **Kwantitatief bewijs**: Het rendement op geïnvesteerd kapitaal lag in elk jaar sinds
-2019 tussen 88,5% en 158,5%, bij kapitaalkosten van 11,3%. Een spread van meer dan 77
+2019 tussen 88,5% en 158,5%, bij kapitaalkosten van 12,0%. Een spread van meer dan 76
 procentpunten die zeven jaar aanhoudt, ook in het slechte jaar 2023, is niet met
 toeval te verklaren. De EBITDA-marge herstelde binnen twee jaar van 45,7% (2023) naar
 52,7% (2025) zonder dat er klanten weggingen, wat laat zien dat de margedaling een
-investeringskeuze was en geen prijsdruk. Het volumeverloop bleef vijf jaar op rij onder
+investeringskeuze was en geen prijsdruk. In 2026 zakt de marge weer, naar ongeveer 50%, opnieuw door
+extra uitgaven. Het volumeverloop bleef vijf jaar op rij onder
 1%. Het aandeel full-stack volume steeg van 72% (2019) naar 84% (2025).
 
 - **Duurzaamheid**: 10 jaar. De vergunningen en de overstapkosten houden zeker een
@@ -705,17 +733,15 @@ die door de keten lopen, wat de bruto-omzet raakt maar de netto-omzet in princip
 
 ## 5. Management
 
-- **CEO-naam + tenure**: Adyen kent een duaal leiderschap. **Pieter van der Does**
-(medeoprichter, 57) is bestuurder sinds juli 2007 en co-CEO; hij werd op de AGM van
-28 mei 2026 herbenoemd voor vier jaar, tot 2030. **Ingo Uytdehaage** (53) trad in juni
-2011 aan als CFO en is co-CEO sinds mei 2023.
-- **CFO-naam + tenure**: **Ethan Tandowsky**, bij Adyen sinds 2016, CFO sinds mei 2023,
-**treedt af per 31 augustus 2026** voor een functie buiten de fintechsector (aangekondigd
-27 mei 2026). **Hwa Tsao**, tot dan SVP Group Finance met een achtergrond bij ServiceNow,
-HP en Citigroup, wordt per 1 september 2026 interim-CFO. De raad van commissarissen zoekt
-via een extern bureau een definitieve opvolger.
-- **Oprichter nog betrokken?**: Ja, Pieter van der Does is co-CEO. Medeoprichter Arnout
-Schuijff trad per 1 januari 2021 af als CTO en bestuurder.
+- **CEO-naam + tenure**: **Pieter van der Does** (medeoprichter) stopt op 31 december 2026 als co-CEO, na bijna
+twintig jaar. In mei was hij nog herbenoemd tot 2030. Hij blijft adviseur. **Ingo Uytdehaage** (53)
+gaat alleen verder. Hij was CFO vanaf 2011 en is co-CEO sinds mei 2023.
+- **CFO-naam + tenure**: vacant na het vertrek van **Ethan Tandowsky** op 31 augustus 2026. **Hwa Tsao** neemt waar.
+**Niclas Neglen**, eerder CFO van Klarna, is voorgedragen per 1 februari 2027. Aandeelhouders stemmen daarover op 28 januari.
+- **Commissarissen**: Piero Overmars vertrok op 1 november 2026. **Herna Verhagen**, oud-topvrouw van PostNL, is nu
+voorzitter. Chris Vogelzang is nieuw in de raad.
+- **Oprichter nog betrokken?**: Alleen nog als adviseur en aandeelhouder. Medeoprichter Arnout Schuijff vertrok op 1
+januari 2021.
 - **Insider ownership %**: Pieter van der Does houdt circa 2,93% (922.815 aandelen).
 Individuele insiders samen circa 4,49%. In augustus 2020 verkochten Van der Does,
 Schuijff, Uytdehaage en Prins gezamenlijk 507.631 aandelen tegen EUR 1.365 — circa 15% van
@@ -758,19 +784,17 @@ werknemer is 8:1 — uitzonderlijk laag. Commissarissen krijgen EUR 125.000 (voo
 EUR 75.000, zonder variabele of aandelencomponent. Adyen mikt bewust onder de mediaan van
 zijn beloningspeergroep.
 
-- **Oordeel management**: **STERK**
-- **Toelichting**: Het beeld is overwegend gunstig, met één duidelijke kanttekening. De
-prikkels zijn zo zuiver als je ze in een beursfonds tegenkomt: geen bonus, geen opties,
-een salaris onder de mediaan, aandelen met vijf jaar houdplicht en een medeoprichter met
-bijna 3% eigen belang. In twintig jaar is het aantal aandelen met 7,2% toegenomen en is er
-nooit kapitaal opgehaald. Er zijn geen boetes, toezichtmaatregelen of rechtszaken
-gevonden, en de aankondiging van augustus 2023 laat zien dat het management slecht nieuws
-niet verstopt, ook al kostte het 39% koers op één dag. De kanttekening is de
-kapitaalallocatie: EUR 4,9 mrd die tegen ongeveer de risicovrije rente staat te wachten,
-terwijl het aandeel in 2025 op EUR 772 stond en er geen inkoop kwam. Dat is
-kapitaalallocatie op "goed", niet op "excellent". Daarbij komt dat de CFO per 31 augustus
-vertrekt en de voorzitter van de raad van commissarissen eind 2026, midden in de
-integratie van twee overnames — twee sleutelposities die tegelijk wisselen.
+- **Oordeel management**: **NEUTRAAL** (was STERK)
+- **Toelichting**: De basis is nog steeds goed. Er is geen bonus, de salarissen zijn laag voor een bedrijf van deze
+omvang en in twintig jaar zijn er nauwelijks nieuwe aandelen bijgekomen. Er zijn geen boetes gevonden. Twee
+dingen veranderden dit najaar. Het eerste is geloofwaardigheid. Op 22 september bevestigde Adyen het doel van
+meer dan 55% marge in 2028. Op 28 oktober verviel het. De investeringen kunnen verstandig zijn, maar dan had het bedrijf dat vijf weken
+eerder al moeten weten. Het tweede is de leiding zelf. Binnen vijf maanden vertrekken de oprichter, de
+financieel directeur en de voorzitter van de commissarissen. Uytdehaage kent het bedrijf goed, dus dit is geen
+crisis. Maar een oordeel "sterk" vraagt om een team dat zich als team heeft bewezen. Dat kan pas weer over een
+jaar of twee. De besteding van het geld blijft gemengd: bijna 5 miljard euro stond stil, en de eerste grote
+aankoop kostte 12,5 keer de omzet. Een plan om eigen aandelen
+te kopen na de koersval is niet gevonden.
 
 ### Insider transactions (laatste 24 maanden)
 
@@ -835,7 +859,7 @@ marktaandeel komen.
 
 | Concurrent | Omzetgroei % | EBIT-marge % | ROIC % | Nettoschuld/EBITDA | EV/EBITDA | Marktkap |
 |---|---|---|---|---|---|---|
-| **Adyen** | +18,4 (FY25); +21 cc (H1 26) | 46,3 | 92,5 | netto kas | 19,2 | EUR 30,7 mrd |
+| **Adyen (24-12-2026)** | +18,4 (FY25); +22 cc (Q3 26) | 46,3 | 92,5 | netto kas | 16,5 | EUR 26,7 mrd |
 | Stripe (privaat) | +34 (volume 2025) | — | — | — | — | USD 159 mrd (feb 2026) |
 | PayPal | +5,7 | 17,4 | 22,3 | 0,43x | 7,8 | USD 50,6 mrd |
 | Fiserv | −1,2 | 22,3 | 6,9 | 3,43x | 6,9 | USD 27,4 mrd |
@@ -847,6 +871,8 @@ marktaandeel komen.
 | Toast | +23,0 | 6,3 | n.b. | netto kas | 37,3 | USD 19,7 mrd |
 | Checkout.com (privaat) | +64 (volume 2025) | >10 (adj. EBITDA) | — | — | — | USD 12 mrd (sep 2025) |
 
+*Cijfers van de concurrenten zijn van augustus 2026 en niet bijgewerkt.*
+
 - **Positie van het bedrijf**: Adyen is geen marktleider in volume — Stripe en de
 gecombineerde Global Payments/Worldpay zijn groter — maar wel de winstgevendste speler in
 de sector en de voorkeurspartij bij grote internationale ondernemingen die één platform
@@ -856,7 +882,7 @@ premiumsegment.**
 De EBIT-marge van 46,3% is bijna twee keer die van de beste beursgenoteerde concurrent
 (Corpay, 43,7%) en achttien keer die van Worldline. Het rendement op geïnvesteerd kapitaal
 van 92,5% staat tegenover 22,3% bij PayPal en minder dan 8% bij Fiserv, Nexi en Global
-Payments. Op de waarderingsas betaalt de belegger daarvoor: 19,2 keer EBITDA tegenover 7
+Payments. Op de waarderingsas betaalt de belegger daarvoor: 16,5 keer EBITDA tegenover 7
 tot 11 keer bij de legacyspelers. De premie is te verdedigen zolang Adyen groeit terwijl
 zij krimpen, maar hij is niet houdbaar als de groei terugvalt naar de 5 tot 10% waar
 PayPal en Block nu zitten — dan zakt het aandeel naar de multiples van die groep.
@@ -883,144 +909,93 @@ maar door concurrentie en prijsdruk.
 
 ## 7. Analyse-frameworks (9 frameworks, SCORES 1-5)
 
+De regels van de scorekaart zijn van boven naar beneden gelezen; de eerste regel die klopt, telt.
+
 ### Graham
 - **Oordeel**: VOLDOET NIET
-- **Graham number**: 387,10
-- **Margin of safety %**: −60,2 (koers EUR 972,10 tegenover Graham number EUR 387,10)
-- **Toelichting**: Graham zou dit aandeel niet aanraken, en de rubriek laat geen ruimte
-voor interpretatie: bij een koers-winstverhouding van 27,3 en een koers-boekwaarde van
-5,19 valt de score op 1. De Graham number, de vuistregel voor de maximale prijs van een
-defensieve belegging, komt uit op EUR 387 tegenover een koers van EUR 972 — de markt
-betaalt twee en een half keer die grens. Dat is geen verrassing: Grahams criteria zijn
-gebouwd voor kapitaalintensieve bedrijven met tastbare activa, en Adyen heeft
-EUR 652 mln aan vaste activa tegenover EUR 2,6 mrd omzet. Wat Graham wél zou waarderen is
-de balans: geen schuld, EUR 4,9 mrd eigen kas en tien jaar ononderbroken winst.
-- **Score (1-5)**: **1**
+- **Graham number**: 387,10 (√(22,5 × 35,58 × 187,18))
+- **Margin of safety %**: −54,3
+- **Toelichting**: Graham betaalde nooit veel voor groei die nog moest komen. Adyen kost 23,8 keer de winst en 4,5 keer de boekwaarde. Het Graham-getal ligt op 387 euro, minder dan de helft van de koers. Wat hem wel zou bevallen: er is geen enkele lening, bijna 5 miljard euro eigen kas en in geen enkel jaar verlies. In augustus was de koers nog 27,3 keer de winst en de score 1. Nu die onder 25 ligt, wordt het een 2. Voor een belegger in zijn stijl blijft dit te duur.
+- **Score (1-5)**: **2** (P/E lager dan 25 en geen schuld)
 
 ### Buffett / Munger
 - **Oordeel**: GEDEELTELIJK
 - **ROIC structureel boven WACC?**: true
-- **Toelichting**: Dit is qua bedrijf precies wat Buffett zoekt en qua prijs precies wat
-hij vermijdt. Het rendement op geïnvesteerd kapitaal ligt sinds 2019 tussen 88% en 158%
-bij kapitaalkosten van 11,3% — een spread die zeven jaar standhoudt, ook in het slechte
-jaar. Het bedrijfsmodel is uitlegbaar in twee zinnen, de kasstroom is voorspelbaar, de
-klanten vertrekken niet en het management betaalt zichzelf onder de mediaan zonder bonus.
-De prijs is het probleem: 31,2 keer de vrije kasstroom na kasbelasting. Voor een score van
-5 eist de rubriek P/FCF van 20 of lager; daar zit Adyen ver boven. Een uitzonderlijk
-bedrijf tegen een volle prijs.
+- **Toelichting**: Adyen verdiende over de laatste twaalf maanden 92,5% op het kapitaal dat het nodig heeft, tegen een vereist rendement van 12%. Dat patroon is er sinds 2019 elk jaar. Klanten vertrekken nauwelijks: minder dan 1% van het volume per jaar. Je betaalt 26,7 keer de vrije kasstroom na belasting. Dat is veel, maar te verdedigen bij dit rendement en deze groei. Wat ontbreekt voor de hoogste score is een lage prijs en rust in de leiding. Buffett koopt graag een bedrijf dat ook zonder zijn oprichter goed draait. Dat moet Adyen in 2027 voor het eerst laten zien.
 - **Score (1-5)**: **4**
 
 ### Peter Lynch
-- **Categorie**: Fast grower
+- **Categorie**: Fast Grower
 - **Oordeel**: NEUTRAAL
-- **PEG-ratio**: 1,37
-- **Toelichting**: Adyen is een klassieke fast grower: de omzet groeide zeven jaar op rij
-met meer dan 18% en de winst per aandeel ging van EUR 4,45 in 2018 naar EUR 35,70 over de
-laatste twaalf maanden. Het verhaal is helder genoeg om aan een leek uit te leggen — één
-systeem dat betalingen voor grote bedrijven afhandelt, waar concurrenten er tien aan
-elkaar hebben geplakt. De PEG-ratio van 1,37, gebaseerd op de eigen
-groeidoelstelling van circa 20% per jaar uit de beleggersdag van november 2025, ligt boven
-Lynch' drempel van 1 maar onder de 1,5 die de rubriek als redelijk aanmerkt. Je betaalt
-dus iets meer dan de groei waard is, niet veel meer.
+- **PEG-ratio**: 1,17 (23,8 gedeeld door 20,4% verwachte winstgroei per jaar, 2026 tot 2028)
+- **Toelichting**: Lynch deelde de koers-winstverhouding door de groei. Onder 1 vond hij interessant. Adyen staat op 1,17, tegen 1,37 in augustus. Analisten verwachten dat de winst per aandeel groeit van 37,60 euro in 2026 naar 54,52 in 2028. Die schattingen zijn al aangepast aan de lagere marge. Het verhaal is nog hetzelfde: bestaande klanten laten steeds meer betalingen via Adyen lopen. Het gevaar bij een snelle groeier is dat de groei wegvalt terwijl de prijs hoog is. Bij Adyen gebeurde dat in 2023 al een keer, met een koersdaling van 39% op één dag.
 - **Score (1-5)**: **3**
 
 ### Phil Fisher
-- **Oordeel**: STERK
-- **Toelichting**: Op Fisher-criteria doet Adyen het goed op twee van de drie toetsbare
-punten. De marge wordt aantoonbaar beschermd door de slotgracht: de EBITDA-marge veerde
-binnen twee jaar terug van 45,7% naar 52,7% zonder klantverlies, en het volumeverloop
-bleef onder 1%. De integriteit van het management is sterk: geen bonussen, geen opties,
-beloning onder de mediaan, geen controverses of toezichtmaatregelen, en in augustus 2023
-werd slecht nieuws direct gemeld ondanks 39% koersverlies op één dag. Het derde punt,
-onderzoeksuitgaven als percentage van de omzet, is niet te toetsen omdat Adyen geen
-aparte R&D-post rapporteert — alles zit in personeelskosten, die met EUR 756 mln 32% van
-de netto-omzet uitmaken. De innovatiecultuur is wel zichtbaar in de productlancering van
-Adyen Agentic (juni 2026) en Intelligent Money Movement.
-- **Score (1-5)**: **4**
+- **Oordeel**: GEMIDDELD
+- **Toelichting**: Fisher keek naar groei op lange termijn, een marge die standhoudt en een leiding die eerlijk is als het tegenzit. Adyen bouwt al twintig jaar aan zijn eigen systeem en besteedt een groot deel van zijn kosten aan ontwikkelaars. Dat criterium is gehaald. De marge is gedeeltelijk gehaald: 50% is uitstekend, maar hij daalt dit jaar. De derde toets lukt nu niet. De leiding krijgt het oordeel neutraal, omdat een doel dat in september nog stond in oktober verviel. In augustus was dit nog een 4.
+- **Score (1-5)**: **3**
 
 ### Magic Formula (Greenblatt)
 - **Oordeel**: GEMIDDELD
-- **Earnings yield %**: 4,62
+- **Earnings yield %**: 5,4 (bedrijfswinst van 1.191,5 miljoen gedeeld door een ondernemingswaarde van 22.204 miljoen)
 - **Return on capital %**: 173,6
-- **Toelichting**: Greenblatt kijkt naar twee dingen: hoeveel bedrijfswinst je krijgt voor
-je aankoopprijs, en hoe goed het bedrijf is in het omzetten van kapitaal in winst. Op de
-tweede as scoort Adyen buitengewoon: EUR 1.191 mln bedrijfsresultaat op EUR 686 mln aan
-netto vaste activa plus werkkapitaal geeft een rendement op kapitaal van 173,6%, ver boven
-de drempel van 50% die de hoogste categorie markeert. Op de eerste as is het beeld
-middelmatig: het bedrijfsresultaat is 4,62% van de ondernemingswaarde, net onder de 5% die
-de rubriek als ondergrens hanteert. De formule zou Adyen dus wel opnemen in het
-kwaliteitsdeel van de ranglijst, maar niet in het koopjesdeel.
+- **Toelichting**: Greenblatt zoekt een goed bedrijf tegen een lage prijs. Het bedrijf is uitzonderlijk goed: op elke euro aan apparatuur en werkkapitaal verdient het 1,74 euro bedrijfswinst per jaar. De prijs is niet laag. De bedrijfswinst is 5,4% van de ondernemingswaarde, tegen 4,6% in augustus. Een staatslening geeft 3,4%. Je krijgt dus maar 2 procentpunt extra voor het risico, plus de groei. Die combinatie geeft een gemiddelde score.
 - **Score (1-5)**: **3**
 
 ### Moat
-- **Score (1-5)**: **4** — WIDE MOAT met drie sterke categorieën (immateriële activa,
-overstapkosten, kostenvoordeel) en een ROIC-WACC-spread van meer dan 80 procentpunten. De
-hoogste score is voorbehouden aan monopolies of duopolies met prijszettingsmacht; Adyen is
-geen van beide, en het feit dat de take rate al acht jaar daalt bewijst dat het die macht
-niet heeft.
+- **Score (1-5)**: **4** (WIDE MOAT met drie sterke categorieën: vergunningen en systeem, hoge overstapkosten en lage kosten; geen 5 omdat de tarieven al acht jaar dalen)
 
 ### Management
-- **Score (1-5)**: **4** — kapitaalallocatie GOED (niet EXCELLENT: EUR 4,9 mrd kas die
-tegen bijna de risicovrije rente staat, geen inkoop toen het aandeel op EUR 772 stond),
-prikkels volledig in lijn met aandeelhouders, insiderbelang boven 1%, geen controverses.
+- **Score (1-5)**: **3** (sobere beloning en oprichter met 2,93% van de aandelen, maar vijf weken tussen het bevestigen en schrappen van een doel, en drie wisselingen aan de top binnen vijf maanden)
 
 ### Fair Value DCF
-- **Score (1-5)**: **3** — upside van +9,3% ten opzichte van het basisscenario
-(EUR 1.062,04 tegenover een koers van EUR 972,10), dus binnen de bandbreedte van 0 tot 15%.
+- **Score (1-5)**: **4** (de waarde van 1.007,85 ligt 19,1% boven de koers; tussen 15 en 30% geeft een 4)
 
 ### Fair Value IPO-gecorr.
-- **Score (1-5)**: **3** — de beursgang van 13 juni 2018 ligt 8,2 jaar terug, dus binnen
-de tienjaarsgrens, maar er is niets te corrigeren. Zie sectie 8 voor de volledige
-pre-IPO-toets: de beursgang was volledig een verkoop door bestaande aandeelhouders, Adyen
-ontving geen opbrengst, er was geen schuld om af te lossen en er is geen
-dividendherkapitalisatie geweest. De gecorrigeerde fair value is daarom identiek aan de
-ongecorrigeerde: EUR 1.062,04.
+- **Score (1-5)**: **4** (beursgang in 2018 zonder schuld of opbrengst voor het bedrijf, dus geen correctie; gelijk aan Fair Value DCF)
 
 ### Scorekaart totaal
 
-| Framework | Score | Oordeel |
-|---|---|---|
-| Graham | 1 / 5 | P/E 27,3 > 25 én P/B 5,19 > 3,0 |
-| Buffett / Munger | 4 / 5 | ROIC > 2×WACC structureel, WIDE moat, maar P/FCF 31,2 > 20 |
-| Peter Lynch | 3 / 5 | PEG 1,37 ≤ 1,5 en het verhaal is helder |
-| Phil Fisher | 4 / 5 | 2 van 3 criteria voldaan (margebescherming, integriteit STERK) |
-| Magic Formula | 3 / 5 | ROC 173,6% ≥ 50%, maar earnings yield 4,62% < 5% |
-| Moat | 4 / 5 | WIDE moat, spread > 10pp, geen monopolie/duopolie |
-| Management | 4 / 5 | Capital allocation GOED, prikkels aligned, geen controverses |
-| Fair Value DCF (basis) | 3 / 5 | Upside +9,3% (≥ 0% en < 15%) |
-| Fair Value IPO-gecorr. | 3 / 5 | Geen IPO-correctie van toepassing; gelijk aan basis |
-| **TOTAALSCORE** | **29 / 45** | **HOLD** |
+| Framework | Score | Was in augustus | Oordeel |
+|---|---|---|---|
+| Graham | 2 / 5 | 1 | P/E 23,8, geen schuld |
+| Buffett / Munger | 4 / 5 | 4 | Rendement ver boven de kapitaalkosten |
+| Peter Lynch | 3 / 5 | 3 | PEG 1,17 |
+| Phil Fisher | 3 / 5 | 4 | Leiding niet langer sterk |
+| Magic Formula | 3 / 5 | 3 | Earnings yield 5,4% |
+| Moat | 4 / 5 | 4 | WIDE MOAT |
+| Management | 3 / 5 | 4 | Doel geschrapt, drie wisselingen |
+| Fair Value DCF | 4 / 5 | 3 | 19,1% boven de koers |
+| Fair Value IPO-gecorr. | 4 / 5 | 3 | Gelijk aan DCF |
+| **Totaal** | **30 / 45** | **29** | **HOLD** |
 
-- **Totaalscore**: 29
+- **Totaalscore**: 30
 - **Max**: 45
-- **Eindoordeel**: **HOLD** (29 ≥ 24 en 29 < 33)
-- **Samenvatting**: Adyen is naar bedrijfskwaliteit gemeten een van de beste namen in dit
-hele universum: een rendement op geïnvesteerd kapitaal dat zeven jaar op rij boven 88%
-ligt, een EBITDA-marge van 52% waar de sector op 3 tot 22% zit, geen enkele lening,
-EUR 4,9 mrd eigen kas en een bestuur dat zichzelf zonder bonus onder het marktmediaan
-betaalt. De scorekaart komt desondanks uit op 29 punten en dus op HOLD, en dat komt door
-twee dingen. Ten eerste de prijs: 27,3 keer de winst en 31,2 keer de vrije kasstroom
-levert een enkel punt op bij Graham en een drie bij zowel Greenblatt als de eigen
-kasstroomwaardering. Ten tweede het feit dat de tarieven per transactie al acht jaar dalen,
-van 21,9 naar 16,2 basispunten, terwijl Stripe inmiddels meer volume verwerkt. De
-koersval van 39% over twaalf maanden heeft de waardering wel teruggebracht naar een
-niveau waar de markt nu ongeveer 16% kasstroomgroei inprijst tegenover een
-managementdoelstelling van 20%. Interessant, maar nog geen koopje.
+- **Eindoordeel**: **HOLD** (24 of hoger en lager dan 33)
+- **Samenvatting**: Adyen is een uitstekend bedrijf tegen een redelijke prijs, met meer onzekerheid dan in augustus. De koers daalde harder dan de waarde. Daardoor stegen Graham en de twee waarderingsscores samen met drie punten. Daar staat tegenover dat Management en Fisher elk een punt verloren. Per saldo is dat één punt erbij. Het oordeel hangt niet aan één cijfer. Voor KOOP zijn nog drie punten nodig. Die kunnen komen van een leiding die haar nieuwe doelen haalt, of van een lagere koers. De grootste onzekerheid is hoeveel de marge na 2026 herstelt. Op 11 februari maakt Adyen zijn doelen voor 2027 bekend. Dat is het belangrijkste moment voor dit rapport. Tot die tijd past een veiligheidsmarge van 30%, wat neerkomt op een koopniveau van 705,50 euro.
 
 ---
 
 ## 8. Risico's
 
-| # | Omschrijving | Kans | Impact | DCF-aanname geraakt | Toelichting |
-|---|---|---|---|---|---|
-| 1 | Aanhoudende daling van de take rate zonder compensatie | HOOG | GROOT | omzetgroei fase 1 en 2 | De take rate zakte van 21,9 bps (2018) naar 16,2 bps (H1 2026). Dat is deels een bewuste keuze — volumestaffels binden grote klanten — maar het betekent dat het volume 25% harder moet groeien dan de omzet om hetzelfde te bereiken. Blijft de daling doorlopen op circa 0,7 bps per jaar zonder dat financiële producten het gat vullen, dan komt het pessimistische scenario van EUR 590 per aandeel in zicht. |
-| 2 | Stripe wint het enterprise-segment | MIDDEN | GROOT | omzetgroei, terminale groei | Stripe verwerkte in 2025 USD 1,9 biljoen (+34%) tegenover Adyens EUR 1.394 mrd, is gewaardeerd op USD 159 mrd en bouwt met Tempo en zijn agentic-protocollen een eigen laag onder het betaalverkeer. Adyens overstapkosten beschermen het bestaande boek, niet de nieuwe klanten. Verliest Adyen de nieuwe aanwas, dan valt de groei binnen vijf jaar terug naar het niveau van de markt. |
-| 3 | Rentedaling raakt de rente-inkomsten op merchant-gelden | MIDDEN | MIDDEL | basis-FCF | Van de EUR 1.394,0 mln winst vóór belasting in 2025 kwam EUR 267,6 mln uit rente op kasposities, ofwel 19%. Die post is direct gekoppeld aan het rentepeil; bij de ECB-rentes van 2021 was hij nagenoeg nul. Een terugkeer naar 1% beleidsrente kost circa EUR 200 mln aan winst vóór belasting, ruwweg 14%. In dit model is de floatrente daarom bewust nominaal constant gehouden. |
-| 4 | Integratierisico Talon.One en Orb | MIDDEN | MIDDEL | EBITDA-marge | Na twintig jaar organisch bouwen kocht Adyen in 2026 voor ruim EUR 1 mrd twee bedrijven, tegen circa 12,5 keer de omzet voor Talon.One. Orb draait voorlopig als aparte dochter onder een incubatormodel — precies de constructie die Adyen bij concurrenten altijd als zwakte heeft aangewezen. De EBITDA-marge komt in 2026 al één procentpunt lager uit door deze overnames. |
-| 5 | Twee sleutelposities wisselen tegelijk | MIDDEN | MIDDEL | uitvoeringsrisico, WACC | CFO Ethan Tandowsky vertrekt op 31 augustus 2026 met alleen een interim-opvolger (Hwa Tsao), en commissarissenvoorzitter Piero Overmars treedt eind 2026 af. Dat gebeurt midden in de integratie van twee overnames en vlak na een verhoging van de capex-verwachting. Een CFO-wissel is op zichzelf normaal; de samenloop verdient aandacht. |
-| 6 | Concentratie van de groei bij een kleine groep klanten | MIDDEN | MIDDEL | omzetgroei | Circa 300 klanten leveren ongeveer 60% van de groei. In 2025 vertekende één grote klant het volumebeeld zo sterk dat Adyen twee groeicijfers moest rapporteren: 8% inclusief en 21% exclusief die klant. Het verlies of de tariefheronderhandeling van enkele grote namen raakt de groei onmiddellijk. |
-| 7 | Verhoogde capex-behoefte voor datacenters | MIDDEN | MIDDEL | vrije kasstroom | Bij de halfjaarcijfers van 13 augustus 2026 verhoogde Adyen zijn capex-verwachting voor 2026 van "tot 5%" naar **7% van de netto-omzet**, wegens vooruitgeplaatste datacenteraankopen bij aanhoudende leveringsproblemen. Bij een omzet van EUR 2,8 mrd is dat circa EUR 57 mln extra. Blijkt dit structureel in plaats van eenmalig, dan daalt de kasstroomconversie permanent. |
-| 8 | Technologische verschuiving naar agentic commerce en stablecoins | LAAG | GROOT | terminale groei | Als AI-agenten een substantieel deel van de aankopen gaan doen en die betalingen over nieuwe rails lopen — Stripe's Tempo ging op 18 maart 2026 live met een machine payments protocol — verschuift de waarde mogelijk naar wie het protocol bezit. Adyen lanceerde op 16 juni 2026 Adyen Agentic, maar alleen in beperkte beschikbaarheid in de Verenigde Staten. De kans op materiële verschuiving binnen vijf jaar is laag, de impact op de terminale waarde zou groot zijn. |
+### Pre-mortem
+Het was december 2028 en het aandeel stond op 480 euro. De groei was gezakt naar 9%. Stripe had twee van de grootste klanten overgehaald met lagere tarieven, en Adyen gaf de andere grote klanten korting om ze te houden. De extra ontwikkelaars en datacenters kostten wel geld maar brachten weinig nieuwe omzet op. De marge zakte naar 45%. De nieuwe financieel directeur stelde de doelen voor de tweede keer bij en een paar ervaren mensen volgden Van der Does naar buiten. De rente daalde ook nog, zodat het geld van klanten minder opleverde. Beleggers betaalden voor een trage groeier geen 24 keer de winst meer, maar 13.
+
+### Risicoregister
+
+| # | Omschrijving | Kans | Impact | Blijvend verlies | DCF-aanname geraakt | Toelichting |
+|---|---|---|---|---|---|---|
+| 1 | Tarieven blijven dalen zonder dat nieuwe diensten dat goedmaken | HOOG | GROOT | JA | omzetgroei | Adyen verdiende in 2018 nog 21,9 cent per 100 euro aan betalingen, nu ongeveer 16,4 cent. Grote klanten krijgen automatisch korting als ze meer verwerken. In het derde kwartaal groeide het volume met 30% en de omzet met 23%. De omzet per 100 euro aan betalingen staat in elk bericht. |
+| 2 | Stripe wint grote klanten | MIDDEN | GROOT | JA | omzetgroei, eindwaarde | Stripe verwerkte in 2025 1.900 miljard dollar, meer dan Adyen, en groeide sneller. Het heeft geen beurskoers en dus minder last van teleurgestelde beleggers. Twee procentpunt minder omzetgroei per jaar kost ongeveer 100 euro per aandeel. Een vertrek van een bekende grote klant zou het eerste signaal zijn. |
+| 3 | De marge herstelt niet | MIDDEN | MIDDEL | JA | EBITDA-marge | De marge gaat dit jaar naar 50% en er is geen doel meer voor 2028. Blijft hij daar, dan is de waarde 936 euro. Dat is nog boven de koers. Zakt hij naar 45%, zoals in 2023, dan is het verschil met de koers weg. |
+| 4 | Drie wisselingen aan de top | HOOG | MIDDEL | NEE | geen directe; hogere veiligheidsmarge | De oprichter, de financieel directeur en de voorzitter van de commissarissen vertrekken binnen vijf maanden. Uytdehaage blijft en kent het bedrijf sinds 2011. De eerste grote test is de beleidsupdate van februari. Vertrekken er daarna meer ervaren mensen, dan wordt het een groter probleem. |
+| 5 | Overnames vallen tegen | MIDDEN | MIDDEL | JA | EBITDA-marge | Talon.One en Orb kostten samen ongeveer 1 miljard euro. Voor Talon.One was dat 12,5 keer de jaaromzet. Ze voegden in het derde kwartaal ongeveer 2 procentpunt groei toe. Adyen had nog nooit een bedrijf ingelijfd. Een afschrijving zou het eerste bewijs zijn dat er te veel is betaald. |
+| 6 | Lagere rente | MIDDEN | MIDDEL | NEE | startkasstroom | Adyen verdient rente over geld van klanten dat nog moet worden uitbetaald. In dit model is dat 155,5 miljoen euro per jaar, ruim 15% van de startkasstroom. Dat deel daalt mee als de rente daalt. De Europese Centrale Bank bepaalt dit, niet Adyen. |
+| 7 | Hogere investeringen dan verwacht | MIDDEN | MIDDEL | NEE | vrije kasstroom | De investeringen gaan in 2026 naar 7% van de omzet, tegen ongeveer 5% eerder. Rekenkracht en geheugen voor eigen datacenters zijn duurder geworden. Dit model gaat uit van een daling naar 5% in 2030. Blijft het 7%, dan scheelt dat elk jaar ongeveer 2% van de omzet aan kasstroom. |
+| 8 | Groei hangt aan een kleine groep klanten | MIDDEN | MIDDEL | JA | omzetgroei | Ongeveer 300 klanten zorgen voor 60% van de groei. In 2025 liet één grote klant de volumegroei al dalen van 21% naar 8%, zonder te vertrekken. Bij zo'n klein aantal klanten telt één andere keuze zwaar mee in een kwartaal. |
+| 9 | Computers die zelf aankopen doen, en betalen buiten de kaarten om | LAAG | GROOT | JA | eindwaarde | Stripe werkt aan een eigen betaalnetwerk en aan regels voor aankopen door AI-programma's. Wie die regels bepaalt, kan de betaalverwerker kiezen. Adyen heeft een eigen dienst hiervoor, voorlopig alleen in de Verenigde Staten. Er is nog weinig omzet mee gemoeid, dus het is nu vooral iets om te volgen. |
+| 10 | Boete of beperking door een toezichthouder | LAAG | GROOT | NEE | eindwaarde | Adyen is een bank en moet klanten controleren op witwassen. Er zijn geen boetes gevonden. Bij andere betaalbedrijven leidde een ingreep wel tot een rem op nieuwe klanten. Bij Adyen zou dat vooral het onderdeel Platforms raken, waar honderdduizenden kleine bedrijven op zitten. Dat is nu juist de snelste groeier. |
 
 ### Verplicht risico-item: pre-IPO financial engineering
 
@@ -1028,13 +1003,12 @@ managementdoelstelling van 20%. Interessant, maar nog geen koopje.
   Adyen was al sinds 2011 winstgevend en haalde in totaal circa USD 266 mln aan
   durfkapitaal op, uitsluitend als eigen vermogen. De balans per 31 december 2017 in het
   prospectus toont geen leningen.
-- **Zijn IPO-opbrengsten gebruikt voor schuldaflossing aan insiders?** Nee. Het
-  prospectus stelt expliciet: *"The Company will not receive any proceeds from the
-  Offering."* De volledige EUR 849 mln ging naar veertien verkopende aandeelhouders.
+- **Zijn IPO-opbrengsten gebruikt voor schuldaflossing aan insiders?** Nee. Volgens het
+  prospectus kreeg het bedrijf zelf niets van de opbrengst. De volledige EUR 849 mln ging naar veertien verkopende aandeelhouders.
 - **Is er dividend recapitalisatie uitgevoerd vóór de IPO?** Niet geconstateerd. Adyen
   keerde vóór noch na de beursgang dividend uit.
 - **Wat is de gecorrigeerde fair value als je dit normaliseert?** Identiek aan de
-  ongecorrigeerde: **EUR 1.062,04**. Er is niets te normaliseren. De historische
+  ongecorrigeerde: **EUR 1.007,85**. Er is niets te normaliseren. De historische
   kasstroomreeks bevat geen pre-IPO rentelasten en geen schuldaflossingen, en het
   eigen vermogen is uitsluitend door ingehouden winst gegroeid.
 
@@ -1042,15 +1016,10 @@ managementdoelstelling van 20%. Interessant, maar nog geen koopje.
 
 ## 9. These invalide bij
 
-Deze these is weerlegd wanneer de take rate twee halfjaren op rij met meer dan één
-basispunt daalt zonder dat de omzet uit financiële producten dat compenseert, wanneer het
-volumeverloop boven de 3% uitkomt of een top-tien-klant vertrekt, of wanneer de
-EBITDA-marge in 2027 onder de 50% blijft nadat de eenmalige overnamekosten zijn
-weggevallen. Een vierde trigger is kapitaalallocatie: nog een overname boven de tien keer
-de omzet terwijl er geen aandelen worden ingekocht, ondermijnt het argument dat het
-management de kasberg verstandig beheert. Op koersniveau geldt dat boven ongeveer
-EUR 1.400 het optimistische scenario volledig is ingeprijsd en er geen veiligheidsmarge
-meer over is.
+- Omzetgroei zonder wisselkoersen: onder 17% in twee kwartalen achter elkaar (derde kwartaal 2026: 22%, waarvan ongeveer 2 procentpunt door overnames) · kwartaalbericht van Adyen · elk kwartaal, eerstvolgende op 11 februari 2027
+- EBITDA-marge in het doel voor 2027: onder 49%; boven 52% betekent dat deze analyse te voorzichtig is · halfjaarcijfers en nieuwe doelen · 11 februari 2027
+- Omzet per 100 euro aan betalingen: onder 15 cent over een heel halfjaar (nu ongeveer 16,4 cent) · halfjaarcijfers van Adyen · februari en augustus
+- Volume van vertrokken klanten: boven 2% per jaar (nu minder dan 1%) · jaarverslag van Adyen · elk voorjaar
 
 ---
 
@@ -1085,23 +1054,18 @@ en 1% van de netto-omzet gaat naar goede doelen.
 
 | Datum ca. | Omschrijving | Richting | Impact |
 |---|---|---|---|
-| 2026-08 | Toelichting op de H1 2026-cijfers tijdens de earnings call van 13 augustus, met de verhoogde omzetverwachting (21-23%) én de verhoogde capex-verwachting (7% van de netto-omzet) | NEUTRAAL | MIDDEL |
-| 2026-09 | Vertrek CFO Ethan Tandowsky per 31 augustus; Hwa Tsao neemt per 1 september interim waar | NEGATIEF | KLEIN |
-| 2026-11 | Q3 2026 business update: eerste kwartaal met Talon.One en Orb geconsolideerd, en de eerste toets of de omzetverwachting van 21-23% haalbaar is | BINAIR | MIDDEL |
-| 2026-12 | Aftreden van commissarissenvoorzitter Piero Overmars; Herna Verhagen volgt op | NEUTRAAL | KLEIN |
-| 2026-12 | Benoeming van een definitieve CFO (extern zoekproces loopt) | BINAIR | MIDDEL |
-| 2027-02 | H2 2026-cijfers: eerste volledige halfjaar met de overnames, definitief oordeel over de capex-piek en de EBITDA-marge over 2026 | BINAIR | GROOT |
-| 2027-Q1 | Wereldwijde uitrol van Adyen Agentic buiten de Verenigde Staten; concurrentiepositie in agentic commerce wordt zichtbaar | POSITIEF | MIDDEL |
-| 2027-2028 | Formele aanname en inwerkingtreding van PSD3/PSR na het politieke akkoord van 27 november 2025 en de ECON-goedkeuring van 5 mei 2026 | NEUTRAAL | KLEIN |
-| 2028 | Toetsmoment van de margedoelstelling van boven 55% EBITDA uit de beleggersdag van 11 november 2025 | BINAIR | GROOT |
+| 31 december 2026 | Van der Does stopt als co-CEO; Uytdehaage gaat alleen verder | NEUTRAAL | MIDDEL |
+| 28 januari 2027 | Bijzondere aandeelhoudersvergadering over de nieuwe financieel directeur | NEUTRAAL | KLEIN |
+| 1 februari 2027 | Niclas Neglen begint als financieel directeur, als aandeelhouders instemmen | POSITIEF | KLEIN |
+| 11 februari 2027 | Cijfers tweede halfjaar 2026 en doelen voor 2027 | BINAIR | GROOT |
+| 4 mei 2027 | Omzet eerste kwartaal 2027 | NEUTRAAL | MIDDEL |
+| augustus 2027 | Halfjaarcijfers: eerste marge onder de nieuwe leiding | BINAIR | GROOT |
+| 2027 | Dienst voor aankopen door AI-programma's buiten de Verenigde Staten | POSITIEF | MIDDEL |
+| 2027-2028 | Nieuwe Europese regels voor betaaldiensten (PSD3 en PSR) | NEUTRAAL | KLEIN |
 
-De belangrijkste binaire gebeurtenis op korte termijn is de rapportage over de tweede
-helft van 2026 in februari 2027. Dan blijkt of de capex-verhoging naar 7% eenmalig was,
-of de overnames de marge structureel drukken, en of de verhoogde omzetverwachting is
-gehaald. Alle drie raken rechtstreeks de basisaannames van dit model: de
-kasstroomconversie, de margecurve en de groei in fase 1. De doelstelling van 55%
-EBITDA-marge in 2028 is de langere binaire toets; wordt die gemist, dan valt het
-basisscenario terug richting het pessimistische.
+De belangrijkste datum is 11 februari. Analisten rekenen voor 2027 op een omzet van 3,51 miljard euro en een
+EBITDA van 1,76 miljard, een marge van 50,3%. Dit rapport gaat uit van 3,43 en 1,73 miljard. Geeft Adyen een
+marge onder 49% als doel, dan komt het pessimistische scenario dichterbij.
 
 ---
 
@@ -1110,254 +1074,189 @@ basisscenario terug richting het pessimistische.
 ### DCF-invoeren
 
 ```
-Basis            fcf=984.8  shares=31.566677  net_cash=4898.3  gross_debt=0.0
-                 revenue=2573.6  koers=972.10  ipo_jaar=2018
-WACC             rf=3.248  erp=4.28  beta=1.58  crp=1.27  size_premium=0.0
-                 cost_of_debt_pretax=4.25  tax_rate=23.5
-Pessimistisch    g1=7.69   g2=4.06   gt=2.0  wacc_adj=+1.00  kans=30
-Basis            g1=17.75  g2=10.70  gt=2.5  wacc_adj=0.00   kans=45
-Optimistisch     g1=20.83  g2=12.69  gt=3.0  wacc_adj=-0.75  kans=25
-EPV              norm_ebit_margin=48.2  maintenance_capex=152.1  da=152.1
-                 norm_ebitda_margin=54.1
-Multiples        pe=27.3  pb=5.19  p_fcf=31.2  peg=1.37
-Rendement        roic=92.5  earnings_yield=4.62  roc_greenblatt=173.6
-Kwalitatief      moat_oordeel=WIDE  moat_categorieen_sterk=3  management_oordeel=STERK
-                 capital_allocation=GOED  insider_alignment_pct=2.93
-                 roic_wacc_spread_5j_plus=true  structureel_dividend=false  debt_equity=0.069
-Eenheid          bedragen in EUR mln; percentages als getal (3.05 = 3,05%)
+Basis            fcf=999 shares=31.566677 net_cash=5038.5 gross_debt=0 revenue=2573.6
+                 koers=846.40 ipo_jaar=2018
+WACC             rf=3.38 erp=4.62 beta=1.58 crp=1.27 size_premium=0.0
+                 cost_of_debt_pretax=4.25 tax_rate=23.5
+Pessimistisch    g1=10.01 g2=3.95 gt=2.00 wacc_adj=1.00 kans=30
+Basis            g1=18.94 g2=10.24 gt=2.50 wacc_adj=0.00 kans=45
+Optimistisch     g1=22.93 g2=12.34 gt=3.00 wacc_adj=-0.75 kans=25
+EPV              norm_ebit_margin=48.20 maintenance_capex=152.1 da=152.1
+                 norm_ebitda_margin=52.20
+Multiples        pe=23.79 pb=4.52 p_fcf=26.74 peg=1.17
+Rendement        roic=92.5 earnings_yield=5.37 roc_greenblatt=173.6
+Kwalitatief      moat_oordeel=WIDE moat_categorieen_sterk=3 management_oordeel=NEUTRAAL
+                 capital_allocation=GEMENGD insider_alignment_pct=2.93
+                 roic_wacc_spread_5j_plus=true structureel_dividend=false debt_equity=0.00
+Eenheid          bedragen in EUR mln; percentages als getal (3.38 = 3,38%)
 ```
 
+> **Let op bij het narekenen (stage 2).** `net_cash` is de verwachte stand van eind 2026: 4.898,3 eigen kas op 30
+> juni − 383,8 die na 30 juni nog voor Talon.One en Orb is betaald + 524 vrije kasstroom in de tweede helft. De
+> eerste kasstroom in het model is die van 2027. Geld van klanten zit er niet in. De EPV bevat ook 118,9 rente op
+> dat klantengeld na belasting, min 38,1 huur na belasting. Die twee posten staan niet in het invoerblok.
+
 ### WACC-componenten
-- **Risicovrije rente %**: 3,248
-- **Bron risicovrije rente**: Nederlandse 10-jaars staatsobligatie, tradingeconomics.com,
-  stand 13 augustus 2026 (3,2480%). De kasstromen worden in euro gemodelleerd en Adyen is
-  in Nederland gevestigd, dus dit is de juiste referentie.
-- **Type**: spot (nominaal). De huidige rente ligt meer dan 150 basispunten boven het
-  tienjaars gemiddelde, dat door de periode met negatieve rentes rond 1% ligt. Conform
-  METHODE.md is dat gesignaleerd; er is toch voor spot gekozen omdat de rente-omgeving
-  sinds 2023 structureel is genormaliseerd en een terugkeer naar 1% een aanname zou zijn,
-  geen waarneming. Een variant met een lagere disconteringsvoet staat in de
-  gevoeligheidsmatrix (kolommen 9,53% en 10,28%).
-- **ERP (equity risk premium) %**: 4,28
-- **Bron ERP**: Damodaran implied equity risk premium per 1 augustus 2026
-  (pages.stern.nyu.edu/~adamodar). Dit is de premie voor een volwassen markt.
-- **Beta (adjusted, Blume)**: 1,58
-- **Bron beta**: ruwe vijfjaars maandbeta van 1,86 (StockAnalysis, 11 augustus 2026),
-  gecorroboreerd door Yahoo Finance (1,87) en de quotepagina van StockAnalysis (1,83).
-  Blume-correctie: 0,67 × 1,86 + 0,33 = 1,58.
-- **Type beta**: 5-jaars maandelijkse regressie. Adyen is meer dan vijf jaar genoteerd en
-  voldoende liquide (20-daags gemiddeld volume 126.327 stuks, ruim boven de drempel van
-  100.000 uit METHODE.md), dus een regressiebeta is toegestaan en een bottom-up beta
-  niet nodig.
-- **Country risk premium %**: 1,27
-- **Size premium %**: 0,00 (marktkapitalisatie EUR 30,7 mrd, ruim boven EUR 2 mrd)
-- **Cost of equity %**: 11,28
-- **Schuldkosten na belasting %**: 3,25 (niet gebruikt; zie onder)
+- **Risicovrije rente %**: 3,38
+- **Bron risicovrije rente**: Nederlandse staatsobligatie, 10 jaar, 24 december 2026 (Trading Economics)
+- **Type**: spot, nominaal
+- **ERP (equity risk premium) %**: 4,62
+- **Bron ERP**: Damodaran, impliciete risicopremie per 1 december 2026 (was 4,28 per 1 augustus)
+- **Beta (adjusted, Blume)**: 1,58 (0,67 × 1,87 + 0,33)
+- **Bron beta**: StockAnalysis, vijfjaars beta, december 2026
+- **Type beta**: regressie over vijf jaar, aangepast volgens Blume
+- **Country risk premium %**: 1,27 (gewogen naar omzet per regio, gelijk aan versie 1.0)
+- **Size premium %**: 0,00
+- **Cost of equity %**: 11,95
+- **Schuldkosten na belasting %**: 3,25 (niet gebruikt; er is geen schuld)
 - **E/V gewicht %**: 100,0
 - **D/V gewicht %**: 0,0
-- **WACC %**: 11,28
-- **Sector WACC % (referentie Damodaran)**: 9,34 (Software System & Application, VS,
-  januari 2026). Adyen ligt daar 1,9 procentpunt boven, volledig verklaard door de hoge
-  beta; de sectorwaarde voor "Financial Svcs. (Non-bank & Insurance)" van 5,00% is voor
-  een groeibedrijf als dit niet representatief.
-- **Illiquiditeitskorting %**: null (niet van toepassing)
+- **WACC %**: 11,95
+- **Sector WACC %**: 9,34 (Damodaran, software, januari 2026)
+- **Illiquiditeitskorting %**: null
 
-**Toelichting op de WACC-opbouw.** Adyen heeft geen rentedragende schuld, dus de WACC is
-gelijk aan de kosten van eigen vermogen. De leaseverplichting van EUR 409,4 mln is
-behandeld als operationele kostenpost — de leasebetalingen worden in de vrije kasstroom
-afgetrokken — en dus niet als schuld in de kapitaalstructuur of in de brug naar de
-aandeelhouderswaarde. Zo wordt de lease precies één keer geteld. De country risk premium
-is gewogen naar het aandeel in de netto-omzet van H1 2026: 55% EMEA tegen de
-Damodaran-regioweging voor West-Europa (0,39%), 27% Noord-Amerika tegen de Verenigde
-Staten (0,23%), 11% Azië-Pacific tegen het Aziatische regiogemiddelde (4,24%) en 7%
-Latijns-Amerika tegen het regiogemiddelde (7,51%). Dat is aan de conservatieve kant, omdat
-Adyens blootstelling binnen die twee regio's geconcentreerd zit in landen met een lager
-risicoprofiel (Japan, Singapore, Australië; Brazilië en Mexico). Zonder country risk
-premium zou de WACC 10,01% zijn en de fair value in het basisscenario EUR 1.242 in plaats
-van EUR 1.062.
+Het vereiste rendement van 11,95% is hoog. Dat komt door de beta: het aandeel beweegt veel sterker dan de markt.
+Met een beta van 1,2 zou de waarde 1.232 euro zijn. Zonder opslag voor landenrisico is het 1.160 euro.
 
 ### DCF model-specs
-- **Model type**: 2-fase (5 + 5 jaar) plus terminale waarde, met mid-year convention
-- **FCF-definitie**: FCFF (free cash flow to firm), verdisconteerd tegen de WACC
-- **Basis FCF**: 984,8 — genormaliseerde vrije kasstroom over de laatste twaalf maanden
-  (H2 2025 + H1 2026)
-- **Basis FCF na SBC**: 984,8 — de aandelencompensatie van EUR 53,3 mln drukt de EBITDA
-  al; er is dus geen extra correctie nodig
-- **FCF-type**: adjusted. Opbouw vanaf de gerapporteerde cijfers: EBITDA EUR 1.343,6 mln,
-  plus EUR 155,5 mln rente-inkomsten op merchant-gelden, minus EUR 316,5 mln
-  genormaliseerde kasbelasting over EBIT plus die rente, minus EUR 148,0 mln capex, minus
-  EUR 49,8 mln leasebetalingen. Ter vergelijking: Adyens eigen FCF-definitie (EBITDA minus
-  capex minus lease, vóór belasting) komt over dezelfde twaalf maanden uit op
-  EUR 1.145,8 mln.
-- **Groei fase 1 %**: 17,75 (jaar 1-5)
-- **Groei fase 2 %**: 10,70 (jaar 6-10)
+- **Model type**: 2-fase (jaar 1-5 en 6-10), daarna een eindwaarde
+- **FCF-definitie**: vrije kasstroom voor alle geldgevers (FCFF), na belasting
+- **Basis FCF**: 999 (verwachting voor 2026)
+- **Basis FCF na SBC**: 999; beloning in aandelen zit al in de kosten
+- **FCF-type**: Genormaliseerde FCFF 999 mln (verwachting 2026)
+- **Groei fase 1 % (jaar 1-5)**: 18,94
+- **Groei fase 2 % (jaar 6-10)**: 10,24
 - **Terminal groei %**: 2,5
-- **Terminal methode**: Gordon growth, met exit-multiple als kruiscontrole
-- **Exit multiple gebruikt (EV/EBITDA)**: 8,3x
-- **Bron exit multiple**: mediaan EV/EBITDA van de beursgenoteerde betaalpeers (PayPal
-  7,8x, Fiserv 6,9x, Global Payments 11,0x, Worldline 6,7x, Nexi circa 6,5x, Shift4 8,3x,
-  Corpay 13,1x), StockAnalysis 13 augustus 2026
-- **Terminal value Gordon growth**: 47.061 (nominaal, jaar 10)
-- **Terminal value % van totaal**: 55 (basisscenario)
-- **Terminal implied EV/EBITDA**: 7,9x
-- **Terminal groei consistentie**: Bij een terminale groei van 2,5% en een ROIC in de
-  volwassen fase van 20% — een forse verlaging ten opzichte van de huidige 92,5%, omdat de
-  huidige spread niet eeuwig houdbaar is — hoort een herinvesteringsvoet van 12,5%
-  (g = herinvesteringsvoet × ROIC). Dat is ruim haalbaar: Adyen investeert nu 5 tot 7%
-  van de netto-omzet, wat bij een NOPAT-marge van circa 35% neerkomt op 15 tot 20%
-  herinvestering. De terminale groei van 2,5% ligt bovendien onder de langetermijn
-  nominale bbp-groei van de eurozone en de Verenigde Staten samen.
-- **Mid-year convention**: true
-- **Aandelen uitstaand (mln)**: 31,566677 (AFM-register geplaatst kapitaal, 30 juni 2026)
-- **Nettoschuld huidig**: −4.898,3 (nettokaspositie)
+- **Terminal methode**: Gordon growth
+- **Exit multiple gebruikt**: 8,3 keer EBITDA
+- **Bron exit multiple**: het midden van zeven beursgenoteerde betaalbedrijven in augustus 2026 (StockAnalysis)
+- **Terminal value Gordon growth**: 41.995
+- **Terminal value exit multiple**: 46.817 (8,3 maal een EBITDA van 5.641 in 2036)
+- **Terminal value % van totaal**: 50,7
+- **Terminal implied EV/EBITDA**: 7,4
+- **Terminal groei consistentie**: 2,5% groei bij een rendement van 20% op nieuw kapitaal vraagt een achtste van de winst. Adyen investeert nu al meer
+- **Mid-year convention**: true (kasstromen halverwege het jaar, eindwaarde teruggerekend over 10 jaar)
+- **Aandelen uitstaand (mln)**: 31,566677 (AFM, 30 juni 2026)
+- **Nettoschuld huidig**: −4.898,3 op 30 juni 2026; in het model −5.038,5 voor eind 2026
 
 ### DCF-toelichting
 
-De waardering rust op drie keuzes die uitleg verdienen. De eerste is de behandeling van de
-merchant-gelden. Adyen houdt EUR 12,4 mrd aan kas aan, waarvan EUR 8,1 mrd toebehoort aan
-handelaren en op enig moment wordt uitbetaald. Alleen de eigen nettokas van EUR 4.898,3 mln
-is bij de bedrijfswaarde opgeteld. De rente op die miljarden — over de laatste twaalf
-maanden EUR 272,1 mln — is gesplitst: het deel dat op de float wordt verdiend (57,1%,
-oftewel EUR 155,5 mln) is als operationele kasstroom meegenomen omdat het meegroeit met het
-volume en structureel bij het bedrijfsmodel hoort, en het deel op de eigen kas is
-weggelaten om dubbeltelling te voorkomen, want die kas wordt apart tegen boekwaarde
-opgeteld. De tweede keuze is de kasbelasting. Conform de verplichte controle is de
-betaalde winstbelasting naast de last in de winst- en verliesrekening gelegd: over 2024,
-2025 en de eerste helft van 2026 samen betaalde Adyen 23,2% terwijl de last 24,0% was. Dat
-verschil is te klein om te corrigeren; er is met een genormaliseerd tarief van 23,5%
-gerekend. De derde keuze is de groei. Fase 1 volgt uit een expliciete
-omzetprojectie op basis van Adyens eigen doelstellingen — 20% omzetgroei in 2026 aflopend
-naar 17% in 2030, een EBITDA-marge van 52% oplopend naar 56,5%, en capex die van de
-verhoogde 7% terugzakt naar 5% — wat neerkomt op een kasstroomgroei van 17,75% per jaar.
-De terminale waarde is 55% van het totaal, ruim onder de grens van 75%, en de daaruit
-volgende EV/EBITDA van 7,9x sluit goed aan bij de peermediaan van 8,3x.
+**Geld van klanten.** Adyen had op 30 juni 12,4 miljard euro kas. Daarvan was 8,1 miljard van winkels en platforms.
+Dat geld telt niet mee als bezit. De rente erop, 155,5 miljoen per jaar, telt wel mee in de kasstroom.
+De rente op het eigen geld telt niet mee, want dat geld is al bij de waarde opgeteld.
+
+**De startkasstroom van 2026.** De omzet komt op ongeveer 2.860 miljoen: 2.041 over negen maanden en rond 818 in het
+vierde kwartaal, 21% groei over het hele jaar. Daar hoort bij de nieuwe verwachting een EBITDA van 1.430 bij, 50%. Plus 155,5
+rente, min 332 belasting, 200 investeringen (7%) en 54 huur is samen 999. De betaalde belasting en de
+belasting in de winstrekening zijn bij Adyen vrijwel gelijk (23,2% en 24,0%), dus daar was geen correctie nodig.
+
+**De groei.** De omzet groeit in het basisscenario met 20% in 2027 en daarna elk jaar iets minder, tot 14,5% in 2031
+en 7% in 2036. De marge loopt van 50,5% in 2027 naar 53,5% in 2031 en 55% in 2036. Dat laatste was het doel voor
+2028. Het rapport geeft Adyen daar dus acht jaar langer de tijd voor. Bij de groei van de marge is het niet
+nodig om op de leiding te vertrouwen: een extra betaling kost bijna niets.
+
+**De andere scenario's.** In het pessimistische scenario zakt de groei van 16% in 2027 naar 7% in 2031 en 3% in 2036. De
+marge daalt naar 48,5%. In het optimistische scenario gaat de groei van 22% naar 17% en daarna 9%, met een marge die
+naar 59% stijgt. De kansen blijven 30/45/25.
 
 ### 5-jaars projectie (basisscenario, EUR mln)
 
-| Jaar | Omzet | Omzetgroei % | EBITDA | EBITDA-marge % | EBIT | NOPAT | Capex | Lease | FCFF |
-|---|---|---|---|---|---|---|---|---|---|
-| 2026 | 2.837,0 | 20,0 | 1.475,3 | 52,0 | 1.305,0 | 998,4 | 198,6 | 53,9 | 1.035,0 |
-| 2027 | 3.404,4 | 20,0 | 1.838,4 | 54,0 | 1.634,1 | 1.250,1 | 204,3 | 64,7 | 1.304,4 |
-| 2028 | 4.051,3 | 19,0 | 2.248,5 | 55,5 | 2.005,4 | 1.534,1 | 222,8 | 77,0 | 1.596,3 |
-| 2029 | 4.780,5 | 18,0 | 2.677,1 | 56,0 | 2.390,3 | 1.828,5 | 239,0 | 90,8 | 1.904,5 |
-| 2030 | 5.593,2 | 17,0 | 3.160,2 | 56,5 | 2.824,6 | 2.160,8 | 279,7 | 106,3 | 2.229,4 |
+| Jaar | Omzet | Omzetgroei % | EBITDA | EBIT | EBIT-marge % | NOPAT | Afschrijving | Capex | Lease | ΔNWC | FCFF |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2027 | 3.432,0 | 20,0 | 1.733,2 | 1.527,2 | 44,5 | 1.168,3 | 205,9 | 205,9 | 65,2 | 0 | 1.222,1 |
+| 2028 | 4.084,1 | 19,0 | 2.103,3 | 1.858,3 | 45,5 | 1.421,6 | 245,0 | 224,6 | 77,6 | 0 | 1.483,3 |
+| 2029 | 4.798,8 | 17,5 | 2.519,4 | 2.231,4 | 46,5 | 1.707,0 | 287,9 | 263,9 | 91,2 | 0 | 1.758,8 |
+| 2030 | 5.566,6 | 16,0 | 2.950,3 | 2.616,3 | 47,0 | 2.001,5 | 334,0 | 278,3 | 105,8 | 0 | 2.070,3 |
+| 2031 | 6.373,8 | 14,5 | 3.410,0 | 3.027,5 | 47,5 | 2.316,0 | 382,4 | 318,7 | 121,1 | 0 | 2.377,7 |
 
-Afschrijvingen zijn gemodelleerd op 6,0% van de netto-omzet (recent niveau: 5,9%),
-leasebetalingen op 1,9% (recent: 1,9%) en de rente op merchant-gelden nominaal constant op
-EUR 155,5 mln — bewust conservatief, omdat volumegroei en een mogelijke rentedaling elkaar
-in dat geval opheffen. De mutatie in het werkkapitaal is nul verondersteld; Adyen heeft
-EUR 34 mln operationeel werkkapitaal op EUR 2,6 mrd omzet, dus het effect is
-verwaarloosbaar.
+De kasstroom is NOPAT plus afschrijving, min investeringen en huur, plus 119 miljoen rente op klantengeld na
+belasting. Die rente is voor alle jaren gelijk gehouden. Dat is voorzichtig, want het klantengeld groeit mee met
+de betalingen. De groei van 999 naar 2.378 is 18,94% per jaar, precies het cijfer in het invoerblok.
 
 ### Scenarios
 
-| Scenario | FCF-groei fase 1 % | FCF-groei fase 2 % | Terminal % | WACC % | Fair value | Upside % | Kans % |
-|---|---|---|---|---|---|---|---|
-| Pessimistisch | 7,69 | 4,06 | 2,0 | 12,28 | 590,70 | −39,2 | 30 |
-| Basis | 17,75 | 10,70 | 2,5 | 11,28 | 1.062,04 | +9,3 | 45 |
-| Optimistisch | 20,83 | 12,69 | 3,0 | 10,53 | 1.414,04 | +45,5 | 25 |
+| Scenario | FCF-groei % (fase 1) | WACC % | Fair value | Upside % | Kans % |
+|---|---|---|---|---|---|
+| Pessimistisch | 10,0 | 12,95 | 601,37 | −28,9 | 30 |
+| Basis | 18,9 | 11,95 | 1.007,85 | +19,1 | 45 |
+| Optimistisch | 22,9 | 11,20 | 1.362,09 | +60,9 | 25 |
 
-- **Kansgewogen fair value**: **1.008,64** (upside +3,8%)
-
-Het pessimistische scenario gaat uit van een omzetgroei die van 18% in 2026 terugvalt naar
-7% in 2030 en 3% in 2035, een EBITDA-marge die op 50-51% blijft steken en capex die op 6%
-van de omzet blijft — het beeld dat ontstaat als Stripe het nieuwe enterprisewerk wint en
-de tariefdaling doorzet. Het optimistische scenario veronderstelt 22% groei in 2026,
-aflopend naar 9% in 2035, een marge die naar 59% loopt en capex terug naar 4,5%. De
-kansverdeling is bewust asymmetrisch naar beneden (30/45/25) omdat de tariefdaling een
-waargenomen trend van acht jaar is en het optimistische pad afhangt van het slagen van een
-productstrategie die pas net is gestart.
+- **Kansgewogen fair value**: 974,47 (15,1% boven de koers)
+- **Koers naast de scenario's**: De koers ligt 245 euro boven het pessimistische scenario en 161 onder het
+  basisscenario. De markt houdt dus rekening met meer tegenslag dan dit rapport, maar niet met het ergste.
+- **Toets van het pessimistische scenario**: In 2023 viel de omzetgroei terug naar 21% en daalde de EBITDA-marge
+  naar 45,7%. Dat was tijdelijk. Bij PayPal hield het wel aan. Dat bedrijf groeit nu met 5,7% per jaar en kostte in augustus 7,8 keer
+  de EBITDA. Het pessimistische scenario gaat dezelfde kant op, maar Adyen doet er vijf jaar over. Zou de groei al in
+  2027 naar 6% vallen, dan komt de waarde lager uit dan 601 euro. Een deel is dan wel beschermd: de
+  eigen kas is 160 euro per aandeel.
 
 ### Reverse DCF
-- **Impliciete groei %**: 15,97 (kasstroomgroei in jaar 1-5 die bij de huidige koers hoort,
-  met fase 2 op 60% daarvan en een terminale groei van 2,5%)
+- **Impliciete groei %**: 14,6 in jaar 1-5, 8,8 in jaar 6-10, daarna 2,5
 - **Historische FCF CAGR %**: 30,3 (2018-2025)
-- **Consensus groei %**: circa 20% netto-omzetgroei per jaar na 2026 volgens de eigen
-  doelstelling van de beleggersdag van 11 november 2025; 34 analisten hebben een
-  gemiddeld koersdoel van EUR 1.327,35 en een koopadvies (MarketScreener, augustus 2026)
-- **Interpretatie**: Bij EUR 972,10 prijst de markt een kasstroomgroei van bijna 16% per
-jaar in voor de komende vijf jaar, aflopend naar ruim 9% in de vijf jaar daarna. Dat is
-ruim onder de 30% die Adyen tussen 2018 en 2025 werkelijk realiseerde, en ook onder de
-circa 20% die het management zelf als doelstelling heeft neergezet. De markt is dus niet
-euforisch: hij prijst in dat Adyen zijn eigen plan net niet haalt. Voor een belegger is de
-vraag daarmee niet of het aandeel te duur is, maar of hij de doelstelling van 20% geloofwaardiger
-vindt dan de 16% die er nu in zit. Het verschil tussen die twee is precies de 9% opwaarts
-potentieel in het basisscenario — een smalle marge voor een bedrijf waarvan de tarieven al
-acht jaar dalen.
+- **Consensus groei %**: 21 omzet en 20,4 winst per aandeel per jaar (2026-2028)
+- **Eindbeeld**: de vrije kasstroom moet in 2036 rond 3,0 miljard euro zijn, tegen 1,0 miljard nu
+- **Interpretatie**: In augustus rekende de koers op 16,0% groei per jaar, nu op 14,6%. Dat is minder dan Adyen
+  ooit over vijf jaar haalde en minder dan analisten verwachten. Het is geen lage lat: weinig bedrijven groeien
+  tien jaar zo hard. Wie koopt op 846,40 en onze groei gelooft, verdient 13,8% per jaar in plaats van de vereiste
+  11,95%.
 
 ### EPV (Bruce Greenwald)
-- **Genormaliseerde EBIT-marge %**: 48,2 (gemiddelde 2021-2025; ter vergelijking: 46,3%
-  over de laatste twaalf maanden)
-- **Genormaliseerde NOPAT**: 949,9
-- **Maintenance capex**: 152,1 (gelijkgesteld aan de afschrijvingen over de laatste twaalf
-  maanden)
-- **Adjusted earnings power**: 1.030,8 (NOPAT minus onderhoudscapex plus afschrijvingen,
-  plus EUR 118,9 mln floatrente na belasting, minus EUR 38,1 mln leasebetalingen na
-  belasting)
-- **EPV per aandeel**: **444,65** (EUR 9.138,0 mln bedrijfswaarde plus EUR 4.898,3 mln
-  eigen nettokas, gedeeld door 31,566677 mln aandelen)
-- **Groeipremie %**: 138,8 — de fair value in het basisscenario ligt 138,8% boven de
-  waarde zonder groei. De koers zelf ligt 118,6% boven de EPV.
-
-De EPV is voor Adyen een streng maar verhelderend getal. Hij zegt: als Adyen vanaf morgen
-niet meer groeit en alleen het huidige verdienvermogen in stand houdt, is het aandeel
-EUR 445 waard. Alles daarboven is groei waarvoor je vooruit betaalt. Bij een koers van
-EUR 972 betaalt de belegger dus meer dan de helft van de prijs voor toekomstige groei die
-nog moet komen. Dat is een wezenlijk andere positie dan bij een bedrijf waar de EPV boven
-de koers ligt en de groei gratis is. Het is verdedigbaar bij een rendement op geïnvesteerd
-kapitaal van 92,5% — bij zulke rendementen ís groei buitengewoon veel waard — maar het
-laat geen ruimte voor teleurstelling.
+- **Genormaliseerde EBIT-marge %**: 48,20 (gemiddelde 2021-2025)
+- **Genormaliseerde NOPAT**: 949,0
+- **Maintenance capex**: 152,1 (gelijk aan de afschrijving)
+- **Adjusted earnings power**: 1.029,8 (949,0 plus 118,9 rente op klantengeld min 38,1 huur, na belasting)
+- **EPV per aandeel**: 432,60
+- **Groeipremie %**: 133,0 (basisscenario ten opzichte van de EPV)
+- **De koers in twee stukken**: Van de 846,40 euro betaal je 432,60 voor het bedrijf zonder groei en 413,80 voor
+  groei. Dat is 49%, tegen 54% in augustus. Adyen verdient veel meer op nieuw kapitaal dan dat kapitaal kost.
+  Groei is hier dus echt geld waard, anders dan bij veel andere bedrijven. Van de 432,60 euro is 160 euro eigen kas.
 
 ### Andere methoden
-- **DDM uitgevoerd?**: false — Adyen keert geen dividend uit en heeft geen dividendbeleid;
-  een dividenddisconteringsmodel is niet toepasbaar.
-- **SOTP uitgevoerd?**: false — Adyen is één operationele eenheid op één platform; de drie
-  commerciële pijlers delen dezelfde infrastructuur en worden niet apart met kosten en
-  kapitaal gerapporteerd.
+- **DDM uitgevoerd?**: false; er is geen dividend
+- **SOTP uitgevoerd?**: false; alles draait op één systeem en Adyen geeft geen winst per onderdeel
 
 ### Synthese fair value
-- **Bandbreedte laag**: 590,70
-- **Bandbreedte centraal**: 929,81
-- **Bandbreedte hoog**: 1.414,04
+- **Bandbreedte laag**: 566,19
+- **Bandbreedte centraal**: 896,94
+- **Bandbreedte hoog**: 1.191,11
 - **Methode-gewichten**:
   - DCF: 70%
   - EPV: 15%
   - Multiples: 15%
 - **Margin of safety vereist %**: 30
-- **Koopniveau** (fair value basis × 0,70): **743,43**
-- **Synthese-toelichting**: De drie methoden geven ver uiteenlopende uitkomsten en dat is
-op zichzelf informatief. De kasstroomwaardering komt op EUR 1.062, de waardering zonder
-groei op EUR 445, en een multiple-benadering op EUR 798 — dat laatste is het midden tussen
-de peermediaan van 8,3 keer EBITDA, die past bij de krimpende legacyspelers, en de 21,9
-keer die de groeiende fintechs krijgen. De kasstroomwaardering krijgt met 70% verreweg het
-zwaarste gewicht omdat Adyen kasstromen genereert die goed te modelleren zijn en omdat de
-peergroep te heterogeen is om als anker te dienen. De EPV en de multiples dienen als
-tegenwicht en trekken het centrale punt naar EUR 930, iets onder de huidige koers. De
-vereiste veiligheidsmarge is op 30% gezet, aan de hoge kant van wat de datakwaliteit
-rechtvaardigt — die is uitstekend — maar passend bij het feit dat 55% van de waarde in de
-terminale periode zit, dat 19% van de winst uit rente komt die met het rentepeil kan
-verdampen, en dat de tarieven al acht jaar dalen. Onder de EUR 745 wordt het aandeel
-aantrekkelijk; dat niveau is in de afgelopen twaalf maanden bijna geraakt (dieptepunt
-EUR 772,40).
+- **Koopniveau** (basisscenario × 0,70): 705,50
+
+**Synthese-toelichting.** De gewichten zijn gelijk aan versie 1.0. De kasstroomberekening geeft 1.007,85 euro, het
+bedrijf zonder groei 432,60 en een waardering op 15,1 keer de EBITDA van 2026 (1.430 miljoen) 843,70. Die 15,1 ligt midden
+tussen de oude betaalbedrijven (8,3) en de jonge groeiers (21,9), met cijfers van augustus. Samen is dat 897 euro, 6%
+boven de koers. De veiligheidsmarge blijft 30%, door de wisselingen in de leiding en omdat de helft van de waarde
+na 2036 ligt. Analisten zijn optimistischer. Hun gemiddelde koersdoel is 1.218 euro.
 
 ### Gevoeligheid (DCF)
 
-Fair value per aandeel bij variatie in de kasstroomgroei van fase 1 (rijen) en de WACC
-(kolommen). Fase 2 is telkens 60% van fase 1; terminale groei 2,5%.
+Groei van de kasstroom in jaar 1-5 (jaar 6-10 op 54% daarvan, daarna 2,5%), tegen de WACC:
 
-| FCF-groei fase 1 | WACC 9,53% | WACC 10,28% | WACC 11,28% | WACC 12,03% | WACC 12,78% | WACC 13,53% |
+| Groei \ WACC | 10,0% | 10,7% | 11,2% | 11,95% | 12,7% | 13,5% |
 |---|---|---|---|---|---|---|
-| 8,00% | 801 | 737 | 670 | 628 | 593 | 562 |
-| 12,00% | 979 | 894 | 804 | 749 | 703 | 663 |
-| 17,75% | 1.320 | 1.194 | **1.061** | 980 | 911 | 852 |
-| 21,00% | 1.569 | 1.412 | 1.247 | 1.146 | 1.061 | 988 |
-| 24,00% | 1.843 | 1.652 | 1.451 | 1.329 | 1.225 | 1.137 |
+| 8,0% | 749 | 698 | 666 | 625 | 591 | 559 |
+| 12,0% | 902 | 835 | 793 | 740 | 694 | 653 |
+| 16,0% | 1.093 | 1.005 | 952 | 882 | 823 | 769 |
+| 18,94% | 1.263 | 1.157 | 1.092 | **1.008** | 936 | 871 |
+| 22,0% | 1.472 | 1.342 | 1.263 | 1.161 | 1.074 | 996 |
+| 25,0% | 1.711 | 1.555 | 1.460 | 1.337 | 1.232 | 1.138 |
 
-De matrix laat zien hoe smal de marge is. De huidige koers van EUR 972 wordt bereikt bij
-ongeveer 17% kasstroomgroei tegen 12% kapitaalkosten, of bij 15% groei tegen 11%. Het
-verschil tussen een aandeel dat 30% te goedkoop en een aandeel dat 30% te duur is, zit
-binnen een bandbreedte van vijf procentpunten groei. Dat is de prijs van een waardering
-waarin 55% van de waarde na tien jaar ligt.
+| Variant op het basisscenario | Fair value |
+|---|---|
+| Hoofdvariant | 1.008 |
+| Marge blijft altijd 50% | 936 |
+| Marge stijgt naar 60% in 2036 | 1.084 |
+| Omzet groeit elk jaar 2 procentpunt minder | 903 |
+| Beta van 1,2 in plaats van 1,58 | 1.232 |
+| Zonder de kasstroom van de tweede helft van 2026 | 991 |
+| Groei en startkasstroom van versie 1.0, met de rente en kas van nu | 969 |
+
+In al deze varianten ligt de waarde boven de koers. Blijft de marge 50% én groeit de omzet elk jaar 2 procentpunt minder,
+dan is de waarde ongeveer 851 euro. Dat is vrijwel gelijk aan de koers. De koers houdt dus al met beide tegenvallers rekening.
 
 ---
 
@@ -1384,8 +1283,9 @@ waarin 55% van de waarde na tien jaar ligt.
 | 2024 | Annual Report 2025 (vergelijkende kolom) + Shareholder Letters H1 2025 en H2 2025 | https://investors.adyen.com/financials/2025 · https://investors.adyen.com/financials/h1-2025 | HOOG |
 | 2025 | Annual Report and Consolidated Financial Statements 2025 + Shareholder Letters H1 2025 en H2 2025 | https://investors.adyen.com/financials/2025 · https://investors.adyen.com/financials/h2-2025-4r9rc | HOOG |
 | H1 2026 | Adyen H1 2026 Shareholder Letter, 13 augustus 2026 | https://investors.adyen.com/financials/h1-2026-c2a1a | HOOG |
+| Q3 2026 (omzet en volume) | Adyen Q3 2026 Business Update, 28 oktober 2026 | https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0 | HOOG |
 
-Alle twaalf regels zijn HOOG. De onderliggende PDF's staan op `brand.adyen.com`, dat
+Alle dertien regels zijn HOOG. De onderliggende PDF's staan op `brand.adyen.com`, dat
 robots.txt-geblokkeerd is; de documentpagina's op `investors.adyen.com` zijn wel
 toegankelijk en zijn geopend om per jaar het juiste document te identificeren. De PDF's
 zelf zijn via de haallijst aangeleverd en met `pdftotext` volledig uitgelezen.
@@ -1410,6 +1310,9 @@ zelf zijn via de haallijst aangeleverd en met `pdftotext` volledig uitgelezen.
 
 | Datum | Omschrijving | URL |
 |---|---|---|
+| 2026-10-28 | Q3 2026 business update, lagere margeverwachting | https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0 |
+| 2026 (najaar) | Van der Does stopt als co-CEO | https://www.adyen.com/press-and-media/4fgxvm |
+| 2026 (najaar) | Niclas Neglen voorgedragen als CFO | https://www.adyen.com/press-and-media/niclas-neglen-to-join-adyen-as-new-chief-financial-officer |
 | 2026-08-13 | H1 2026 Shareholder Letter en earnings call | https://investors.adyen.com/events/earnings-call-h1-2026 |
 | 2026-07-01 | Afronding overnames Talon.One en Orb; benoeming Gayathri Rajan (CPO) en Hwa Tsao (interim-CFO) | https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates |
 | 2026-06-16 | Lancering Adyen Agentic | https://www.adyen.com/press-and-media/adyen-agentic |
@@ -1461,6 +1364,12 @@ zelf zijn via de haallijst aangeleverd en met `pdftotext` volledig uitgelezen.
   na kasbelasting.
 
 ### Ontbrekende data
+- Winst, balans en kasstroom over het derde kwartaal van 2026: Adyen publiceert die niet. De schatting voor heel 2026 in
+  sectie 12 is een aanname op basis van de eigen verwachting van Adyen.
+- Het transcript van de toelichting op het derde kwartaal ging niet open. De gegevens komen uit het bericht van Adyen zelf.
+- De cijfers van concurrenten zijn van augustus 2026 en niet bijgewerkt.
+- Het aantal nieuwe aandelen voor de oprichters van Talon.One en Orb is niet gevonden. Er is gerekend met de stand van 30
+  juni 2026.
 - Voor 2015 en 2016 is geen verwerkt volume gepubliceerd; die cellen blijven leeg.
 - Voor 2015-2017 geeft het prospectus alleen kerncijfers. Balansposten anders dan totale
   activa en eigen vermogen, kasstroomdetails, EPS, aandelenaantal, EBIT en afschrijvingen
@@ -1490,21 +1399,7 @@ zelf zijn via de haallijst aangeleverd en met `pdftotext` volledig uitgelezen.
   daarom niet mogelijk.
 
 ### Peildatum analyse
-- 2026-08-13 (koers EUR 972,10, 09:01 CET)
-
-**Noot over de koersbepaling.** De cijfers over de eerste helft van 2026 zijn op de ochtend
-van de peildatum vóór beurs gepubliceerd en het aandeel opende fors hoger. Op 13 augustus
-om 09:01 CET noteerde het EUR 972,10, +6,82% ten opzichte van de slotkoers van
-12 augustus (EUR 910,00, bevestigd door drie onafhankelijke bronnen: beursduivel.be,
-beurs.nl en investing.com, alle met dagbereik EUR 898,20-921,60). Persberichten van
-diezelfde ochtend meldden een stijging van "ruim 10 procent", wat op een intradagkoers
-rond EUR 1.000 wijst. De gebruikte koers is dus een openingskoers, geen slotkoers.
-Robuustheidstoets van het eindoordeel over die bandbreedte: bij EUR 910,00 bedraagt het
-opwaarts potentieel op het basisscenario +16,7% en scoort de kasstroomwaardering 4 in
-plaats van 3, waardoor de totaalscore op 30 uitkomt — nog steeds HOLD. Bij EUR 1.050 is
-het potentieel +1,1%, score 3, totaalscore 29 — eveneens HOLD. Het oordeel is over de hele
-gemeten spreiding stabiel; alleen de exacte upside verschuift. Werk de koers bij de
-volgende actualisatie bij naar de slotkoers van 13 augustus.
+- 2026-12-27 (slotkoers 24 december 2026: EUR 846,40)
 
 ---
 
@@ -1512,6 +1407,11 @@ volgende actualisatie bij naar de slotkoers van 13 augustus.
 
 | Titel | URL | Type |
 |---|---|---|
+| Adyen Q3 2026 Business Update (28-10-2026) | https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0 | beursmelding |
+| Adyen Q3 2026 Business Update (PDF) | https://media.ffycdn.net/eu/adyen/dfb86zC9WHUzrC5zRj2Y.pdf | beursmelding |
+| Adyen — wisseling van CEO | https://www.adyen.com/press-and-media/4fgxvm | beursmelding |
+| Adyen — Niclas Neglen nieuwe CFO | https://www.adyen.com/press-and-media/niclas-neglen-to-join-adyen-as-new-chief-financial-officer | beursmelding |
+| MarketScreener — koers en schattingen 2026-2028 | https://www.marketscreener.com/quote/stock/ADYEN-N-V-44211922/finances/ | aggregator |
 | Adyen H1 2026 Shareholder Letter (13-8-2026) | https://investors.adyen.com/financials/h1-2026-c2a1a | jaarverslag |
 | Adyen Annual Report and Consolidated Financial Statements 2025 | https://investors.adyen.com/financials/2025 | jaarverslag |
 | Adyen H2 2025 Shareholder Letter | https://investors.adyen.com/financials/h2-2025-4r9rc | jaarverslag |
@@ -1610,48 +1510,23 @@ volgende actualisatie bij naar de slotkoers van 13 augustus.
 | Datum | Versie | Wijziging |
 |---|---|---|
 | 2026-08-13 | 1.0 | Eerste publicatie. Volledige analyse vanaf nul opgebouwd, inclusief de halfjaarcijfers over H1 2026 die diezelfde ochtend zijn gepubliceerd. Alle twaalf boekjaren (2015 t/m H1 2026) op betrouwbaarheid HOOG. |
+| 2026-12-27 | 2.0 | Koers 846,40 (was 972,10). Derde kwartaal, lagere marge voor 2026, geschrapt doel voor 2028 en wisselingen in de leiding verwerkt. Fout hersteld: 383,8 mln die na 30 juni nog voor de overnames betaald is, ontbrak. Rente 3,38%, risicopremie 4,62%, WACC 11,95% (was 11,28%). Startkasstroom van 2026 (999) in plaats van de laatste twaalf maanden (984,8). Eindwaarde teruggerekend over 10 in plaats van 9,5 jaar. Management van STERK naar NEUTRAAL. Basis 1.007,85 (was 1.062,04), kansgewogen 974,47 (was 1.008,64), optimistisch 1.362,09 (was 1.414,04). Scorekaart 30 (was 29). Leesblokken, pre-mortem en meetpunten toegevoegd. Oordeel blijft HOLD |
 
 ---
 
 ## Opmerkingen voor Claude Code
 
-1. **`brand.adyen.com` is structureel robots.txt-geblokkeerd.** Alle jaarverslagen en
-   shareholder letters van Adyen staan daar. De documentpagina's op `investors.adyen.com`
-   zijn wél leesbaar en geven per boekjaar de juiste asset-URL, maar de PDF zelf is niet op
-   te halen. Zet dit domein bij een volgende update meteen op de haallijst; het kost anders
-   een half uur zoeken. De persberichten op `www.adyen.com/press-and-media/...` zijn wél
-   fetchbaar en bevatten per halfjaar de kerncijfers (netto-omzet, EBITDA, marge, volume,
-   capex als percentage, kasstroomconversie) — voldoende voor een kruiscontrole, niet voor
-   de balans en de kasstroom.
-2. **Adyen publiceert geen jaarrekening in zijn halfjaarrapporten, maar wél een volledige
-   halfjaarrekening.** Een boekjaar reconstrueer je exact als H1 + H2. Vraag dus altijd
-   beide brieven van een jaar op, niet alleen de H2. Vijf H1- plus vijf H2-brieven dekken
-   acht boekjaren volledig.
-3. **De H1 2020-cijfers zijn later herzien** (netto-omzet van EUR 279,9 naar EUR 304,8 mln,
-   EBITDA van EUR 140,9 naar EUR 165,7 mln). Gebruik altijd de vergelijkende kolom uit de
-   H1 2021-brief, niet het oorspronkelijke persbericht van augustus 2020.
-4. **De enterprise value van externe databronnen is voor Adyen fout.** StockAnalysis geeft
-   EUR 18,78 mrd door de volledige kaspositie van EUR 12,4 mrd af te trekken, terwijl
-   EUR 8,1 mrd daarvan merchant-gelden zijn. De juiste EV is EUR 25,8 mrd. Dit geldt voor
-   elke betaalverwerker met een eigen bankvergunning.
-5. **Openstaande haallijst: geen.** Alle tien de shareholder letters en het jaarverslag
-   2025 zijn geleverd en verwerkt. Voor een volgende update volstaan de H2 2026- en
-   H1 2027-brief.
-6. **Betrouwbaar gebleken**: `live.euronext.com/sites/default/files/adyen_prospectus.pdf`
-   (IPO-prospectus, direct fetchbaar), `afm.nl` detail-URL's van de meldingsregisters (de
-   zoekformulieren niet — die zijn JavaScript), `tradingeconomics.com` voor de
-   staatsrente mét datum, en `pages.stern.nyu.edu/~adamodar/` voor ERP, country risk
-   premiums en sector-WACC.
+1. **De verkoopregels op StockScreen veranderen.** Kansgewogen gaat van 1.008,64 naar 974,47 en optimistisch van 1.414,04 naar 1.362,09. De koers van 846,40 ligt onder beide.
+2. **Fout uit versie 1.0 hersteld.** De kas van 30 juni was wel verlaagd met 655,2 vooruitbetaald voor de overnames, maar niet met de laatste 383,8 die na 1 juli is betaald. Het bedrag van Orb (335 miljoen dollar) is omgerekend naar ongeveer 289 miljoen euro.
+3. **`net_cash` en `fcf` zijn verwachtingen voor eind 2026.** Beide zijn te controleren met de cijfers van 11 februari 2027.
+4. **De EPV bevat twee posten buiten het invoerblok:** plus 118,9 rente op klantengeld en min 38,1 huur, beide na belasting. Zonder die posten komt een script op 411,18 in plaats van 432,60.
+5. **Rekenwijze eindwaarde:** nu over 10 jaar, gelijk aan `dcf_calculator.py`. Met die rekenwijze was de waarde in augustus 1.036 geweest in plaats van 1.062.
+6. **`brand.adyen.com` blijft geblokkeerd.** Het kwartaalbericht staat ook op een ander, openbaar adres (zie sectie 13 en 14). Voor de volgende update zijn de brief en jaarrekening over de tweede helft van 2026 nodig; die horen op de haallijst.
+7. **De ondernemingswaarde op andere websites klopt niet voor Adyen.** Daar wordt ook het geld van klanten afgetrokken. De juiste waarde is 22,2 miljard euro.
+8. **Volgende update:** na 11 februari 2027.
 
 ---
 
-## Afronding (check voor je oplevert)
-
-- [x] Elk cijfer in de tabellen heeft een bron-voetnoot of staat in de bronnen-tabel
-- [x] De recente 5 jaren in sectie 13 zijn allemaal HOOG (alle 12 jaren zijn HOOG)
-- [x] Geen enum-variant verzonnen — alleen waarden uit de template
-- [x] Scorekaart heeft 9 frameworks, totaal 29 en max 45 kloppen
-- [x] Synthese-toelichting aanwezig (sectie 12)
-- [x] Non-GAAP adjustments expliciet toegelicht (sectie 3 en 13)
-- [x] IPO-carve-out: Adyen is 8,2 jaar beursgenoteerd; de pre-IPO-toets staat volledig
-      uitgewerkt in sectie 8 en de ontbrekende pre-IPO-cellen staan in sectie 13
+## Leesbewijs (stap 0)
+- Kop STAP 0.5 uit METHODE.md, letterlijk: "STAP 0.5 — VERPLICHTE BRONNEN-INVENTARIS (VÓÓR JE ÉÉN WOORD VAN HET RAPPORT SCHRIJFT)"
+- Aantal genummerde secties volgens TEMPLATE.md: 15

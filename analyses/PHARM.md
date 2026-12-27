@@ -1,202 +1,123 @@
 # Research: PHARM — Pharming Group N.V.
 
 > Opgesteld volgens `research/METHODE.md` en `research/TEMPLATE.md`.
-> Peildatum 17 augustus 2026. Rapportagevaluta van het bedrijf is **US dollar**;
-> de notering is in **euro**. Zie de valuta-notitie bij sectie 3.
+> Peildatum 24 december 2026, versie 2.0. Deze versie vervangt die van 17 augustus 2026.
+> Het bedrijf rapporteert in **US dollar**; het aandeel noteert in **euro**. Omrekening: EUR/USD 1,0704 (24-12-2026).
+
+> **Let op, productie ligt stil.** Pharming maakt sinds 25 november 2026 geen RUCONEST. Dat middel is ongeveer 80% van de omzet. Rond half januari 2027 komt er nieuws. Deze analyse kan dan snel verouderen.
 
 ---
 
 ## Bronnen-inventaris (Stap 0.5)
 
-**Overzichtspagina's die ik daadwerkelijk heb geopend**
+**Overzichtspagina's en registers die ik heb geopend**
 
-1. `https://www.pharming.com/investors/financial-documents` — volledige IR-index met alle
-   jaarverslagen (2018-2025) en alle kwartaal-/jaarpersberichten vanaf 2018.
-2. `https://www.pharming.com/investors/sec-filings` — index van de 20-F's (Pharming is
-   Nasdaq-genoteerd via ADS's en dus SEC-filer).
-3. `https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/FilingSummary.xml` —
-   R-pagina-index van de FY2025 20-F, gebruikt om de gecontroleerde jaarrekening rechtstreeks
-   te lezen (R3 = winst-en-verliesrekening, R5 = balans, R7 = kasstroomoverzicht).
+1. `https://data.sec.gov/submissions/CIK0001828316.json`: lijst van alle meldingen die Pharming bij de Amerikaanse beurswaakhond SEC deed, met de links die hieronder staan.
+2. `https://data.sec.gov/api/xbrl/companyfacts/CIK0001828316.json`: alle jaarcijfers uit de gecontroleerde 20-F-jaarverslagen, boekjaar 2018 tot en met 2025.
+3. `https://www.pharming.com/investors/financial-documents`: de eigen lijst met jaarverslagen en persberichten (geopend op 17-08-2026).
 
-Er is **geen IR-Excel met meerjarige kerncijfers** op de site; wel een externe
-"interactive financials"-link (Virtua Research) die geen bruikbare export geeft.
-Er is dus geen haallijst-regel voor een spreadsheet.
-
----
+Er staat geen Excel met meerjarige kerncijfers op de site. De SEC-cijfers onder punt 2 vervangen die volledig.
 
 ```
 Jaar 2025 — HOOG
-  Bron: Pharming Group N.V. Form 20-F FY2025 (SEC, geauditeerd) + persbericht 4Q/FY2025
-  URL:  https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R3.htm
-        https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R5.htm
-        https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R7.htm
+  Bron: Form 20-F FY2025 (gecontroleerd jaarverslag, volledig gelezen op de relevante delen)
+  URL:  https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/pharm-20251231.htm
         https://www.pharming.com/files/pharming-group-reports-4q25-fy25-results-en-12mar26.pdf
-  Daadwerkelijk geopend: ja (alle vier)
-  Cijfers overgenomen: omzet, omzet per product, kostprijs, brutowinst, R&D, G&A,
-                       marketing & sales, EBIT, financieringsresultaat, belasting,
-                       nettoresultaat, EPS, totale activa, eigen vermogen, converteerbare
-                       obligaties, leaseverplichtingen, voorraden, kas, marketable
-                       securities, CFO, capex, SBC, betaalde belasting, afschrijvingen,
-                       werkkapitaalmutaties, Abliva-overnamebalans, aandelen ultimo
-  Cijfers NIET overgenomen: gewogen gemiddeld aantal aandelen (niet apart getoond in de
-                       R-pagina's); segment-/geografie-tabel (R11 en R42 renderen leeg)
+  Daadwerkelijk geopend: ja
+  Cijfers overgenomen: volledige W&V, balans, kasstroom, gewogen aandelen, SBC, betaalde belasting,
+                       omzet per product en regio, klantconcentratie, beloning, aandelenbezit bestuur,
+                       personeel, patenten, licenties, leningvoorwaarden
+  Cijfers NIET overgenomen: (geen)
 
 Jaar 2024 — HOOG
-  Bron: Form 20-F FY2025 (vergelijkende kolom) + persbericht 4Q/FY2025
+  Bron: Form 20-F FY2025, vergelijkende kolom, plus SEC-cijferbestand
   URL:  zie 2025
   Daadwerkelijk geopend: ja
-  Cijfers overgenomen: volledige W&V, balans en kasstroom 2024
-  Cijfers NIET overgenomen: gewogen gemiddeld aantal aandelen
+  Cijfers overgenomen: volledige W&V, balans, kasstroom, gewogen aandelen
 
 Jaar 2023 — HOOG
-  Bron: Form 20-F FY2025 (tweede vergelijkende kolom, herzien) + persbericht 4Q/FY2023
-  URL:  https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R3.htm
+  Bron: Form 20-F FY2025, tweede vergelijkende kolom, plus SEC-cijferbestand
+  URL:  zie 2025
         https://www.pharming.com/files/pharming-group-4q-2023-financial-results-en-14mar2024-final.pdf
   Daadwerkelijk geopend: ja
-  Cijfers overgenomen: volledige W&V en kasstroom (20-F-versie), balansposten (persbericht)
-  Let op: het 20-F rapporteert 2023 herzien — nettoverlies US$10,5 mln en CFO
-         US$(17,3) mln, tegen US$(10,1) mln en US$(17,5) mln in het oorspronkelijke
-         persbericht. Ik gebruik consequent de 20-F-cijfers.
+  Cijfers overgenomen: volledige W&V, balans, kasstroom, gewogen aandelen
 
 Jaar 2022 — HOOG
-  Bron: Pharming persbericht 4Q/FY2023 (vergelijkende kolom, geauditeerd overgenomen)
-  URL:  https://www.pharming.com/files/pharming-group-4q-2023-financial-results-en-14mar2024-final.pdf
+  Bron: SEC-cijferbestand (uit de 20-F-jaarverslagen) en persbericht 4Q/FY2023
+  URL:  https://data.sec.gov/api/xbrl/companyfacts/CIK0001828316.json
+        https://www.pharming.com/files/pharming-group-4q-2023-financial-results-en-14mar2024-final.pdf
   Daadwerkelijk geopend: ja
-  Cijfers overgenomen: omzet, kostprijs, brutowinst, overige baten, R&D, G&A, M&S, EBIT,
-                       financieringsresultaat, belasting, nettowinst, EPS, totale activa,
-                       eigen vermogen, converteerbare obligaties, leases, kas, CFO, capex
-  Cijfers NIET overgenomen: SBC-last 2022 (alleen "share-based compensation settled"
-                       US$2,281 mln vermeld, dat is niet de last) — cel blijft leeg
+  Cijfers overgenomen: volledige W&V, balans, kasstroom, SBC, gewogen aandelen
 
 Jaar 2021 — HOOG
-  Bron: Pharming persbericht FY2021 + Annual Report 2021 (PDF)
+  Bron: SEC-cijferbestand en persbericht FY2021
   URL:  https://www.pharming.com/files/pharming-group-financial-results-full-year-2021-final-1.pdf
-        https://www.pharming.com/sites/default/files/imce/Public%20Documents/Annual%20report%202022%2006APR22%20compressed.pdf
-  Daadwerkelijk geopend: ja (beide)
-  Cijfers overgenomen: volledige W&V, balans, kasstroom, SBC
-  Bijzonderheid: dit is het eerste boekjaar in US dollar; 2020 is hierin herrekend.
+  Daadwerkelijk geopend: ja (persbericht op 17-08-2026)
+  Cijfers overgenomen: volledige W&V, balans, kasstroom, SBC, gewogen aandelen
 
-Jaar 2020 — HOOG (dubbel gedekt, twee valuta)
-  Bron A (USD): Pharming persbericht FY2021, vergelijkende kolom
-  URL:  https://www.pharming.com/files/pharming-group-financial-results-full-year-2021-final-1.pdf
-  Bron B (EUR): Pharming persbericht FY2020 (oorspronkelijke rapportage in euro)
+Jaar 2020 — HOOG
+  Bron: SEC-cijferbestand (dollar) en persbericht FY2020 (euro)
   URL:  https://www.pharming.com/files/2020-full-year-results-pr-04mar21-final-pdf.pdf
-  Daadwerkelijk geopend: ja (beide)
-  Cijfers overgenomen: volledige W&V, balans en kasstroom in BEIDE valuta
+  Daadwerkelijk geopend: ja (persbericht op 17-08-2026)
+  Cijfers overgenomen: volledige W&V, balans, kasstroom in beide valuta
 
-Jaar 2019 — HOOG (alleen EUR)
-  Bron: Pharming persbericht FY2020 (vergelijkende kolom, herzien) en persbericht FY2019
-  URL:  https://www.pharming.com/files/2020-full-year-results-pr-04mar21-final-pdf.pdf
-        https://www.pharming.com/files/pr-full-year-results-2019-1300-analyst-call-sem-1.pdf
-  Daadwerkelijk geopend: ja (beide)
-  Cijfers overgenomen: volledige W&V, balans, kasstroom, gewogen gemiddeld aantal aandelen
-  Let op: het FY2020-persbericht herrubriceert 2019 (R&D EUR 28,4 mln i.p.v. 32,9 mln;
-         G&A EUR 18,9 mln i.p.v. 14,3 mln; totale operationele kosten identiek) en herziet
-         de totale activa naar EUR 228,2 mln en CFO naar EUR 66,5 mln. Ik gebruik de
-         herziene cijfers.
-  GEEN USD-cijfers beschikbaar: het bedrijf heeft 2019 nooit in dollar herrekend.
+Jaar 2019 — HOOG
+  Bron: SEC-cijferbestand; dollarcijfers uit Form 20-F FY2021 (ingediend 06-04-2022)
+  URL:  https://data.sec.gov/api/xbrl/companyfacts/CIK0001828316.json
+  Daadwerkelijk geopend: ja
+  Cijfers overgenomen: W&V, kasstroom, eigen vermogen, activa, gewogen aandelen in dollar
+  Cijfers NIET overgenomen: bruto schuld in dollar (niet volledig in dit bestand)
+  CORRECTIE op versie 1.0: daar stond dat 2019 nooit in dollar is herrekend. Dat klopt niet.
 
-Jaar 2018 — HOOG (alleen EUR)
-  Bron: Pharming persbericht FY2019 (vergelijkende kolom) en persbericht FY2018
-  URL:  https://www.pharming.com/files/pr-full-year-results-2019-1300-analyst-call-sem-1.pdf
-        https://www.pharming.com/files/1-pr-full-year-results-2018.pdf
-  Daadwerkelijk geopend: ja (beide)
-  Cijfers overgenomen: volledige W&V, balans, kasstroom, gewogen gemiddeld aantal aandelen
-
-Jaar 2017 — HOOG (alleen EUR)
-  Bron: Pharming persbericht FY2018, vergelijkende kolom
+Jaar 2018 — HOOG (alleen euro)
+  Bron: SEC-cijferbestand (eurocijfers) en persbericht FY2018
   URL:  https://www.pharming.com/files/1-pr-full-year-results-2018.pdf
-  Daadwerkelijk geopend: ja
-  Cijfers overgenomen: omzet (product + licentie), kostprijs, brutowinst, overige baten,
-                       R&D, G&A, M&S, EBIT, financieringsresultaat, belasting, nettoverlies,
-                       EPS, totale activa, eigen vermogen, kas, leningen, CFO, capex
-  Cijfers NIET overgenomen: gewogen gemiddeld aantal aandelen (alleen af te leiden, niet
-                       gerapporteerd) — cel blijft leeg
+  Daadwerkelijk geopend: ja (persbericht op 17-08-2026)
+  Cijfers overgenomen: W&V, kasstroom, gewogen aandelen
 
-Jaar 2016 — HOOG (alleen EUR)
-  Bron: Pharming Group Report on Preliminary Financial Results for 2016
+Jaar 2017 — HOOG (alleen euro)
+  Bron: persbericht FY2018, vergelijkende kolom
+  URL:  https://www.pharming.com/files/1-pr-full-year-results-2018.pdf
+  Daadwerkelijk geopend: ja (17-08-2026)
+  Cijfers overgenomen: W&V, balans
+
+Jaar 2016 — HOOG (alleen euro)
+  Bron: Report on Preliminary Financial Results 2016
   URL:  https://www.pharming.com/sites/default/files/imce/Public%20Documents/2016/PR%20Full%20Year%20Results%202016.pdf
-  Daadwerkelijk geopend: ja
-  Cijfers overgenomen: volledige W&V, balans, kasstroom, capex
-  Cijfers NIET overgenomen: verwaterde EPS, gewogen gemiddeld aantal aandelen, SBC
+  Daadwerkelijk geopend: ja (17-08-2026)
+  Cijfers overgenomen: W&V, balans
 
-Jaar 2015 — HOOG (alleen EUR)
-  Bron: Pharming Group Report on Preliminary Financial Results for 2016, vergelijkende kolom
-  URL:  https://www.pharming.com/sites/default/files/imce/Public%20Documents/2016/PR%20Full%20Year%20Results%202016.pdf
-  Daadwerkelijk geopend: ja
-  Cijfers overgenomen: volledige W&V, balans, kasstroom, capex
-  Cijfers NIET overgenomen: verwaterde EPS, gewogen gemiddeld aantal aandelen, SBC
-
-TTM (1H2026 + FY2025 − 1H2025) — HOOG
-  Bron: Pharming persbericht 2Q/1H2026 en presentatie 2Q/1H2026
-  URL:  https://www.pharming.com/files/pharming-group-reports-2q-1h26-results-en-30july2026.pdf
-        https://www.pharming.com/files/pharming-2q-1h2026-presentation-final-30july2026.pdf
-        https://www.pharming.com/files/2q-1h-2026-results-call-transcript-30july26.pdf
-  Daadwerkelijk geopend: ja (alle drie)
-  Cijfers overgenomen: halfjaaromzet per product, brutowinst, R&D, SG&A, operationeel
-                       resultaat, nettoresultaat, EPS, kaspositie, converteerbare
-                       obligaties, CFO, capex, aandelen ultimo juni, herziene guidance
-  Berekend als TTM = FY2025 − 1H2025 + 1H2026 (alleen voor stroomgrootheden).
+TTM (laatste twaalf maanden tot en met 30-09-2026) — HOOG
+  Bron: persbericht derde kwartaal 2026, plus eerste kwartaal, halfjaar 2026 en derde kwartaal 2025
+  URL:  https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm
+        https://www.sec.gov/Archives/edgar/data/1828316/000182831626000033/a2026hy1pressrelease.htm
+        https://www.sec.gov/Archives/edgar/data/1828316/000182831626000023/a2026q1pressrelease.htm
+        https://www.sec.gov/Archives/edgar/data/1828316/000182831625000049/a2025q3pressrelease.htm
+  Daadwerkelijk geopend: ja (alle vier)
+  Berekend als: boekjaar 2025 min negen maanden 2025 plus negen maanden 2026
 ```
 
-**Marktgegevens en waarderingsinput**
+**Marktgegevens en invoer voor de waardering**
 
 ```
-Koers                — Beursgenoten (ShareCompany/BIQH via Euronext), 17-08-2026 17:35,
-                       EUR 1,024 (vorige slot 0,994); bevestigd door CentralCharts
-                       (EUR 1,0240, +3,04%, volume 6.806.742).
-                       https://www.beursgenoten.nl/koersen/euronext-aandelen-amsterdam/pharming/koers
-                       https://www.centralcharts.com/en/8697-pharming-group/quotes
-EUR/USD              — 1,157 op 14-08-2026 (laatst beschikbare noteringsdag in de
-                       gebruikte reeks). Portfolio Dividend Tracker FX-reeks.
-Risicovrije rente    — US 10-jaars Treasury 4,63% op 13-08-2026 (FRED, serie DGS10).
-                       https://fred.stlouisfed.org/series/DGS10
-ERP                  — Damodaran implied ERP 4,23% (jaarultimo 2025, update januari 2026).
-                       https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html
-Beta (bottom-up)     — Damodaran industry betas, januari 2026: Drugs (Biotechnology)
-                       unlevered gecorrigeerd voor kas 1,08 (496 bedrijven); Drugs
-                       (Pharmaceutical) 0,92 (228 bedrijven).
-                       https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html
-Sector-WACC          — Damodaran cost of capital VS, januari 2026: Drugs (Biotechnology)
-                       8,49%; Drugs (Pharmaceutical) 7,85%.
-                       https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html
-Analistenconsensus   — StockAnalysis (aggregator), 4 analisten, koersdoel US$34,35 per ADS,
-                       omzetraming 2026 US$403,5 mln. https://stockanalysis.com/stocks/phar/forecast/
-Aandeelhouders       — Simply Wall St (aggregator). Geen AFM-registeruittreksel kunnen
-                       openen; zie ontbrekende data.
+Koers                — EUR 1,0355, slotkoers Euronext Amsterdam 24-12-2026 (Portfolio Dividend Tracker).
+                       Kruiscontrole: MarketScreener gaf EUR 1,054 op 23-12-2026, dezelfde reeks ook 1,054.
+EUR/USD              — 1,0704 op 24-12-2026 (Portfolio Dividend Tracker). Kruiscontrole: Nasdaq-koers
+                       US$11,04 per ADS / 10 aandelen / 1,0704 = EUR 1,031.
+Aandelen             — 707.781.240 per 30-06-2026 (halfjaarbericht 2026).
+Risicovrije rente    — Amerikaanse 10-jaarsrente 5,02% op 22-12-2026 (FRED, reeks DGS10);
+                       gemiddelde over tien jaar 2,97% (zelfde reeks, zelf berekend).
+ERP                  — Damodaran implied ERP 4,62% per 1 december 2026.
+Beta (bottom-up)     — Damodaran januari 2026: biotech 1,08 en farma 0,92 (zonder schuld en kas).
+Sector-WACC          — Damodaran januari 2026: biotech 8,49% (geopend 17-08-2026).
+R&D per sector       — Damodaran januari 2026: farma 20,94% en biotech 42,89% van de omzet.
+Koersdoelen          — Jefferies EUR 2,30 (25-11-2026); H.C. Wainwright US$37 per ADS (24-12-2026).
+Grootaandeelhouders  — 6ix.com, overzicht van AFM-meldingen (AGGREGATOR).
 ```
 
-**Zelf-check (regel 6 van Stap 0.5).** Voor elke ingevulde numerieke cel in dit rapport is
-hierboven een bron-URL aan te wijzen die ik daadwerkelijk heb geopend. Waar dat niet lukte —
-gewogen gemiddeld aantal aandelen per jaar, SBC-last 2015/2016/2022, geografische
-omzetsplitsing, bestuurdersbeloning 2025, personeelsaantal 2025, individuele
-insidertransacties — blijft de cel **leeg** en staat het punt in sectie 13 onder
-ontbrekende data.
+**Zelf-check (regel 6).** Elk ingevuld getal is te herleiden naar een bron hierboven of in sectie 14. Projecties voor 2027 en later zijn mijn eigen aannames. Ze staan in sectie 12 en zijn daar als aanname benoemd.
 
-**Haallijst — wat ik aan Janco vraag (open, niet blokkerend)**
-
-De analyse is compleet zonder deze bestanden; ze zouden bij de volgende update wel drie
-gaten dichten. Als je ze wilt ophalen, zet ze in
-`C:\Users\janco\aandelenanalyse\research\_bronnen\PHARM\`:
-
-```
-1. PHARM-FY2025-20F.pdf  (dekt 2025 + 2024 + 2023)
-   https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/pharm-20251231.htm
-   Nodig voor: Item 6.B beloning bestuur 2025, Item 6.D personeelsaantal,
-               Item 7.A grootaandeelhouders, en de omzetsplitsing naar geografie
-
-2. PHARM-AR2025.pdf  (dekt 2025)
-   https://annualreport.pharming.com/
-   Nodig voor: remuneratierapport 2025 (STI/LTI-criteria, CEO pay ratio)
-
-3. PHARM-Remuneration-2024.pdf
-   https://www.pharming.com/sites/default/files/imce/Public%20Documents/2025/2024_Pharming_Remuneration%20Report.pdf
-   Nodig voor: beloningsstructuur en aandelenbezitseis CEO
-```
-
-Ik heb het 20-F en het online jaarverslag wél geopend, maar de fetch levert bij deze twee
-alleen de voorkant en de inhoudsopgave op — de documenten zijn te groot om in één keer door
-te lezen. Dat is dus `BRON BESTAAT, NIET OPGEHAALD`, geen `GEEN BRON BESCHIKBAAR`.
+**Haallijst.** Er staat niets meer open. De drie bestanden die in augustus ontbraken, zijn nu gedekt door het volledige 20-F.
 
 ---
 
@@ -206,15 +127,15 @@ te lezen. Dat is dus `BRON BESTAAT, NIET OPGEHAALD`, geen `GEEN BRON BESCHIKBAAR
 - **Yahoo symbol:** PHARM.AS
 - **Exchange:** ENXTAM (Euronext Amsterdam); tweede notering Nasdaq (PHAR, 1 ADS = 10 gewone aandelen)
 - **Sector (GICS-achtig):** Gezondheidszorg
-- **Industrie:** Biofarmacie — weesgeneesmiddelen
+- **Industrie:** Biofarmacie, weesgeneesmiddelen
 - **Land:** Nederland
-- **Peildatum analyse:** 2026-08-17
-- **Koers op peildatum:** 1,024
-- **Valuta:** EUR (rapportagevaluta bedrijf: USD; EUR/USD 1,157)
-- **Marktkapitalisatie:** EUR 0,72 mld (US$ 0,84 mld)
-- **Marktkap in mln (lokale valuta):** 725
-- **Free float pct:** ~98
-- **Indexlidmaatschap:** Euronext AMX (Amsterdam Midkap), opgenomen in 2025
+- **Peildatum analyse:** 2026-12-24
+- **Koers op peildatum:** 1,0355
+- **Valuta:** EUR (rapportagevaluta bedrijf: USD; EUR/USD 1,0704)
+- **Marktkapitalisatie:** EUR 0,73 mld (US$ 0,78 mld)
+- **Marktkap in mln (lokale valuta):** 733
+- **Free float pct:** 98
+- **Indexlidmaatschap:** Euronext AMX (Amsterdam Midkap), sinds september 2025
 - **Domein:** pharming.com
 
 ---
@@ -223,37 +144,32 @@ te lezen. Dat is dus `BRON BESTAAT, NIET OPGEHAALD`, geen `GEEN BRON BESCHIKBAAR
 
 - **Kernthese:**
 
-Pharming Group is een Nederlands biofarmaceutisch bedrijf uit Leiden dat twee goedgekeurde
-medicijnen voor zeldzame ziekten verkoopt. RUCONEST behandelt acute aanvallen van erfelijk
-angio-oedeem, een zeldzame aandoening waarbij levensbedreigende zwellingen optreden; Joenja
-is het enige goedgekeurde middel tegen APDS, een erfelijke afweerstoornis. Beide producten
-komen uit een niche waar weinig alternatieven zijn en de prijzen hoog liggen: de brutomarge
-bedraagt bijna 88 procent. De omzet groeide van US$212 miljoen in 2020 naar US$376 miljoen
-in 2025. Toch verdient het bedrijf nauwelijks geld, omdat het meer dan een kwart van zijn
-omzet aan onderzoek uitgeeft en bijna 35 procent aan verkoop en marketing. In 2026 kantelde
-het beeld: RUCONEST verliest in de Verenigde Staten terrein aan de eerste pil voor acute
-aanvallen, en de omzetverwachting ging in juli met US$30 miljoen omlaag. De hele
-beleggingscasus rust nu op Joenja, dat 37 procent groeit, en op twee studie-uitkomsten die
-eind 2026 en in 2027 komen.
+Pharming verkoopt twee medicijnen voor zeldzame ziekten. RUCONEST stopt acute zwellingen bij de erfelijke ziekte HAE en levert ongeveer 80% van de omzet. Joenja behandelt de zeldzame afweerstoornis APDS en is daar het enige goedgekeurde middel. In 2026 ging er veel tegelijk gebeuren. De verkoop van RUCONEST herstelde in het derde kwartaal, en Joenja groeide in dat kwartaal 58%. Een studie met Joenja bij een veel grotere patiëntengroep gaf positieve eerste resultaten. Daar staat tegenover dat de topman in september opstapte. Eind november viel ook de productie van RUCONEST stil. Pharming heeft kas om een paar kwartalen zonder dat middel te overleven. De vraag is hoeveel patiënten in die tijd overstappen op een pil. Het grootste gevaar is dus niet een faillissement, maar een blijvend kleiner RUCONEST.
 
 - **Oordeel:** **PASS**
-- **Fair value basis** (basisscenario, EUR): 0,38
-- **Fair value kansgewogen**: 0,54
-- **EPV per aandeel**: 0,25
-- **Upside pct**: −63,3
+- **Fair value basis** (basisscenario, EUR): 0,54
+- **Fair value kansgewogen**: 0,82
+- **EPV per aandeel**: 0,32
+- **Upside pct**: −47,9
 - **Fair value scenarios:**
 
 | Scenario | Fair value | Upside % | FCF groei % | WACC % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | 0,15 | −85,8 | +10,0 | 11,43 | 25 |
-| Basis | 0,38 | −63,3 | +22,4 | 10,43 | 50 |
-| Optimistisch | 1,25 | +22,2 | +53,5 | 9,93 | 25 |
+| Pessimistisch | 0,16 | −84,5 | −39,5 | 12,61 | 25 |
+| Basis | 0,54 | −47,9 | +4,3 | 11,61 | 50 |
+| Optimistisch | 2,03 | +96,0 | +20,0 | 11,11 | 25 |
 
-- **Reverse-DCF impliciete groei pct**: 29,6 (vrije kasstroom, tien jaar lang, daarna 2%)
-- **Grootste kans**: een positieve fase-II-uitkomst voor leniolisib bij CVID eind 2026 tilt het
-  omzetpotentieel van Joenja volgens het management boven de één miljard dollar.
-- **Grootste risico**: RUCONEST is 80% van de omzet en wordt structureel uitgehold door orale
-  concurrentie, terwijl de kostenbasis van US$317 miljoen bijna de volledige brutowinst opeet.
+- **Reverse-DCF impliciete groei pct**: 14,6 (vrije kasstroom, tien jaar lang)
+
+- **Wat de koers al weet**: Van de 1,04 euro betaal je rond 0,32 euro voor het bedrijf zoals het nu is, met een werkende productie (de EPV). Rond 0,71 euro, of 69% van de koers, betaal je voor groei. De vrije kasstroom is het geld dat overblijft na alle kosten en investeringen. Wie 1,04 euro betaalt, rekent op groei van 30 naar 118 miljoen dollar in 2036. Dat is bijna vier keer zo veel. In 2020 was die kasstroom 72 miljoen, in de laatste twaalf maanden 22 miljoen. De afgelopen jaren ging het dus de andere kant op.
+- **Waar wij afwijken**: Iedereen weet dat de productie stilligt en dat de CVID-studie positief was. De koers rekent met ongeveer 40% kans op het optimistische scenario. Deze analyse komt op 25%. De reden is dat de studie 26 patiënten had, geen controlegroep en geen fase III. Jefferies gaf vóór de uitslag 20% kans op een wereldwijde topomzet van 1 miljard dollar. Er is nog iets waar weinig over wordt gesproken: het patent op Joenja loopt in juli 2036 af. Een goedkeuring rond 2031 geeft dan maar vijf à zes goede jaren.
+- **De knop**: De omzet van RUCONEST beweegt de waarde het meest. In het basisscenario verliest het middel na de stop 10% van zijn patiënten en krimpt het daarna 6% per jaar. Blijft de omzet na de herstart gelijk, dan is het aandeel rond 0,98 euro waard in plaats van 0,54. Krimpt het 9% per jaar, dan is dat rond 0,38 euro. De knop hangt aan twee dingen: hoe lang de stop duurt en hoe snel patiënten naar een pil gaan. Zie de meetpunten in sectie 9.
+- **Scenario's in gewone woorden**: De koers van 1,04 euro ligt tussen het basisscenario (0,54) en het optimistische scenario (2,03).
+  - Pessimistisch: De productie komt pas eind 2027 terug. Bijna de helft van de patiënten is dan overgestapt op een pil. Pharming moet fors snijden, en de aflossing van de lening in 2029 wordt spannend.
+  - Basis: RUCONEST is ruim een kwartaal niet leverbaar en keert dan terug, met minder patiënten. Joenja groeit door bij APDS. De nieuwe toepassing CVID en het middel napazimone leveren geen verkoop op.
+  - Optimistisch: De vastgehouden partijen komen snel vrij en patiënten blijven trouw. Joenja wordt rond 2031 goedgekeurd voor CVID en verkoopt daar in 2036 voor 600 miljoen dollar.
+- **Grootste kans**: Joenja bij CVID, een groep die volgens Pharming 26 keer zo groot is als de huidige.
+- **Grootste risico**: patiënten die door de productiestop van RUCONEST overstappen op een pil en niet terugkomen.
 
 ---
 
@@ -261,695 +177,424 @@ eind 2026 en in 2027 komen.
 
 - **Beschrijving:**
 
-Pharming Group maakt en verkoopt medicijnen voor zeer zeldzame ziekten. Het bedrijf heeft twee
-producten op de markt. RUCONEST (conestat alfa) is een recombinante variant van het menselijke
-C1-esteraseremmer-eiwit en wordt gebruikt om acute aanvallen van erfelijk angio-oedeem (HAE) te
-stoppen. Bij die aandoening ontbreekt of faalt een eiwit dat zwellingen afremt, waardoor
-patiënten onvoorspelbare, soms levensbedreigende zwellingen krijgen in het gezicht, de
-luchtwegen of de buik. Het eiwit wordt op een unieke manier gemaakt: in de melk van transgene
-konijnen, waarna het wordt gezuiverd en tot injectievloeistof verwerkt. Joenja (leniolisib) is
-een tablet die de overactieve PI3K-delta-route remt en het enige middel dat wereldwijd is
-goedgekeurd voor APDS, een erfelijke immuunstoornis die naar schatting één op de honderdduizend
-mensen treft. Pharming zit in de waardeketen helemaal aan het eind: het ontwikkelt of licentieert
-het molecuul, regelt de productie via partners, doet de klinische studies, haalt de goedkeuring
-binnen en verkoopt zelf aan artsen en gespecialiseerde apotheken. De omzet ontstaat per
-verkochte behandeling en loopt in de Verenigde Staten vrijwel volledig via twee specialty
-pharmacies; er zijn geen abonnementen of langlopende contracten. Wat het bedrijf onderscheidt is
-niet schaal — het is klein — maar het feit dat het in twee kleine indicaties een product heeft
-dat concurrenten niet of nauwelijks kunnen kopiëren.
+Pharming maakt en verkoopt medicijnen voor mensen met een zeldzame ziekte. Het heeft er twee op de markt. RUCONEST is voor mensen met erfelijk angio-oedeem (HAE). Zij missen een werkend eiwit dat zwellingen afremt. Daardoor krijgen ze onverwachte zwellingen in gezicht, buik of keel, en een zwelling in de keel kan dodelijk zijn. RUCONEST vult dat eiwit aan via een infuus. Pharming wint het eiwit uit de melk van konijnen die daarvoor genetisch zijn aangepast. Andere bedrijven zuiveren het daarna en vullen het af in flesjes.
+
+Joenja (de stof heet leniolisib) is een pil voor mensen met APDS, een zeldzame afweerstoornis. Het is wereldwijd het enige middel dat daarvoor is goedgekeurd. Pharming huurt de rechten van Novartis en betaalt daar een deel van de omzet voor.
+
+Het bedrijf verkoopt vooral in de Verenigde Staten, goed voor 96% van de omzet in 2025. Het levert aan gespecialiseerde apotheken, die het middel naar de patiënt sturen. De verzekeraar betaalt. Er zijn geen contracten met vaste afname: elke levering is een losse verkoop. Bijzonder aan Pharming is de productie met konijnen, die niemand anders zo gebruikt. Dat is tegelijk een zwakte, want er is geen snelle vervanging als een schakel uitvalt.
 
 - **Geschiedenis:**
 
-Pharming werd in 1988 in Leiden opgericht als pionier in transgene biotechnologie. Wereldwijde
-bekendheid kwam op 16 december 1990 met de geboorte van Herman, de eerste transgene stier ter
-wereld, wiens nakomelingen menselijk lactoferrine in hun melk produceerden. Het bedrijf ging op
-16 juni 1999 naar de Amsterdamse beurs. De eerste vijftien jaar waren zwaar: de transgene
-technologie werkte, maar er kwam lang geen product uit, en begin deze eeuw kwam Pharming in
-ernstige financiële problemen nadat een samenwerkingspartner afhaakte. Het keerpunt was 2010,
-toen RUCONEST als eerste door een Nederlands biotechbedrijf zelf ontwikkelde therapie Europese
-goedkeuring kreeg; in 2014 volgde de FDA en de Amerikaanse lancering. Commercieel werd het pas
-serieus toen Pharming in december 2016 alle Noord-Amerikaanse rechten op RUCONEST terugkocht van
-Valeant voor US$60 miljoen vooraf plus tot US$65 miljoen aan mijlpalen — gefinancierd met EUR 104
-miljoen aan claimemissie, converteerbare obligaties en een lening tegen 8,25%. Vanaf dat moment
-verkocht Pharming zelf in de Verenigde Staten en schoot de omzet omhoog van EUR 16 miljoen (2016)
-naar EUR 135 miljoen (2018). In 2019 licentieerde Pharming leniolisib van Novartis, opende het
-een Amerikaans hoofdkantoor, en op 23 december 2020 kreeg het een tweede notering op Nasdaq. In
-maart 2023 keurde de FDA Joenja goed — het eerste medicijn ooit voor APDS. In 2023 droeg
-oprichter-CEO Sijmen de Vries het stokje over aan Fabrice Chouraqui. In 2025 nam Pharming het
-Zweedse Abliva over voor circa US$68 miljoen, waarmee napazimone (KL1333) voor mitochondriale
-ziekten aan de pijplijn werd toegevoegd, en werd het aandeel opgenomen in de AMX-index. In juli
-2026 volgde de eerste echte tegenslag onder de nieuwe CEO: de omzetverwachting ging met US$30
-miljoen omlaag door concurrentie voor RUCONEST in de Verenigde Staten.
+Pharming begon in 1988 in Leiden met een nieuw idee: dieren die via hun melk een medicijn maken. In 1990 werd stier Herman geboren, het eerste genetisch aangepaste rund ter wereld. In juni 1999 ging het bedrijf naar de Amsterdamse beurs. Daarna volgden vijftien moeilijke jaren, omdat er lang geen product kwam.
+
+Het keerpunt was RUCONEST. Europa keurde het in 2010 goed, de Verenigde Staten in 2014. In december 2016 kocht Pharming de Noord-Amerikaanse rechten terug van Valeant. Dat kostte 60 miljoen dollar vooraf en tot 65 miljoen aan latere betalingen. Vanaf dat moment verkocht het zelf. De omzet ging van 16 miljoen euro in 2016 naar 135 miljoen euro in 2018.
+
+In 2019 nam Pharming een licentie op leniolisib van Novartis. Eind 2020 kwam er een tweede notering op Nasdaq. In maart 2023 keurde de FDA, de Amerikaanse medicijnwaakhond, Joenja goed. In 2025 kocht Pharming het Zweedse Abliva, vooral voor napazimone, een middel in ontwikkeling tegen een zeldzame energieziekte van de cel.
+
+In maart 2025 volgde Fabrice Chouraqui topman Sijmen de Vries op, die het bedrijf zestien jaar leidde. Chouraqui vertrok al op 29 september 2026. Hij en het bestuur waren het niet eens over de uitvoering van de strategie. In 2026 verlaagde Pharming eerst de omzetverwachting met 30 miljoen dollar. Daarna kwam een sterk derde kwartaal. Op 25 november viel de productie van RUCONEST stil, omdat een test op steriel werken bij de afvuller mislukte. Vijf dagen later kwam de positieve CVID-uitslag.
 
 - **Bedrijfsmodel:**
 
-Pharming verdient geld met de verkoop van twee receptgeneesmiddelen tegen weesgeneesmiddel-
-prijzen. Er is geen terugkerende abonnementsomzet: elke verkochte dosis is een losse transactie,
-al is de onderliggende patiëntenpopulatie chronisch en dus relatief stabiel. RUCONEST leverde in
-2025 US$317,9 miljoen op (84,5% van de omzet), Joenja US$58,2 miljoen (15,5%). De brutomarge ligt
-rond 88%, want de productiekosten van een biologisch eiwit zijn laag ten opzichte van de prijs.
-De echte kosten zitten aan de commerciële en de onderzoekskant: US$131,0 miljoen marketing en
-verkoop en US$100,4 miljoen R&D in 2025. Het verdienmodel is dus: hoge marge per eenheid, kleine
-patiëntenpopulatie, en een kostenbasis die vrijwel vast is. Groei komt uit meer patiënten, nieuwe
-landen en nieuwe indicaties — niet uit prijsverhoging of volume-efficiëntie.
+Pharming verdient aan de verkoop van twee dure medicijnen. Het maken ervan kost weinig: van elke 100 dollar omzet bleef in 2025 na de productiekosten 88 dollar over (de brutomarge). De echte kosten zitten in verkoop, onderzoek en kantoor. Die waren in 2025 samen 311 miljoen dollar, tegen een brutowinst van 331 miljoen. Deze kosten zijn voor een groot deel vast. Valt er omzet weg, dan gaat dat dus bijna helemaal van de winst af. RUCONEST leverde in 2025 318 miljoen dollar op en Joenja 58 miljoen. De winst op RUCONEST betaalt het onderzoek voor de rest van het bedrijf. Voor de beslissing betekent dit dat een storing bij één product meteen het hele bedrijf raakt.
 
 - **IPO-context:**
 
-Pharming noteert sinds 16 juni 1999 aan Euronext Amsterdam en heeft sindsdien meermalen zwaar
-verwaterd om de kas te vullen: rond de terugkoop van de Noord-Amerikaanse RUCONEST-rechten in
-2016 kwamen er een claimemissie, twee soorten converteerbare obligaties en 88 miljoen warrants
-bij. De tweede notering op Nasdaq (ADS's, 23 december 2020) veranderde de kapitaalstructuur niet
-— het waren bestaande aandelen. De laatste grote kapitaalmarktactie was april 2024, toen
-converteerbare obligaties met looptijd tot 2029 werden geplaatst (US$104,5 miljoen opbrengst) en
-de oude lening voor US$134,9 miljoen werd teruggekocht.
+Pharming staat sinds 16 juni 1999 op de beurs in Amsterdam. Sindsdien gaf het vaak nieuwe aandelen uit om de kas te vullen. De grootste ronde hoorde bij de terugkoop van de Amerikaanse rechten in 2016. De Nasdaq-notering van december 2020 bracht geen nieuw geld op. In april 2024 verving Pharming een oude converteerbare lening door een nieuwe van 100 miljoen euro. Die loopt tot 25 april 2029 en kan worden omgezet in aandelen tegen 1,2271 euro. Het aantal aandelen steeg van 639 miljoen eind 2020 naar 708 miljoen half 2026.
 
-- **Klantprofiel:** B2B, extreem geconcentreerd, chronische patiëntenpopulatie
+- **Klantprofiel:** Pharming levert aan bedrijven, niet rechtstreeks aan patiënten. De kopers zijn gespecialiseerde Amerikaanse apotheken. De gebruikers zijn mensen met een levenslange ziekte. Bij RUCONEST gaat het vooral om patiënten met veel en zware aanvallen, die eerder andere middelen probeerden. Een jaar na de komst van de eerste pil is volgens Pharming nog ruim 90% van de actieve patiënten over. Bij Joenja kregen eind september 136 Amerikanen het middel betaald, 17% meer dan een jaar eerder. Buiten de Verenigde Staten waren dat er 75. Voor deze analyse is de trouw van de RUCONEST-patiënt het belangrijkste kenmerk, want die wordt nu getest.
 - **Oprichtingsjaar**: 1988
 - **IPO-datum**: 1999-06-16 (Euronext Amsterdam); 2020-12-23 (Nasdaq ADS)
 - **IPO-koers** (lokale valuta): —
-- **Personeel** (FTE): 415 per ultimo 2023 (laatste geverifieerde stand)
-- **Landen actief**: Verenigde Staten (kernmarkt), Duitsland, Verenigd Koninkrijk, Israël, Australië, Japan
-- **Klantconcentratie**: twee Amerikaanse specialty pharmacies waren in 2025 samen goed voor
-  US$290,9 miljoen ofwel **77% van de totale omzet** (2024: US$227,7 miljoen, eveneens 77%)
+- **Personeel** (FTE): 409 gemiddeld in 2025, waarvan 214 in Nederland en 147 in de Verenigde Staten (2024: 404)
+- **Landen actief**: Verenigde Staten, Verenigd Koninkrijk, Duitsland, Japan, Israël, Australië
+- **Klantconcentratie**: Twee Amerikaanse apotheken waren in 2025 samen goed voor 290,9 miljoen dollar, of 77% van de omzet. De ene kocht voor 156,2 miljoen en de andere voor 134,7 miljoen. In 2024 was het samen ook 77% en in 2023 83%. Hun inkoop maakt de kwartaalcijfers grillig. In het derde kwartaal van 2026 kocht één apotheek vroeg in. Dat gaf volgens het management ongeveer 9 van de 14 procentpunt groei bij RUCONEST.
 
 ### Geografische spreiding (omzet)
 
 | Regio | Omzet % | Valuta-exposure |
 |---|---|---|
-| Verenigde Staten | — | USD |
-| Overig | — | EUR, GBP, JPY, ILS, AUD |
+| Verenigde Staten | 96,2 | USD |
+| Europa en rest van de wereld | 3,8 | EUR, GBP, JPY en andere |
 
-**Toelichting geografie:** De exacte omzetsplitsing naar land staat in de segmentnoot van het
-20-F, maar die tabel rendert leeg in de XBRL-viewer en is dus niet geverifieerd; de cellen
-blijven daarom leeg. Wat wél hard is: 77% van de omzet loopt via twee Amerikaanse specialty
-pharmacies, en Pharming heeft in 2026 de verkoop van RUCONEST buiten de Verenigde Staten
-bewust beëindigd. Het bedrijf rapporteert sinds 2021 in dollars juist omdat de kasstromen
-overwegend in dollars ontstaan — dat is een natuurlijke hedge tegen de dollarkosten van de
-Amerikaanse verkooporganisatie, maar het betekent voor een Europese belegger dat zowel de
-omzet als de waarde in dollars luidt terwijl het aandeel in euro's noteert.
+**Toelichting geografie:** De cijfers zijn van boekjaar 2025. Pharming is dus bijna volledig afhankelijk van Amerikaanse prijzen en verzekeraars. De omzet is in dollars en het aandeel noteert in euro's. Een duurdere dollar helpt de Europese belegger. Een deel van de kosten is in euro's, dus een duurdere dollar helpt ook de winst. In 2026 stopte Pharming met RUCONEST buiten de Verenigde Staten. Die landen waren minder dan 2% van de omzet van het middel.
 
 ### Segmenten
 
 | Naam | Omzet % | Beschrijving |
 |---|---|---|
-| RUCONEST | 84,5 | Recombinante C1-esteraseremmer voor acute aanvallen van erfelijk angio-oedeem; verkocht sinds 2010 (EU) en 2014 (VS); in 2025 US$317,9 mln. |
-| Joenja (leniolisib) | 15,5 | Orale PI3K-delta-remmer, enige goedgekeurde therapie voor APDS; gelicentieerd van Novartis, FDA-goedkeuring maart 2023; in 2025 US$58,2 mln. |
+| RUCONEST | 84,5 | Infuus tegen acute zwellingen bij HAE; US$317,9 mln in 2025; patent verlopen op 7 oktober 2026 |
+| Joenja (leniolisib) | 15,5 | Pil tegen de afweerstoornis APDS; US$58,2 mln in 2025; patent tot juli 2036 |
+
+Over de laatste twaalf maanden was RUCONEST 80,5% (US$311,2 mln) en Joenja 19,5% (US$75,5 mln).
 
 ### Aandeelhouders (top 5)
 
 | Naam | Belang % | Type (oprichter / PE / institutioneel / retail) |
 |---|---|---|
-| BlackRock, Inc. | 3,02 | institutioneel |
-| Arrowstreet Capital LP | 2,99 | institutioneel |
-| Acadian Asset Management LLC | 2,98 | institutioneel |
-| Norges Bank Investment Management | 2,93 | institutioneel |
-| Deutsche Asset & Wealth Management | 2,13 | institutioneel |
+| JPMorgan Chase & Co. | 3,12 | institutioneel |
+| Société Générale S.A. | 3,11 | institutioneel |
+| Arrowstreet Capital, LP | 3,02 | institutioneel |
+| BlackRock, Inc. | 3,00 | institutioneel |
+| DWS Investment GmbH | 2,13 | institutioneel |
 
-- **Institutioneel eigendomstrend:** Het aandeelhouderschap is uitzonderlijk versnipperd. Volgens
-  Simply Wall St houden instellingen samen 20,8%, individuele insiders 1,58% en het brede publiek
-  77,6%; de top-25 heeft samen 26,4%. Er is dus geen controlerende partij en geen ankeraandeelhouder
-  die het management corrigeert. Een trendoordeel (stijgend of dalend) kan ik niet onderbouwen
-  omdat ik geen tijdreeks uit het AFM-register heb kunnen openen.
+- **Institutioneel eigendomstrend:** Stabiel en erg versnipperd. Volgens het 20-F bezat per 31 maart 2026 niemand meer dan 5%. Er is dus geen grote eigenaar die het bestuur bijstuurt. Banken als JPMorgan en Goldman Sachs meldden in december kleine schuivingen. Dat zijn meestal handelsposities. Citadel vergrootte begin december zijn positie op koersdaling naar 1,02%.
 
 ---
 
 ## 3. Financieel — historische data (10 jaar + TTM)
 
-> **Valuta-breuk — lees dit eerst.** Pharming heeft per 1 januari 2021 de rapportagevaluta
-> gewijzigd van euro naar US dollar en heeft daarbij alleen 2020 herrekend. Voor 2015 tot en met
-> 2019 bestaan er geen door het bedrijf gepubliceerde dollarcijfers. Ik reken die jaren **niet**
-> zelf om — een zelfgekozen wisselkoers is een verzonnen getal. In plaats daarvan staan hieronder
-> twee tabellen: de dollarreeks 2020-2025 (plus TTM) en de eurorekening 2015-2020. Boekjaar 2020
-> komt in beide voor en dient als brug: EUR 185,7 mln omzet werd US$212,2 mln, een impliciete
-> koers van 1,143.
+> **Twee valuta.** Pharming rapporteert sinds 2021 in dollars. Voor 2019 en 2020 bestaan officiële dollarcijfers in de latere jaarverslagen. Voor 2016 tot en met 2018 zijn er alleen eurocijfers. Ik reken die niet zelf om. Daarom staan er twee tabellen.
 
-### Resultatenrekening A — zoals gerapporteerd in **US$ mln** (2020-2025 + TTM)
+### Resultatenrekening A (US$ mln, 2019-2025 en TTM)
 
 | Jaar | Omzet | Omzetgroei % | Brutowinst | Brutomarge % | EBIT | EBIT-marge % | EBITDA | EBITDA-marge % | Nettowinst | Nettomarge % | EPS | EPS-groei % | Aandelen mln |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2020 | 212,2 | — | 188,6 | 88,9 | 76,3 | 35,9 | — | — | 37,7 | 17,8 | 0,058 | — | 638,8 |
-| 2021 | 198,9 | −6,3 | 177,7 | 89,4 | 13,6 | 6,8 | — | — | 16,0 | 8,0 | 0,025 | −56,9 | 648,7 |
-| 2022 | 205,6 | +3,4 | 188,1 | 91,5 | 18,2 | 8,9 | — | — | 13,7 | 6,7 | 0,021 | −16,0 | — |
-| 2023 | 245,3 | +19,3 | 220,1 | 89,7 | −5,4 | −2,2 | 10,5 | 4,3 | −10,5 | −4,3 | −0,016 | n.v.t. | — |
-| 2024 | 297,2 | +21,2 | 261,8 | 88,1 | −8,6 | −2,9 | 7,4 | 2,5 | −11,8 | −4,0 | −0,018 | n.v.t. | — |
-| 2025 | 376,1 | +26,6 | 330,6 | 87,9 | 25,8 | 6,9 | 37,1 | 9,9 | 2,5 | 0,7 | 0,004 | n.v.t. | 701,7 |
-| TTM | 366,5 | −2,6 | — | — | 18,4 | 5,0 | 29,9 | 8,2 | 9,2 | 2,5 | — | — | 707,8 |
+| 2019 | 189,4 | — | 165,5 | 87,4 | 68,2 | 36,0 | 74,0 | 39,1 | 40,6 | 21,4 | 0,065 | — | 626,3 |
+| 2020 | 212,2 | +12,0 | 188,6 | 88,9 | 76,3 | 35,9 | 84,6 | 39,9 | 37,7 | 17,8 | 0,058 | −10,8 | 636,3 |
+| 2021 | 198,9 | −6,3 | 177,7 | 89,4 | 13,6 | 6,8 | 33,2 | 16,7 | 16,0 | 8,0 | 0,025 | −56,9 | 642,0 |
+| 2022 | 205,6 | +3,4 | 188,1 | 91,5 | 18,2 | 8,9 | 31,4 | 15,3 | 13,7 | 6,7 | 0,021 | −16,0 | 648,7 |
+| 2023 | 245,3 | +19,3 | 220,1 | 89,7 | −5,4 | −2,2 | 10,5 | 4,3 | −10,5 | −4,3 | −0,016 | n.v.t. | 657,0 |
+| 2024 | 297,2 | +21,1 | 261,8 | 88,1 | −8,6 | −2,9 | 7,4 | 2,5 | −11,8 | −4,0 | −0,018 | n.v.t. | 671,3 |
+| 2025 | 376,1 | +26,6 | 330,6 | 87,9 | 25,8 | 6,9 | 37,1 | 9,9 | 2,5 | 0,7 | 0,004 | n.v.t. | 688,8 |
+| TTM | 386,7 | +2,8 | 329,1 | 85,1 | 32,5 | 8,4 | 44,5 | 11,5 | 24,2 | 6,3 | 0,034 | — | 707,8 |
 
-*Afschrijvingen (en dus EBITDA) zijn alleen voor 2023-2025 apart gepubliceerd; voor 2020-2022 is
-de post niet uit een geopende bron te halen en blijft de cel leeg. Het gewogen gemiddeld aantal
-aandelen wordt niet in de geopende bronnen getoond; de kolom bevat het aantal uitstaande aandelen
-ultimo periode waar dat wél is gepubliceerd.*
+*Aandelen: gewogen gemiddelde per jaar; bij TTM het aantal per 30-06-2026. EBITDA is het bedrijfsresultaat plus de regel "afschrijving, amortisatie en bijzondere waardevermindering" uit het kasstroomoverzicht. De groei bij TTM is ten opzichte van boekjaar 2025.*
 
-### Resultatenrekening B — zoals gerapporteerd in **EUR mln** (2015-2020)
+### Resultatenrekening B (EUR mln, 2016-2020)
 
 | Jaar | Omzet | Omzetgroei % | Brutowinst | Brutomarge % | EBIT | EBIT-marge % | Nettowinst | Nettomarge % | EPS | Aandelen mln (gew. gem.) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2015 | 10,8 | — | 6,0 | 55,7 | −12,8 | −118,5 | −10,0 | −92,0 | −0,024 | — |
-| 2016 | 15,9 | +46,6 | 11,2 | 70,5 | −11,5 | −72,7 | −17,5 | −110,5 | −0,042 | — |
+| 2016 | 15,9 | — | 11,2 | 70,5 | −11,5 | −72,7 | −17,5 | −110,5 | −0,042 | — |
 | 2017 | 89,6 | +464,6 | 77,2 | 86,1 | 21,9 | 24,4 | −76,2 | −85,1 | −0,152 | — |
-| 2018 | 135,1 | +50,8 | 113,0 | 83,6 | 38,0 | 28,1 | 25,0 | 18,5 | 0,041 | 621,5 |
-| 2019 | 169,0 | +25,1 | 147,7 | 87,4 | 60,9 | 36,0 | 36,2 | 21,4 | 0,058 | 631,3 |
-| 2020 | 185,7 | +9,9 | 165,1 | 88,9 | 67,4 | 36,3 | 32,7 | 17,6 | 0,051 | — |
+| 2018 | 135,1 | +50,8 | 113,0 | 83,6 | 38,0 | 28,1 | 25,0 | 18,5 | 0,041 | 606,6 |
+| 2019 | 169,0 | +25,1 | 147,7 | 87,4 | 60,9 | 36,0 | 36,2 | 21,4 | 0,058 | 626,3 |
+| 2020 | 185,7 | +9,9 | 165,1 | 88,9 | 66,7 | 35,9 | 33,0 | 17,8 | 0,051 | 636,3 |
 
 - **Toelichting resultaten:**
 
-Pharming heeft in tien jaar drie totaal verschillende gedaanten gehad. Tot en met 2016 was het een
-verlieslatend onderzoeksbedrijf met minder dan EUR 16 miljoen omzet. Vanaf de terugkoop van de
-Amerikaanse RUCONEST-rechten eind 2016 ontplofte de omzet — plus 465% in 2017 — en werd Pharming
-kortstondig een uitzonderlijk winstgevend bedrijf: in 2019 en 2020 lag de EBIT-marge boven de 36%.
-Het enorme nettoverlies van 2017 was geen operationeel probleem maar een boekhoudkundige
-afrekening van EUR 107,6 miljoen aan financieringslasten en derivatenherwaardering op de
-financiering van die overname. Sinds 2021 is de derde fase begonnen: de omzet groeide door naar
-US$376 miljoen, maar de marge stortte in van 35,9% (2020) naar rond nul in 2023 en 2024, omdat
-Pharming zwaar investeerde in de lancering van Joenja en in onderzoek. 2025 was een herstel — EBIT
-US$25,8 miljoen — maar het lopende jaar valt alweer terug: de omzet daalde in de eerste helft van
-2026 met 6% en het operationele resultaat werd opnieuw negatief.
+Pharming had drie gezichten in tien jaar. Tot 2016 was het een klein bedrijf met verlies. Van 2017 tot 2020 groeide het hard en hield het van elke 100 dollar omzet 36 dollar over als bedrijfsresultaat. Sinds 2021 groeit de omzet wel, maar de winst niet. De uitgaven aan Joenja en onderzoek aten die op. In 2023 zat er bovendien een eenmalige bate van 21 miljoen dollar in, uit de verkoop van een voorrangsbewijs bij de FDA. Zonder die bate was het verlies groter.
 
-- **Omzet-CAGR**: +12,1% over 2020-2025 (in US$). Ter vergelijking: +76,5% over 2015-2020 in euro's,
-  maar dat cijfer zegt vooral iets over het startpunt bijna nul.
+De laatste twaalf maanden zijn beter: 32,5 miljoen dollar bedrijfsresultaat, tegen 25,8 miljoen in 2025. In de eerste negen maanden van 2026 zat daar nog 10,0 miljoen dollar aan afgeboekte voorraad in. Dat noemt Pharming eenmalig, maar ook in 2024 en 2025 werd er voorraad afgeboekt. Ik tel het daarom niet terug.
+
+- **Omzet-CAGR**: +12,1% per jaar over 2020-2025 (in dollars)
 
 ### Kasstromen (US$ mln)
 
-| Jaar | CFO | Capex | FCF | FCF na SBC | FCF/aandeel | FCF-marge % | FCF-groei % | FCF-conversie % | SBC | Dividend totaal | Aandeleninkoop |
+| Jaar | CFO | Capex | FCF | FCF na SBC | FCF na SBC per aandeel (US$) | FCF-marge na SBC % | FCF-groei % | FCF-conversie % | SBC | Dividend totaal | Aandeleninkoop |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2020 | 83,6 | 4,66 | 79,0 | 72,4 | 0,113 | 34,1 | — | 209 | 6,54 | 0 | 0 |
+| 2019 | 74,1 | 2,65 | 71,5 | 67,2 | 0,107 | 35,5 | — | 176 | 4,29 | 0 | 0 |
+| 2020 | 83,6 | 4,66 | 79,0 | 72,4 | 0,114 | 34,1 | +10,4 | 209 | 6,54 | 0 | 0 |
 | 2021 | 37,8 | 10,74 | 27,1 | 18,0 | 0,028 | 9,1 | −65,7 | 169 | 9,06 | 0 | 0 |
-| 2022 | 22,5 | 1,38 | 21,1 | — | — | — | −22,2 | 154 | — | 0 | 0 |
-| 2023 | −17,3 | 1,46 | −18,8 | −28,0 | −0,040 | −11,4 | n.v.t. | 178 | 9,25 | 0 | 0 |
-| 2024 | −1,8 | 0,80 | −2,6 | −13,8 | −0,020 | −4,7 | n.v.t. | 22 | 11,25 | 0 | 0 |
-| 2025 | 54,7 | 0,76 | 54,0 | 40,2 | 0,057 | 10,7 | n.v.t. | 2.126 | 13,77 | 0 | 0 |
-| TTM | 35,0 | 0,65 | 34,4 | 20,4 | 0,029 | 5,6 | −36,3 | 372 | 14,0* | 0 | 0 |
-
-*SBC voor de TTM-periode is niet apart gepubliceerd; ik gebruik het jaarcijfer 2025 als
-benadering en markeer dat als zodanig — het is geen bronvermelding.*
+| 2022 | 22,5 | 1,38 | 21,1 | 14,7 | 0,023 | 7,1 | −22,2 | 154 | 6,39 | 0 | 0 |
+| 2023 | −17,3 | 1,44 | −18,7 | −28,0 | −0,043 | −11,4 | n.v.t. | n.v.t. | 9,25 | 0 | 0 |
+| 2024 | −1,8 | 0,79 | −2,6 | −13,8 | −0,021 | −4,7 | n.v.t. | n.v.t. | 11,25 | 0 | 0 |
+| 2025 | 54,7 | 0,75 | 54,0 | 40,2 | 0,058 | 10,7 | n.v.t. | 2.126 | 13,77 | 0 | 0 |
+| TTM | 35,4 | 0,87 | 34,5 | 21,6 | 0,031 | 5,6 | −36,1 | 143 | 12,86 | 0 | 0 |
 
 - **Toelichting kasstromen:**
 
-De kasstroom van Pharming schommelt heftiger dan de winst, en dat vraagt uitleg omdat de swings
-groter zijn dan 15% per jaar. In 2023 sloeg de operationele kasstroom om van plus US$22,5 miljoen
-naar min US$17,3 miljoen. Twee posten verklaren dat vrijwel volledig: de voorraden namen met
-US$14,4 miljoen toe en de vorderingen met US$18,5 miljoen, allebei het gevolg van de Joenja-
-lancering — je moet product op de plank leggen en aan apotheken leveren voordat je betaald krijgt.
-Dat is dus opbouw van werkkapitaal, geen verslechtering van de onderliggende verdiencapaciteit.
-In 2024 bleef de kasstroom licht negatief doordat er US$15,6 miljoen belasting werd betaald tegen
-een boekhoudkundige last van maar US$3,3 miljoen. In 2025 draaide alles de goede kant op: de
-betaalde belasting viel terug naar US$4,6 miljoen, de schulden aan leveranciers stegen met US$14,1
-miljoen en de kasstroom sprong naar US$54,7 miljoen. Wie dat cijfer als de nieuwe norm neemt,
-vergist zich: ongeveer US$10 miljoen kwam uit gunstig werkkapitaal en nog eens US$5 miljoen uit
-een tijdelijk lage kasbelasting.
+De vrije kasstroom is het geld dat overblijft na alle kosten en investeringen. Ik trek ook de aandelen af die personeel krijgt (SBC), want die kosten de aandeelhouder geld. De kasstroom schommelt sterk. In 2023 en 2024 was hij negatief, door voorraad voor Joenja, hogere kosten en een belastingbetaling van 15,6 miljoen dollar. In 2025 was hij 40 miljoen, mede doordat rekeningen later werden betaald. In de laatste twaalf maanden daalde hij naar 22 miljoen. De oorzaak is vooral tijdelijk: in de eerste negen maanden van 2026 ging 25 miljoen dollar naar werkkapitaal, zoals nog te ontvangen geld van apotheken. Onder die schommeling verdient het bedrijf ongeveer 30 miljoen dollar per jaar. Dat was de stand van vóór de productiestop.
 
-**Normalisatie van de kasbelasting (METHODE regel 5).** De betaalde winstbelasting is bij Pharming
-structureel losgekoppeld van de belastinglast: 2023 US$0,7 mln betaald tegen een belastingbate;
-2024 US$15,6 mln betaald tegen US$3,3 mln last; 2025 US$4,6 mln betaald tegen US$10,3 mln last.
-Over drie jaar is er US$20,8 miljoen kas afgedragen op een cumulatief resultaat vóór belasting van
-min US$7,7 miljoen. Het bedrijf heeft bovendien US$31,0 miljoen aan actieve belastinglatenties op
-de balans staan. Ik reken in de waardering daarom met een **genormaliseerd effectief tarief van
-25%** op EBIT in plaats van met de betaalde kasbelasting van enig afzonderlijk jaar. Zonder die
-correctie zou 2025 een vrije kasstroom laten zien die ongeveer US$5,7 miljoen te hoog is.
+**Kasbelasting (METHODE regel 5).** Over 2023 tot en met 2025 betaalde Pharming 20,8 miljoen dollar belasting. De last in de boeken was 12,2 miljoen. In de laatste twaalf maanden betaalde het 7,8 miljoen, tegen een last van 10,1 miljoen. De betalingen lopen dus niet gelijk met de winst. Ik reken daarom met het Nederlandse tarief van 25,8% over het bedrijfsresultaat. Dat is 8,4 miljoen dollar per jaar, dicht bij wat er nu echt wordt betaald.
 
-**Signaalcheck.** Twee van de drie waarschuwingssignalen uit METHODE zijn aanwezig: de accruals
-werden in 2025 sterk negatief (−11,6%) en de FCF-conversie schoot naar 2.126% doordat de winst bijna
-nul was terwijl de kasstroom US$54 miljoen bedroeg. Beide wijzen op hetzelfde: winst en kasstroom
-lopen uiteen, met belasting en werkkapitaal als oorzaak. Vandaar de correctie hierboven.
+### Balans-ratio's (US$ mln, 2019-2025 en 30-09-2026)
 
-### Balans-ratio's (US$ mln, 2020-2025)
+| Jaar | Nettoschuld | Nettoschuld/EBITDA | Eigen vermogen | ROE % | ROIC % | ROCE % | Current ratio | Solvabiliteit % | Goodwill % van EV | Working capital | Bruto schuld |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2019 | — | — | 117,4 | 34,5 | — | 48,2 | 1,05 | 45,9 | 0 | 5,2 | — |
+| 2020 | −43,2 | −0,5 | 183,4 | 20,6 | 40,3 | 22,3 | 3,43 | 43,8 | 0 | 186,4 | 162,0 |
+| 2021 | −30,2 | −0,9 | 192,9 | 8,3 | 6,2 | 3,9 | 5,33 | 48,6 | 0 | 202,7 | 161,8 |
+| 2022 | −40,6 | −1,3 | 204,6 | 6,7 | 8,2 | 5,0 | 4,65 | 48,1 | 0 | 217,8 | 166,7 |
+| 2023 | −41,9 | −4,0 | 218,8 | −4,8 | −2,3 | −1,4 | 4,06 | 47,3 | 0 | 238,4 | 171,5 |
+| 2024 | −55,6 | −7,5 | 221,1 | −5,4 | −3,9 | −2,6 | 3,77 | 55,3 | 0 | 204,6 | 112,3 |
+| 2025 | −63,3 | −1,7 | 277,1 | 0,9 | 9,0 | 6,7 | 2,59 | 55,4 | — | 183,7 | 115,8 |
+| TTM | −75,0 | −1,7 | 291,2 | 8,3 | 11,2 | 8,2 | 3,23 | 58,6 | 0,4 | 222,4 | 114,5 |
 
-| Jaar | Nettoschuld | Nettoschuld/EBITDA | Eigen vermogen | ROE % | ROIC % | ROCE % | Current ratio | Solvabiliteit % | Immat. activa % van activa | Bruto schuld |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 2020 | −43,2 | — | 183,4 | 20,6 | 40,8 | — | — | 43,8 | — | 162,0 |
-| 2021 | −30,2 | — | 192,9 | 8,3 | 6,3 | — | — | 48,6 | — | 161,8 |
-| 2022 | −40,6 | — | 204,6 | 6,7 | 8,3 | — | — | 48,1 | — | 166,7 |
-| 2023 | −41,9 | −4,0 | 219,2 | −4,8 | −2,3 | — | — | 47,5 | — | 171,5 |
-| 2024 | −55,6 | −7,5 | 221,1 | −5,4 | −3,9 | — | — | 55,3 | 15,3 | 112,3 |
-| 2025 | −63,3 | −1,7 | 277,1 | 0,9 | 9,1 | — | 2,59 | 55,4 | 27,1 | 115,8 |
-
-*ROCE is niet ingevuld omdat ik voor de jaren zonder gepubliceerde afschrijvingen geen consistente
-noemer kan opbouwen; ROIC is berekend als EBIT × (1 − 25%) gedeeld door eigen vermogen plus bruto
-schuld minus kas en marketable securities.*
-
-### Balans-ratio's (EUR mln, 2015-2019)
-
-| Jaar | Totale activa | Eigen vermogen | Kas | Leningen (bruto) | Solvabiliteit % |
-|---|---|---|---|---|---|
-| 2015 | 57,7 | 23,8 | 31,6 | 14,8 | 41,3 |
-| 2016 | 126,8 | 27,5 | 31,9 | 66,5 | 21,7 |
-| 2017 | 166,2 | 16,1 | 58,7 | 81,6 | 9,7 |
-| 2018 | 214,6 | 61,8 | 80,3 | 72,5 | 28,8 |
-| 2019 | 228,2 | 104,7 | 66,3 | 45,6 | 45,9 |
+*Een negatieve nettoschuld betekent meer kas dan schuld. Bruto schuld is de converteerbare lening plus huurverplichtingen. ROIC is het bedrijfsresultaat na 25,8% belasting, gedeeld door eigen vermogen plus nettoschuld. ROCE is het bedrijfsresultaat gedeeld door activa min kortlopende schulden. Voor 2016 tot en met 2018 zijn de balanscijfers alleen in euro bekend: eigen vermogen 27,5, 16,1 en 61,8 miljoen; leningen 66,5, 81,6 en 72,5 miljoen.*
 
 - **Toelichting balans:**
 
-De balans is Pharmings sterkste kaart en tegelijk het bewijs hoe ver het bedrijf is gekomen. In
-2017 was de solvabiliteit 9,7% en stond er EUR 81,6 miljoen aan dure leningen tegenover EUR 16,1
-miljoen eigen vermogen; eind 2025 is het eigen vermogen US$277,1 miljoen en de solvabiliteit 55,4%.
-Belangrijk is het onderscheid tussen bruto en netto: de bruto schuld liep in 2025 licht op van
-US$112,3 naar US$115,8 miljoen doordat de converteerbare obligaties aangroeien, maar de
-**nettokaspositie verbeterde tegelijk van US$55,6 naar US$63,3 miljoen**. Wie alleen naar de bruto
-schuld kijkt, ziet dus ten onrechte een verslechtering. De enige echte schuldpost is de
-converteerbare obligatielening die in 2029 vervalt; met een rentedekking van 1,4 keer de EBIT in
-2025 is dat geen comfortabele buffer, maar de kaspositie van US$179 miljoen dekt de lening ruim.
-De keerzijde: door de Abliva-overname bestaat inmiddels 27,1% van de activa uit immateriële activa,
-waarvan US$61,1 miljoen puur het nog niet goedgekeurde middel napazimone is — een afboekingsrisico
-als de studie in 2027 faalt.
+De balans is sterk en dat is nu belangrijk. Eind september had Pharming 189,6 miljoen dollar aan vrij beschikbare kas. De bruto schuld was 114,5 miljoen, waarvan 99,9 miljoen de converteerbare lening. Per saldo is er 75 miljoen meer kas dan schuld, tegen 63 miljoen eind 2025. De bruto schuld veranderde nauwelijks. De lening hoeft pas op 25 april 2029 terug. In de voorwaarden die ik heb gelezen, staat geen recht voor houders om eerder geld te vragen.
 
-### Kapitaalstructuur huidig (30 juni 2026, US$ mln)
+De voorraad stond voor 58,0 miljoen in de boeken. Eind 2025 was ruim 70% daarvan nog niet af. Worden partijen afgekeurd, dan volgt een afboeking. Verder staat het middel napazimone voor een groot deel van de 125,7 miljoen dollar aan immateriële activa. Ook dat kan worden afgeboekt als de studie mislukt.
 
-- **Nettoschuld (huidig)**: −43,9 (nettokaspositie)
-- **Bruto schuld**: 115,6
-- **Cash & equivalents**: 158,3 (plus marketable securities 1,2; totaal 159,5)
-- **Lease-verplichtingen (IFRS-16)**: 17,7 (stand 31-12-2025; per halfjaar niet uitgesplitst)
-- **Gemiddelde rente %**: 5,6 (US$5,067 mln betaalde rente 2025 op gemiddelde boekwaarde US$90,3 mln)
-- **Rente-dekking (EBIT/rente)**: 1,42× (2025)
-- **Schuldvervaldatum**: converteerbare obligaties met einddatum 2029, geplaatst april 2024
+### Kapitaalstructuur huidig (30 september 2026, US$ mln)
+
+- **Nettoschuld (huidig)**: −75,0 (meer kas dan schuld)
+- **Bruto schuld**: 114,5
+- **Cash & equivalents**: 189,6 (plus 1,4 vastgezette kas, niet meegeteld)
+- **Lease-verplichtingen (IFRS-16)**: 14,6
+- **Gemiddelde rente %**: 10,7 (US$9,7 mln rente en aangroei over gemiddeld US$90,2 mln boekwaarde in 2025; de coupon zelf is 4,5%)
+- **Rente-dekking (EBIT/rente)**: 2,4× (2025: US$25,8 mln tegen US$10,7 mln rente op lening en huur)
+- **Schuldvervaldatum**: 25 april 2029, €100 mln
+
+**Hoe lang houdt de kas het uit zonder RUCONEST?** Dit is mijn eigen som. Joenja levert ongeveer 21 miljoen dollar omzet per kwartaal, of 17 miljoen brutowinst. De overige kosten zijn rond 78 miljoen per kwartaal. Zonder RUCONEST gaat er dan per kwartaal 50 tot 55 miljoen dollar uit de kas. De kas van 190 miljoen is dan na drie tot vier kwartalen op, als het bedrijf niet snijdt. In werkelijkheid zal het eerder snijden.
 
 ### Non-GAAP / aanpassingen
 - **Gebruikt?** false
-- **Welke aanpassingen**: Pharming rapporteert uitsluitend onder IFRS en publiceert geen adjusted
-  earnings. Wel worden in het persbericht "operating expenses" apart geguideerd (exclusief
-  kostprijs omzet); dat is een presentatiekeuze, geen alternatieve winstmaatstaf.
-- **Waarom**: n.v.t.
+- **Welke aanpassingen**: Sinds 2025 toont Pharming ook een "aangepast bedrijfsresultaat" en een aangepaste EBITDA. Over negen maanden 2026 is dat 38,0 miljoen dollar, tegen 26,3 miljoen volgens de boekhoudregels. Het verschil is 10,0 miljoen afgeboekte voorraad en 1,7 miljoen voor de sluiting van een locatie in Frankrijk.
+- **Waarom**: Ik gebruik alleen de cijfers volgens de boekhoudregels, omdat voorraadafboekingen elk jaar terugkomen (2024: 4,8 miljoen, 2025: 2,7 miljoen).
 
 ### Earnings quality
 
-| Jaar | Accruals ratio % | Non-GAAP verschil % | SBC % van FCF |
-|---|---|---|---|
-| 2021 | −5,4 | 0 | 33,4 |
-| 2022 | −2,1 | 0 | — |
-| 2023 | +1,5 | 0 | n.v.t. (FCF negatief) |
-| 2024 | −2,3 | 0 | n.v.t. (FCF negatief) |
-| 2025 | −11,6 | 0 | 25,5 |
+| Jaar | Accruals ratio % | Non-GAAP verschil % | SBC % van FCF | Betaalde belasting | Belastinglast |
+|---|---|---|---|---|---|
+| 2021 | −5,4 | 0 | 33,4 | 0,0 | 7,1 |
+| 2022 | −2,1 | 0 | 30,3 | 1,2 | 1,3 |
+| 2023 | +1,5 | 0 | n.v.t. | 0,7 | −1,5 |
+| 2024 | −2,3 | 0 | n.v.t. | 15,6 | 3,3 |
+| 2025 | −11,6 | 0 | 25,5 | 4,6 | 10,3 |
+| TTM | −2,2 | 0 | 37,3 | 7,8 | 10,1 |
 
 - **Toelichting earnings quality:**
 
-De winstkwaliteit is op het eerste gezicht goed: de accruals-ratio is in vier van de vijf jaren
-negatief, wat betekent dat de kasstroom hoger uitkomt dan de boekwinst — conservatief dus. Maar de
-−11,6% van 2025 is geen kwaliteitssignaal; die ontstaat doordat de winst bijna nul was terwijl de
-kasstroom werd opgeblazen door werkkapitaal en een lage kasbelasting. Pharming rapporteert geen
-adjusted winst, wat een pluspunt is: er valt niets weg te definiëren. De belangrijkste
-kwaliteitskwestie is de aandelencompensatie. Die bedroeg in 2025 US$13,8 miljoen, ofwel 25,5% van de
-vrije kasstroom en 1,6% van de beurswaarde. Dat is een reële kostenpost voor aandeelhouders en ik
-trek hem in de hele waardering af.
+Deze toets vraagt of de winst ook echt als geld binnenkomt. De accruals ratio vergelijkt winst met kasstroom. Een negatief getal is goed: er komt meer geld binnen dan er winst wordt geboekt. Dat was in vijf van de zes perioden zo. De uitschieter van −11,6% in 2025 komt door uitgestelde betalingen en moet je niet als normaal zien. Een punt van zorg is de beloning in aandelen. Die is 12,9 miljoen dollar per jaar, of 1,6% van de beurswaarde. Voor de beslissing betekent dit: de winst is echt, maar klein en schommelend.
 
-### Rendementsindicatoren (US$, ROIC vs. WACC)
+### Rendementsindicatoren (ROIC tegen WACC)
 
 | Jaar | ROIC % | WACC % (schatting) | Spread (pp) | Oordeel |
 |---|---|---|---|---|
-| 2020 | 40,8 | 10,4 | +30,4 | uitzonderlijke waardecreatie |
-| 2021 | 6,3 | 10,4 | −4,2 | waardevernietiging |
-| 2022 | 8,3 | 10,4 | −2,1 | waardevernietiging |
-| 2023 | −2,3 | 10,4 | −12,7 | waardevernietiging |
-| 2024 | −3,9 | 10,4 | −14,3 | waardevernietiging |
-| 2025 | 9,1 | 10,4 | −1,4 | net onder de kostenvoet |
+| 2020 | 40,3 | 11,6 | +28,7 | ruim boven de kosten |
+| 2021 | 6,2 | 11,6 | −5,4 | onder de kosten |
+| 2022 | 8,2 | 11,6 | −3,4 | onder de kosten |
+| 2023 | −2,3 | 11,6 | −13,9 | onder de kosten |
+| 2024 | −3,9 | 11,6 | −15,5 | onder de kosten |
+| 2025 | 9,0 | 11,6 | −2,6 | onder de kosten |
+| TTM | 11,2 | 11,6 | −0,5 | net onder de kosten |
 
 - **Toelichting rendement:**
 
-Dit is de scherpste conclusie van de hele financiële analyse. In 2020 verdiende Pharming ruim
-40% op zijn geïnvesteerde kapitaal tegen een kapitaalkostenvoet van ongeveer 10% — dat is precies
-het soort spread waar een moat zichtbaar wordt. Sinds 2021 is die spread **vijf jaar op rij
-negatief**. Pharming heeft in die periode fors geïnvesteerd in de lancering van Joenja en in
-onderzoek, maar het rendement daarop is nog niet zichtbaar: zelfs in het herstelde jaar 2025 komt
-het rendement op geïnvesteerd kapitaal met 9,1% net onder de kapitaalkosten uit. Een bedrijf dat
-structureel onder zijn kapitaalkosten verdient, vernietigt waarde terwijl het groeit — en dat is
-wat de omzetgroei van 12% per jaar sinds 2020 tot dusver heeft opgeleverd. De ROIC-WACC-spread is
-in deze analyse dan ook de belangrijkste verklaring voor de lage scores op moat en Buffett.
+ROIC is wat een bedrijf per jaar verdient op het geld dat erin zit. De WACC is wat dat geld minstens moet opleveren, hier 11,6%. Alleen als de ROIC hoger is, maakt groei het bedrijf meer waard. In 2020 was de ROIC 40%. Daarna lag hij vijf jaar onder de WACC. In de laatste twaalf maanden kwam hij op 11,2% en was het gat bijna dicht. Dat herstel was echt, maar het leunt op RUCONEST. Valt dat middel een paar kwartalen weg, dan zakt de ROIC in 2027 onder nul.
 
-### Waarderingsratio's (peildatum 17-08-2026)
+### Waarderingsratio's (peildatum 24-12-2026)
 
 | Ratio | Waarde | Toelichting |
 |---|---|---|
-| P/E (TTM) | 90,8 | winst TTM US$9,2 mln |
-| P/E forward | — | consensus-EPS niet betrouwbaar te herleiden naar gewoon aandeel |
-| P/FCF (na SBC, TTM) | 41,2 | FCF na SBC US$20,4 mln |
-| FCF-rendement (na SBC) | 2,43% | |
-| EV/EBITDA (TTM) | 26,6 | EBITDA US$29,9 mln |
-| EV/Omzet (TTM) | 2,17 | |
-| P/B | 3,03 | eigen vermogen per 31-12-2025 |
-| PEG | >4 | P/E 90,8 tegen een winstgroei die momenteel negatief is |
+| P/E (TTM) | 32,4 | nettowinst US$24,2 mln |
+| P/E forward 2026 / 2027 | 34,2 / 41,0 | consensus MarketScreener (AGGREGATOR) |
+| P/FCF (na SBC, TTM) | 36,3 | FCF na SBC US$21,6 mln |
+| FCF-rendement (na SBC) | 2,8% | tegen 5,0% op een Amerikaanse staatslening |
+| EV/EBITDA (TTM) | 16,0 | ondernemingswaarde US$709,5 mln, EBITDA US$44,5 mln |
+| EV/Omzet (TTM) | 1,83 | |
+| P/B | 2,69 | eigen vermogen US$291,2 mln |
+| PEG | n.v.t. | consensus verwacht in 2027 lagere winst per aandeel |
 | Dividendrendement | 0% | |
 
 - **Toelichting waardering:**
 
-Pharming is niet op elke maatstaf duur. Op 2,2 keer de omzet en 41 keer de vrije kasstroom na
-aandelencompensatie betaal je voor een bedrijf met 88% brutomarge geen extreme prijs, en het
-aandeel staat 44% onder de top van de afgelopen twaalf maanden. Maar op winst is het aandeel met
-een koers-winstverhouding van 91 en een EV/EBITDA van 27 wel degelijk hoog gewaardeerd, en dat is
-de eerlijker maatstaf, want de vrije kasstroom van 2025 was opgeblazen door werkkapitaal en een
-tijdelijk lage belastingafdracht. Een historisch tienjaarsgemiddelde van deze ratio's heb ik niet
-opgenomen: de winst was in vier van de tien jaren negatief, waardoor een gemiddelde P/E geen
-betekenis heeft.
+Je betaalt 32 keer de jaarwinst en 36 keer de vrije kasstroom. In augustus was dat nog 91 keer de winst. Het aandeel werd dus goedkoper op winst, terwijl de koers ongeveer gelijk bleef. Dat komt door de betere cijfers. Toch is 32 keer veel voor een winst die in 2027 waarschijnlijk daalt. De vrije kasstroom geeft 2,8% per jaar, tegen 5,0% op een Amerikaanse staatslening zonder risico. Een gemiddelde over tien jaar heeft geen zin, want in vier van die tien jaar was er verlies.
 
 ### Sector-KPI's
 
-| KPI | Eenheid | 2021 | 2022 | 2023 | 2024 | 2025 |
-|---|---|---|---|---|---|---|
-| R&D als % van omzet | % | 35,4 | 25,5 | 28,1 | 28,0 | 26,7 |
-| Marketing & sales als % van omzet | % | 29,9 | 41,7 | 50,6 | 40,0 | 34,8 |
-| Brutomarge | % | 89,4 | 91,5 | 89,7 | 88,1 | 87,9 |
-| RUCONEST-omzet | US$ mln | — | 205,6 | 227,1 | 252,2 | 317,9 |
-| Joenja-omzet | US$ mln | 0 | 0 | 18,2 | 45,0 | 58,2 |
-| Omzetconcentratie top-2 klanten | % | — | — | — | 77 | 77 |
+| KPI | Eenheid | 2021 | 2022 | 2023 | 2024 | 2025 | TTM |
+|---|---|---|---|---|---|---|---|
+| R&D als % van omzet | % | 35,4 | 25,5 | 28,1 | 28,0 | 26,7 | 30,9 |
+| Marketing en verkoop als % van omzet | % | 29,9 | 41,7 | 50,6 | 40,0 | 34,8 | 30,9 |
+| Brutomarge | % | 89,4 | 91,5 | 89,7 | 88,1 | 87,9 | 85,1 |
+| Omzet RUCONEST | US$ mln | — | 205,6 | 227,1 | 252,2 | 317,9 | 311,2 |
+| Omzet Joenja | US$ mln | — | 0,0 | 18,2 | 45,0 | 58,2 | 75,5 |
+| Twee grootste klanten | % van omzet | — | — | 83 | 77 | 77 | — |
 
 - **Toelichting sector-KPI's:**
 
-Voor een weesgeneesmiddelenbedrijf zijn drie dingen bepalend: hoeveel je aan onderzoek uitgeeft,
-hoe duur het is om artsen en patiënten te bereiken, en hoe afhankelijk je bent van je afzetkanaal.
-Op alle drie is Pharming kwetsbaar. De R&D-uitgaven liggen met 27% van de omzet ruim boven wat
-gevestigde farmaceuten uitgeven en stijgen in 2026 nog eens met meer dan US$40 miljoen. De
-verkoopkosten piekten in 2023 op 50,6% van de omzet — het Joenja-lanceringsjaar — en dalen nu, wat
-gunstig is. Het meest verontrustende cijfer is de klantconcentratie: twee Amerikaanse specialty
-pharmacies zijn goed voor 77% van de omzet, en juist voorraadafbouw bij die partijen verklaarde
-een deel van de omzetdaling in de eerste helft van 2026.
+Voor een bedrijf met weesgeneesmiddelen tellen drie dingen. Het eerste is onderzoek: Pharming geeft er 31% van de omzet aan uit. Bij farmabedrijven is dat gemiddeld 21% en bij biotech 43%. Het tweede is verkoop: die kosten daalden van 51% naar 31% van de omzet, en dat is goed. Het derde is afhankelijkheid. Twee apotheken zijn 77% van de omzet, en één middel is 80%. De brutomarge zakte licht door voorraadafboekingen en betalingen aan Novartis.
 
 ### Dividend
 
 - **Betaalt dividend**: nee
-- Pharming heeft nooit dividend uitgekeerd en koopt geen eigen aandelen in. Dat is in dit geval een
-  volstrekt logische keuze en geen zwaktesignaal in de klassieke zin: het bedrijf heeft de kas nodig
-  voor onderzoek en betaalde tot 2024 nog rente op dure schuld. Het betekent wel dat het volledige
-  rendement uit koersstijging moet komen, dat de belegger geen enkele tussentijdse vergoeding krijgt
-  voor het gedragen risico, en dat er geen dividenddiscipline is die het management dwingt kritisch
-  naar de kostenbasis te kijken. Voor een inkomensbelegger is dit aandeel niet geschikt.
-- **Oordeel houdbaarheid**: n.v.t. — er is geen dividend. Gezien de vrije kasstroom van US$20 miljoen
-  na aandelencompensatie tegenover een beurswaarde van US$839 miljoen is er ook geen ruimte om er
-  binnen de horizon van vijf jaar mee te beginnen.
+- Pharming heeft nog nooit dividend betaald en koopt geen eigen aandelen in. Het 20-F zegt ook dat het bedrijf dat voorlopig niet van plan is. Dat is een logische keuze. Het geld is nodig voor drie dingen: het onderzoek naar Joenja en napazimone, een buffer tijdens de productiestop, en de aflossing van 100 miljoen euro in 2029. Een belegger moet het rendement dus volledig uit de koers halen. Er is geen tussentijdse vergoeding voor het risico. Voor wie inkomen zoekt is dit aandeel niet geschikt. Voor de beslissing betekent het dat je alleen verdient als de verkoop van medicijnen meer waard wordt dan de markt nu denkt.
+- **Oordeel houdbaarheid**: Niet van toepassing, want er is geen dividend. De vrije kasstroom na aandelenbeloning was 21,6 miljoen dollar over de laatste twaalf maanden. Dat is 2,8% van de beurswaarde. Zelfs een klein dividend zou dus een groot deel van het geld opeisen dat nu voor onderzoek en de lening nodig is.
 
 ---
 
 ## 4. Moat (concurrentievoordeel)
 
 - **Oordeel**: **NARROW MOAT**
+
+Een moat is een voordeel dat concurrenten op afstand houdt. Joenja heeft er een. RUCONEST verliest hem.
+
 - **Moat-categorieën:**
 
 | Naam | Sterkte | Toelichting |
 |---|---|---|
-| Immateriële activa | middel | Beide producten leunen op regulatoire bescherming: RUCONEST en Joenja hebben weesgeneesmiddelstatus, en Joenja is wereldwijd het enige goedgekeurde middel voor APDS. Dat is een echte barrière — een concurrent moet een volledige registratiestudie doen in een populatie van enkele honderden patiënten. RUCONEST is bovendien het enige recombinante C1-esteraseremmer-product; de concurrenten zijn plasma-afgeleid of werken via een ander mechanisme. |
-| Overstapkosten | zwak | Voor een acuut middel bij een aanval zijn de overstapkosten laag: de arts schrijft een ander middel voor en de patiënt gebruikt het bij de volgende aanval. Precies dat gebeurt nu ook — Pharming meldt dat de actieve patiëntenbasis nog 93% van vorig jaar bedraagt. Bij Joenja liggen ze hoger, omdat het chronisch wordt gebruikt en er geen alternatief bestaat. |
-| Netwerkeffecten | geen | Het product wordt niet waardevoller naarmate meer patiënten het gebruiken. Wel bouwt Pharming een voorschrijversnetwerk op — 17 nieuwe voorschrijvers in het tweede kwartaal van 2026 — maar dat is distributiekracht, geen netwerkeffect. |
-| Kostenvoordeel | zwak | De productie in transgene konijnenmelk is uniek en moeilijk te kopiëren, maar levert geen aantoonbaar kostenvoordeel op: de brutomarge van 87,9% is niet hoger dan bij plasma-afgeleide concurrenten en daalt al vier jaar op rij. |
-| Efficiënte schaal | middel | APDS treft naar schatting één op de honderdduizend mensen. Zo'n markt is te klein om twee spelers rendabel te maken, wat nieuwe toetreders afschrikt. Voor HAE geldt dat niet meer: de markt van US$3,6 miljard is groot genoeg om een half dozijn spelers te dragen, en dat is precies wat er gebeurt. |
+| Immateriële activa | middel | Joenja is beschermd door patenten tot juli 2036 en is het enige goedgekeurde middel voor APDS. Dat is een stevige bescherming. Bij RUCONEST is die weg: het patent liep af op 7 oktober 2026 en de Amerikaanse bescherming tegen namaak op 16 juli 2026. Er zijn volgens het 20-F geen aanvragen voor een kopie bekend. |
+| Overstapkosten | zwak | Een arts kan bij de volgende aanval gewoon een ander middel voorschrijven. Toch bleef ruim 90% van de patiënten een jaar na de eerste pil. Dat komt doordat veel van hen zware aanvallen hebben en andere middelen al probeerden. De productiestop dwingt hen nu om toch iets anders te proberen. |
+| Netwerkeffecten | geen | Een medicijn wordt niet beter doordat meer mensen het gebruiken. Pharming bouwt wel contacten op met artsen en helpt bij het opsporen van APDS-patiënten. Eind september waren er 1.056 bekend. Dat is een voorsprong in kennis, maar geen netwerkeffect dat concurrenten buitensluit. |
+| Kostenvoordeel | zwak | De productie met konijnenmelk is moeilijk na te maken. Dat schrikt kopieën af. Het maakt het middel niet goedkoper dan dat van anderen, en het maakt de keten kwetsbaar. In 2026 werd er 10,0 miljoen dollar aan voorraad afgeboekt en viel de productie stil. |
+| Efficiënte schaal | middel | APDS treft ongeveer 1,5 op de miljoen mensen. Die markt is te klein voor twee aanbieders. Dat beschermt Joenja. Voor HAE geldt het niet meer: daar komen juist steeds meer middelen bij, met een tweede pil die in april 2027 kan worden goedgekeurd. |
 
-- **Kwantitatief bewijs:** De harde toets voor een moat is of het bedrijf structureel meer verdient
-  dan zijn kapitaalkosten. Bij Pharming is de spread tussen ROIC en WACC **vijf jaar op rij negatief**:
-  −4,2, −2,1, −12,7, −14,3 en −1,4 procentpunt over 2021 tot en met 2025. De brutomarge is gedaald van
-  91,5% (2022) naar 87,9% (2025), en het marktaandeel in het belangrijkste product krimpt: de
-  RUCONEST-omzet daalde in de eerste helft van 2026 met 12%. Er is dus wel bescherming — je kunt niet
-  zomaar een concurrerend APDS-middel op de markt brengen — maar die bescherming vertaalt zich niet in
-  bovengemiddelde rendementen.
-
-- **Duurzaamheid:** 5 jaar, en met sterk verschillende houdbaarheid per product. Voor Joenja is de
-  bescherming stevig tot minstens 2033: er is geen concurrerend middel in ontwikkeling voor APDS dat
-  ver genoeg is. Voor RUCONEST is de duurzaamheid nu al aan het eroderen. De sector is in twee jaar
-  veranderd: sinds juli 2025 bestaat er met Ekterly (sebetralstat) een pil die een acute aanval stopt,
-  en die is in juni 2026 overgenomen door Chiesi voor US$1,9 miljard — een partij met veel meer
-  commerciële slagkracht dan KalVista. Tegelijk verlaagt betere preventie (BioCryst' Orladeyo groeide
-  in twaalf maanden 69% naar US$941 miljoen omzet) het aantal aanvallen waarvoor RUCONEST überhaupt
-  nodig is. Beide krachten werken tegelijk en zijn structureel, niet cyclisch. Ik reken er in het
-  basisscenario dan ook op dat RUCONEST elk jaar 5 tot 7 procent terrein verliest.
-
-- **Erosierisico's:** orale on-demand behandeling (Ekterly/Chiesi), effectievere profylaxe die het
-  aantal aanvallen verlaagt, prijsdruk van Amerikaanse zorgverzekeraars bij een groeiend aanbod, en
-  het aflopen van de weesgeneesmiddelexclusiviteit op leniolisib.
+- **Kwantitatief bewijs:** Het harde bewijs voor een moat is een rendement dat jarenlang boven de kosten van het geld ligt. Bij Pharming was dat van 2021 tot en met 2025 niet zo. De ROIC liep van −3,9% tot 9,0%, tegen een WACC van 11,6%. In de laatste twaalf maanden was hij 11,2%. De brutomarge is met 85 tot 88% hoog en bewijst dat klanten veel voor de middelen betalen. Maar het geld verdwijnt daarna in verkoop en onderzoek. De bescherming is er dus wel, alleen verdient de aandeelhouder er nog niet genoeg aan. Dat is precies waarom het oordeel NARROW is en niet WIDE.
+- **Duurzaamheid:** 10 jaar voor Joenja, minder dan 5 jaar voor RUCONEST. Joenja heeft patent tot juli 2036, met een kans op een half jaar extra voor onderzoek bij kinderen. Tot die tijd is er bij APDS weinig te vrezen. RUCONEST staat er anders voor. De eerste pil, Ekterly, is sinds juli 2025 te koop. Begin 2026 had al ongeveer 20% van de Amerikaanse HAE-patiënten een recept aangevraagd. De eigenaar is sinds juni 2026 het grotere Chiesi. Over een tweede pil, van Pharvaris, beslist de FDA uiterlijk op 23 april 2027. Die kan er dus zijn terwijl RUCONEST nog maar net terug is. Voor de beslissing betekent dit dat de zekerste kasstroom de zwakste bescherming heeft.
+- **Erosierisico's:** pillen tegen acute aanvallen, betere middelen die aanvallen voorkomen, een kopie van RUCONEST nu de patenten weg zijn, en Amerikaanse plannen om medicijnprijzen aan die in andere landen te koppelen.
 
 ---
 
 ## 5. Management
 
-- **CEO-naam + tenure**: Fabrice Chouraqui, PharmD, MBA — CEO en uitvoerend bestuurder sinds 2023
-- **CFO-naam + tenure**: Kenneth Lynard, MSc, EMBA — CFO (aangetreden na Jeroen Wakkerman; exacte
-  aantreedmaand niet uit een geopende bron te verifiëren)
-- **Oprichter nog betrokken?**: nee. Sijmen de Vries, die Pharming vanaf 2008 leidde en tot de
-  commerciële doorbraak bracht, droeg in 2023 over aan Chouraqui en zit sindsdien niet meer in de
-  dagelijkse leiding.
-- **Insider ownership %**: 1,58 (Simply Wall St, aggregator)
-- **Capital allocation track record:**
+- **CEO-naam + tenure**: Leverne Marsh en Kenneth Lynard, samen tijdelijk aan het hoofd sinds 29 september 2026. Een vaste opvolger wordt gezocht.
+- **CFO-naam + tenure**: Kenneth Lynard, financieel directeur sinds oktober 2025
+- **Oprichter nog betrokken?**: nee
+- **Insider ownership %**: 0,64 (directie 0,5% en commissarissen 0,1%, stand 31-03-2026)
 
-| Jaar | Dividend totaal | Aandeleninkoop | M&A uitgaven (US$ mln) | Organische capex (US$ mln) |
+**Achtergrond.** Leverne Marsh is apotheker en werkte bijna dertig jaar in de verkoop van medicijnen, onder meer bij Novartis en Dexcom. Zij werd in januari 2026 commercieel directeur en leidt nu alles rond patiënten en verkoop. Zij kreeg dus binnen een jaar twee zware klussen: het herstel van RUCONEST en nu de leveringsstop. Op 31 maart 2026 bezat zij geen aandelen Pharming.
+
+Kenneth Lynard leidt de staf en de financiën. Hij was eerder financieel directeur bij Schoeller Allibert, Zentiva en Affidea en werkte bij Gilead. Onder hem daalden de algemene kosten in negen maanden van 59,9 naar 45,7 miljoen dollar. Een deel daarvan was eenmalig, door de overname van Abliva in 2025. Ook hij bezat op 31 maart 2026 geen aandelen. Hij combineert nu twee functies in een moeilijke periode, en dat is een risico op zich.
+
+- **Capital allocation track record** (US$ mln):
+
+| Jaar | Dividend totaal | Aandeleninkoop | M&A uitgaven | Organische capex |
 |---|---|---|---|---|
 | 2021 | 0 | 0 | 0 | 10,7 |
 | 2022 | 0 | 0 | 0 | 1,4 |
-| 2023 | 0 | 0 | 0 | 1,5 |
+| 2023 | 0 | 0 | 0 | 1,4 |
 | 2024 | 0 | 0 | 0 | 0,8 |
-| 2025 | 0 | 0 | 68,0 | 0,8 |
+| 2025 | 0 | 0 | 65,4 | 0,7 |
 
-- **M&A-track-record**: twee materiële transacties in tien jaar. De terugkoop van de Noord-Amerikaanse
-  RUCONEST-rechten van Valeant (december 2016, US$60 miljoen vooraf plus tot US$65 miljoen aan
-  mijlpalen) was achteraf een uitstekende deal: de omzet vervijfvoudigde binnen twee jaar. De
-  overname van het Zweedse Abliva in 2025 kostte US$60,0 miljoen aan koopsom plus US$7,9 miljoen voor
-  het minderheidsbelang en leverde één klinisch middel op — napazimone — dat pas in 2027 een uitkomst
-  geeft. Er is US$61,1 miljoen als immaterieel actief geactiveerd en US$2,9 miljoen goodwill; bij een
-  negatieve studie-uitkomst gaat dat vrijwel geheel ten laste van het resultaat.
-
-- **Beloning**: De beloningsstructuur heb ik niet kunnen verifiëren — het remuneratierapport 2025 en
-  Item 6.B van het 20-F waren niet volledig op te halen. Wat wél hard is: de last voor
-  aandelencompensatie steeg van US$9,3 miljoen (2023) via US$11,2 miljoen (2024) naar US$13,8 miljoen
-  (2025). Dat is 1,64% van de beurswaarde per jaar, onder de drempel van 3% die METHODE als hoog
-  aanmerkt, maar wel 25,5% van de vrije kasstroom van 2025. Het aantal uitstaande aandelen groeide in
-  de eerste helft van 2026 met 0,87% naar 707,8 miljoen — een verwatering van ruwweg 1,7% op jaarbasis.
-
+- **M&A-track-record**: Er waren twee grote aankopen in tien jaar. De terugkoop van RUCONEST in 2016 was een schot in de roos: de omzet werd binnen twee jaar ruim acht keer zo groot. Abliva kostte in 2025 netto 57,5 miljoen dollar plus 7,9 miljoen voor de laatste aandelen. Dat gaf één middel, napazimone. De uitslag schoof van eind 2027 naar 2028, omdat de werving van patiënten langer duurt. Of het een goede koop was, weet niemand voor die tijd. Het geld dat RUCONEST verdiende, ging vooral naar onderzoek. Dat leverde Joenja op, met nu 75,5 miljoen dollar omzet per jaar. Tegelijk lag het rendement op al het geld vijf jaar onder de kosten ervan. Verder bouwde Pharming in Oss aan een eigen fabriek voor de laatste productiestappen. Dat plan stopte. Het betaalde begin 2026 nog 12,3 miljoen dollar om van de huur af te komen. Juist die stap in de keten gaat nu mis bij een ander bedrijf.
+- **Beloning**: De vorige topman kreeg in 2025 3,2 miljoen dollar: 0,7 miljoen salaris, 0,8 miljoen bonus en 1,3 miljoen in aandelen, plus kleinere posten. Aandelen worden na drie jaar toegekend. Daarvan hangt 40% af van de koers ten opzichte van andere bedrijven en 60% van strategische doelen. Het nadeel is dat 80% wordt uitbetaald als de koers precies gelijk loopt met de index. Rendement op kapitaal is geen doel dat het verslag noemt. Een topman moet binnen vijf jaar voor vier keer zijn salaris aan aandelen bezitten. De beloning in aandelen voor iedereen is 1,6% van de beurswaarde per jaar. Het aantal aandelen steeg sinds eind 2020 met 11%. De prikkels lopen dus gedeeltelijk gelijk met die van de aandeelhouder.
+- **Insidertransacties**: De medisch directeur verkocht op 26 november 2025 90.691 aandelen voor 1,50 euro (AFM-register). Eerder verkochten ook andere directieleden. Ik vond geen enkele aankoop op de beurs in de laatste 24 maanden, ook niet na de koersval van november 2026.
 - **Oordeel management**: **NEUTRAAL**
 - **Toelichting:**
 
-Het beeld is gemengd en dat is geen diplomatieke formulering maar de conclusie van de cijfers. Aan
-de positieve kant staat een balans die in acht jaar van bijna-faillissement naar 55% solvabiliteit
-en een nettokaspositie van US$63 miljoen is gebracht, een geslaagde herfinanciering in 2024 en een
-lancering van Joenja die de omzet in drie jaar naar US$58 miljoen bracht. Daar staat tegenover dat
-het rendement op geïnvesteerd kapitaal vijf jaar op rij onder de kapitaalkosten ligt: de
-kostenbasis groeide sneller dan de omzet. De guidance-verlaging van juli 2026 kwam bovendien maar
-zes maanden nadat het management in maart een groei van 8 tot 13 procent had afgegeven — dat is een
-grote misser op een korte horizon. Het management was er wel open over en verlaagde tegelijk de
-kostenverwachting, wat pleit voor transparantie. Insiders bezitten samen 1,58%, onder de drempel van
-3 tot 5 procent die voor een small cap als betekenisvol geldt, en er zijn geen open-markt aankopen
-door de CEO of CFO gevonden. Controverses of rechtszaken heb ik niet aangetroffen.
+Er zijn goede en slechte tekens. Goed is de uitvoering in het derde kwartaal: meer omzet, lagere kosten en een kwartaal dat beter was dan verwacht. Ook meldde Pharming de productiestop snel en gaf het een datum voor nieuws. Slecht is het vertrek van een topman na anderhalf jaar, door onenigheid over de uitvoering van de strategie. Het bedrijf geeft daar geen verdere uitleg over. Ook ging de omzetverwachting voor 2026 van 405 tot 425 naar 380 tot 390 miljoen dollar. Bij de productiestop zegt Pharming niets over de gevolgen voor omzet of winst. Voor de beslissing: er is geen reden tot wantrouwen, maar ook geen vaste leiding in de zwaarste periode in jaren.
 
-**Insidertransacties.** Ik heb geen betrouwbare reeks kunnen samenstellen. De enige aggregator die
-transacties toont, geeft voor meerdere posten koersen van EUR 51 tot EUR 102 voor een aandeel dat
-rond EUR 1 noteert; die data is intern inconsistent en neem ik daarom niet over. Het enige dat de
-bron consistent laat zien, is dat het gaat om verkopen door leden van het uitvoerend comité, en
-dat er geen open-markt aankopen zijn geregistreerd. Ik noteer dit als **niet geverifieerd** en zet
-het in sectie 13 onder ontbrekende data.
+**Integriteit.** Volgens het 20-F lopen er geen belangrijke rechtszaken. Ik vond geen onderzoek van toezichthouders. De belofte dat RUCONEST in de tweede helft van 2026 weer zou groeien, kwam in het derde kwartaal uit. Daar hoort wel bij dat het grootste deel kwam door vroeg inkopen, en dat zei het management er zelf bij. De belofte van "betrouwbare levering" uit het jaarverslag over 2025 is niet uitgekomen.
 
 ---
 
 ## 6. Sector & concurrentie
 
-- **Sector-groeivooruitzicht**: de wereldwijde markt voor therapieën tegen erfelijk angio-oedeem werd
-  in 2025 op US$3,6 miljard geraamd en groeit naar verwachting met 10,4% per jaar naar US$8,2 miljard
-  in 2033 (Grand View Research). Het on-demand-segment, waar RUCONEST in zit, had in 2025 60,8% van
-  de markt, maar het profylaxe-segment groeit sneller (11,6% per jaar) — precies de verschuiving die
-  Pharming raakt.
+- **Sector-groeivooruitzicht**: De wereldmarkt voor HAE-middelen was in 2025 ongeveer 3,6 miljard dollar. Grand View Research verwacht 10,4% groei per jaar tot 2033. De middelen die aanvallen voorkomen groeien sneller (11,6%) dan die tegen acute aanvallen, waar RUCONEST onder valt.
+
+**Sectorprofiel.** Medicijnen voor zeldzame ziekten zijn niet gevoelig voor de economie: wie ziek is, heeft het middel nodig. De prijzen zijn hoog en de ontwikkeling is duur en onzeker. Grote bedrijven kopen kleine op zodra een middel werkt. Zo betaalde Chiesi in juni 2026 1,9 miljard dollar voor KalVista, dat toen pas één pil verkocht. Bij HAE verschuift de behandeling van infuus en prik naar pil, en van het stoppen van aanvallen naar het voorkomen ervan. Van de Amerikaanse patiënten gebruikt of gebruikte 68,5% al een middel om aanvallen te voorkomen. Beide verschuivingen werken tegen RUCONEST. Voor Pharming is de sector dus aantrekkelijk, maar niet voor het product waar het nu van leeft.
 
 - **Porter five forces:**
-  - **Rivaliteit: HOOG.** In de HAE-markt concurreren Takeda, CSL Behring, BioCryst, Ionis en sinds
-    2025 KalVista (nu Chiesi) met plasma-producten, remmers en sinds kort een pil. De consolidatie
-    versnelt: Chiesi betaalde US$1,9 miljard voor KalVista. In APDS is er geen rivaliteit.
-  - **Nieuwe toetreders: MIDDEL.** De drempels zijn hoog — registratiestudies in zeldzame ziekten,
-    weesgeneesmiddelexclusiviteit, gespecialiseerde distributie — maar de prijzen zijn zo aantrekkelijk
-    dat grote farmaceuten er structureel geld en overnames in stoppen.
-  - **Substituten: HOOG.** Voor RUCONEST bestaan directe substituten: icatibant, plasma-afgeleide
-    C1-remmers en sinds juli 2025 een oraal middel. Betere profylaxe fungeert bovendien als indirecte
-    substituut door het aantal aanvallen te verlagen.
-  - **Macht leveranciers: MIDDEL.** De transgene productieketen is uniek en daardoor kwetsbaar voor
-    verstoring; Joenja is bovendien gelicentieerd van Novartis, wat royalty-afhankelijkheid meebrengt.
-  - **Macht afnemers: HOOG.** Twee Amerikaanse specialty pharmacies verzorgen 77% van de omzet, en hun
-    voorraadbeslissingen bewegen de kwartaalcijfers meetbaar. Daarachter zitten zorgverzekeraars die bij
-    een groeiend aanbod steeds meer onderhandelingsmacht krijgen.
+  - **Rivaliteit: HOOG.** Bij HAE verkopen Takeda, CSL Behring, BioCryst, Ionis en Chiesi elk een eigen middel. In 2025 kwamen er alleen al in de Verenigde Staten drie nieuwe soorten bij. De strijd gaat over gemak en werking, minder over prijs. Bij APDS heeft Pharming geen concurrent.
+  - **Nieuwe toetreders: MIDDEL.** Een nieuw middel vraagt jaren onderzoek en toestemming van de FDA. Dat houdt veel bedrijven tegen. Toch staat Pharvaris al klaar met een pil die in een grote studie werkte. Bij RUCONEST zijn sinds oktober 2026 ook de patenten weg.
+  - **Substituten: HOOG.** Een patiënt met een aanval kan ook een prik met icatibant, een ander C1-middel of de pil Ekterly nemen. Middelen die aanvallen voorkomen maken RUCONEST minder vaak nodig. Tijdens de productiestop moeten patiënten zo'n vervanger zelfs wel gebruiken.
+  - **Macht leveranciers: HOOG.** Pharming laat zuiveren en afvullen door andere bedrijven, zoals Sanofi en BioConnection. Het heeft zelf geen fabriek die dit mag doen. Het 20-F waarschuwt dat snelle vervanging moeilijk of onmogelijk is. Precies dat risico is nu werkelijkheid. In augustus gaf ik deze kracht nog MIDDEL.
+  - **Macht afnemers: HOOG.** Twee apotheken kopen 77% van alles. Als zij hun voorraad verlagen, daalt de omzet van Pharming meteen. Daarachter zitten verzekeraars. Zij krijgen meer keus nu er meer middelen zijn, en dus meer macht over de prijs.
 
-  **Conclusie Porter: gemiddelde tot onaantrekkelijke sector.** De weesgeneesmiddelenmarkt biedt
-  uitzonderlijke marges en regulatoire bescherming, maar juist die aantrekkelijkheid trekt kapitaal
-  aan. Voor een subschaal-speler met één kwetsbaar hoofdproduct en twee dominante afnemers is de
-  structurele positie ongunstig; de winst lekt weg naar de kant van de distributie en de nieuwe
-  toetreders.
+  **Conclusie Porter:** Dit is een gemiddelde tot onaantrekkelijke sector voor een kleine speler. De marges zijn hoog, maar de macht ligt bij apotheken, afvullers en grote concurrenten.
 
 - **Concurrenten:**
 
-| Concurrent | Positie | Omzet (recent) | Kerncijfer |
-|---|---|---|---|
-| BioCryst Pharmaceuticals (BCRX) | orale profylaxe (Orladeyo) | US$941 mln TTM, +68,7% | marktkap US$2,49 mrd (14-08-2026) |
-| KalVista → Chiesi Group | eerste orale on-demand (Ekterly) | US$114 mln TTM | overgenomen voor US$1,9 mrd, juni 2026 |
-| Takeda | Takhzyro (profylaxe), Firazyr | — | onderdeel van een gediversifieerde farmaceut |
-| CSL Behring | Berinert, Haegarda (plasma) | — | onderdeel van CSL Ltd |
-| Ionis Pharmaceuticals | donidalorsen (profylaxe) | — | — |
+| Concurrent | Marktaandeel % |
+|---|---|
+| Chiesi (Ekterly, pil tegen acute aanvallen) | — |
+| BioCryst (Orladeyo, pil om aanvallen te voorkomen) | — |
+| Takeda (Takhzyro, Firazyr) | — |
+| CSL Behring (Berinert, Haegarda) | — |
+| Pharvaris (deucrictibant, FDA-besluit april 2027) | 0 |
 
-*Voor Takeda, CSL en Ionis heb ik geen segmentcijfers voor het HAE-portfolio uit een geopende bron
-kunnen halen; de kwantitatieve kolommen blijven daarom leeg in plaats van geschat.*
+*Marktaandelen heb ik niet in een geopende bron gevonden. Wel deze cijfers: BioCryst had 940,6 miljoen dollar omzet over twaalf maanden (+68,7%) en een beurswaarde van 2,03 miljard (oktober 2026). Ekterly verkocht in de eerste zes maanden voor 49,1 miljoen dollar en had eind februari 2026 1.702 aanvragen van Amerikaanse patiënten.*
 
-- **Positie van het bedrijf**: nichespeler. Pharming is met circa US$318 miljoen RUCONEST-omzet een
-  van de kleinere spelers in een HAE-markt van US$3,6 miljard — ruwweg 9 procent — en verliest daarin
-  terrein. In APDS is Pharming daarentegen alleenheerser.
-
-- **Positie-toelichting:** De vergelijking met BioCryst is ontnuchterend. Beide bedrijven zijn
-  ongeveer even oud in deze markt, maar BioCryst groeit met 69% naar US$941 miljoen omzet terwijl
-  Pharming met 2,6% krimpt, en de markt waardeert BioCryst op US$2,5 miljard tegen Pharming op
-  US$0,84 miljard. De korting die Pharming krijgt is dus grotendeels verdiend: het verschil zit in
-  groei, niet in marge. Tegelijk laat de overname van KalVista voor US$1,9 miljard op US$114 miljoen
-  omzet zien dat strategische kopers voor een groeiend HAE-actief bereid zijn zestien keer de omzet te
-  betalen — Pharming noteert op 2,2 keer. Dat verschil is de kern van het optimistische scenario en
-  meteen de reden dat Pharming zelf geregeld als overnamekandidaat wordt genoemd.
+- **Positie van het bedrijf**: nichespeler. Pharming heeft met 318 miljoen dollar aan RUCONEST ongeveer 9% van de wereldmarkt voor HAE. Het bedient vooral patiënten met zware en vele aanvallen. In die groep is het sterk, maar de groep is klein en krimpt als preventie beter wordt. Bij APDS is Pharming de enige aanbieder. BioCryst groeit veel harder, omdat het een pil heeft die aanvallen voorkomt. De beurs waardeert beide op ongeveer twee keer de jaaromzet. Voor de beslissing betekent dit dat Pharming geen korting krijgt voor zijn zwakkere positie.
 
 ### TAM/SAM/SOM
-- **TAM (US$ mln)**: 3.600 (HAE-therapieën wereldwijd, 2025)
+- **TAM (US$ mln)**: 3.600 (HAE-middelen wereldwijd, 2025)
 - **TAM-groei %**: 10,4
-- **SAM (US$ mln)**: 2.189 (on-demand-segment, 60,8% van de TAM in 2025)
-- **SAM-groei %**: lager dan de TAM — profylaxe groeit met 11,6% sneller dan de markt
-- **Huidige penetratie %**: 8,8 van de TAM (RUCONEST US$317,9 mln op US$3.600 mln); 14,5 van het
-  on-demand-segment (US$317,9 mln op US$2.189 mln)
-- **Impliciete penetratie na horizon %**: 4,2 van de TAM — RUCONEST komt in het basisscenario in
-  2030 uit op circa US$248 mln, tegen een TAM die bij de geraamde 10,4% groei op circa US$5.900 mln
-  ligt
-- **Groei plausibel?** true — het basisscenario gaat uit van *dalend* marktaandeel, wat de meest
-  behoudende aanname is
-- **Bron TAM/SAM**: Grand View Research, Hereditary Angioedema Therapeutics Market
-- **Toelichting**: De plausibiliteitscheck werkt hier omgekeerd dan gebruikelijk. Ik hoef niet te
-  toetsen of een agressieve groeiaanname in de markt past; ik toets of de aanname van krimp niet te
-  streng is. Bij een marktgroei van 10,4% per jaar en een RUCONEST-daling van 5% per jaar zakt
-  Pharmings aandeel in de totale HAE-markt van 8,8% naar circa 4,2% in vijf jaar. Dat is een
-  forse maar realistische aanname gegeven dat er sinds juli 2025 een pil beschikbaar is voor dezelfde
-  indicatie en gegeven de al zichtbare daling van 12% in de eerste helft van 2026. Voor Joenja is de
-  markt te klein om zinvol als TAM te kwantificeren; het management noemt zelf een potentieel van
-  meer dan één miljard dollar, maar dat is voorwaardelijk op een positieve CVID-uitkomst.
+- **SAM (US$ mln)**: 2.189 (middelen tegen acute aanvallen, 60,8% van de TAM)
+- **SAM-groei %**: — (alleen bekend dat dit deel langzamer groeit dan de markt)
+- **Huidige penetratie %**: 14,5 van de SAM (US$317,9 mln op US$2.189 mln)
+- **Impliciete penetratie na horizon %**: 3,8 van de TAM in 2030 (US$225,3 mln op US$5.900 mln bij de geraamde marktgroei)
+- **Groei plausibel?** true
+- **Bron TAM/SAM**: Grand View Research, Hereditary Angioedema Therapeutics Market (geopend 17-08-2026)
+- **Toelichting**: Het basisscenario gaat uit van een krimpend RUCONEST in een groeiende markt. Het aandeel zakt dan van bijna 9% naar minder dan 4%. Dat is streng, maar past bij twee nieuwe pillen en een leveringsstop. Bij Joenja reken ik voor APDS op 200 miljoen dollar in 2036. Nu zijn 136 van de 304 bekende Amerikaanse patiënten aan het middel. Voor CVID schat Pharming ruim 13.000 patiënten in de Verenigde Staten. Dat is een eigen schatting van het bedrijf.
 
 ---
 
 ## 7. Analyse-frameworks (9 frameworks, SCORES 1-5)
 
+Leesregel: per framework loop ik van score 5 naar beneden en neem ik de eerste regel die klopt.
+
 ### Graham
 - **Oordeel**: VOLDOET NIET
-- **Graham number**: 0,2931
-- **Margin of safety %**: −71,4 (de Graham number ligt 71% onder de koers)
-- **Toelichting**: Graham zocht bedrijven met een lange, ononderbroken winstgeschiedenis, een
-  koers-winstverhouding onder 15 en een koers-boekwaardeverhouding onder 1,5. Pharming voldoet aan
-  geen van die criteria. De winst per aandeel bedraagt over de laatste twaalf maanden EUR 0,0113,
-  wat bij een koers van EUR 1,024 uitkomt op een koers-winstverhouding van bijna 91. De
-  boekwaarde per aandeel is EUR 0,338, oftewel 3,0 keer de boekwaarde. Bovendien was de winst in
-  vier van de laatste tien jaar negatief en is er nooit dividend uitgekeerd — twee harde
-  diskwalificaties in Grahams defensieve raamwerk. De Graham number, die winst en boekwaarde
-  combineert, komt uit op EUR 0,29: minder dan een derde van de huidige koers. Er is geen enkele
-  veiligheidsmarge.
+- **Graham number**: 0,53
+- **Margin of safety %**: −49,3 (het Graham number ligt 49% onder de koers)
+- **Toelichting**: Graham zocht goedkope aandelen van stabiele bedrijven. Hij wilde hooguit 15 keer de winst betalen. Bij Pharming is dat 32 keer. Voor het eigen vermogen wilde hij hooguit anderhalf keer betalen; hier is het 2,7 keer. Hij eiste ook jaren van winst en dividend. Pharming had in vier van de tien jaar verlies en betaalde nooit dividend. Zijn rekensom komt uit op 0,53 euro, ongeveer de helft van de koers. Er is volgens deze methode dus geen veiligheidsmarge. De score volgt uit een koers-winstverhouding boven 25.
 - **Score (1-5)**: **1**
 
 ### Buffett / Munger
 - **Oordeel**: VOLDOET NIET
 - **ROIC structureel boven WACC?** false
-- **Toelichting**: Buffett zoekt een uitzonderlijk bedrijf tegen een redelijke prijs, en het eerste
-  woord is hier het probleem. Het rendement op geïnvesteerd kapitaal ligt vijf jaar op rij onder de
-  kapitaalkosten — in 2025 9,1% tegen een WACC van 10,4%. Voor de begrijpelijkheid geldt een
-  waarschuwing: het bedrijf lijkt begrijpelijk (twee producten, twee ziektes) maar de kern van de
-  waardering hangt af van klinische uitkomsten die geen belegger buiten de sector kan inschatten. De
-  kasstromen zijn allesbehalve voorspelbaar: in vijf jaar liep de vrije kasstroom van plus US$79
-  miljoen naar min US$19 miljoen en terug naar plus US$54 miljoen. De prijs is met 41 keer de vrije
-  kasstroom na aandelencompensatie evenmin bescheiden. Dit is het tegenovergestelde van een
-  Buffett-belegging.
+- **Toelichting**: Buffett zoekt een uitstekend bedrijf tegen een redelijke prijs. Het eerste deel klopt hier niet. Het geld in het bedrijf leverde van 2021 tot en met 2025 minder op dan het moet kosten. Ook de laatste twaalf maanden bleef het er net onder: 11,2% tegen 11,6%. De kasstroom is moeilijk te voorspellen, want hij ging van 72 miljoen dollar in 2020 naar min 28 miljoen in 2023. Het bedrijf lijkt eenvoudig met twee medicijnen. In werkelijkheid hangt de waarde af van een steriele fabriek en van medische studies. Dat kan bijna geen belegger goed inschatten.
 - **Score (1-5)**: **1**
 
 ### Peter Lynch
 - **Categorie**: Turnaround
 - **Oordeel**: ONINTERESSANT
-- **PEG-ratio**: >4
-- **Toelichting**: Lynch zou Pharming in 2020 als een fast grower hebben geclassificeerd, maar het
-  bedrijf hoort na de guidance-verlaging in de categorie turnaround: de omzet krimpt, de marge is
-  net hersteld en de casus hangt aan het weer op gang krijgen van groei. Lynch was gek op
-  turnarounds, maar wel op turnarounds die je goedkoop kunt kopen — en dat is Pharming niet. Bij
-  een koers-winstverhouding van 91 en een winst die momenteel dáált, is de PEG-ratio niet zinvol te
-  berekenen maar in elk geval ruim boven 2. Het verhaal is bovendien maar half helder: dat Pharming
-  twee zeldzame ziektes behandelt kan iedereen navertellen, maar of de waarde er is, hangt op de
-  fase-II-uitkomst voor CVID eind 2026 — en dat is een verhaal dat je niet in twee zinnen aan een
-  leek uitlegt.
+- **PEG-ratio**: n.v.t. (de verwachte winst per aandeel daalt in 2027)
+- **Toelichting**: Lynch vergeleek de prijs van een aandeel met de groei van de winst. Dat kan hier niet, omdat analisten voor 2027 juist minder winst verwachten. De verhouding tussen koers en winst gaat volgens hun cijfers van 34 naar 41. Hij wilde ook een verhaal dat je in twee zinnen kunt vertellen. Hier is dat verhaal: het belangrijkste middel wordt niet gemaakt en misschien slaagt over vijf jaar een nieuwe toepassing. Dat is geen helder verhaal. Lynch hield van bedrijven in herstel, maar pas als het herstel zichtbaar was.
 - **Score (1-5)**: **1**
 
 ### Phil Fisher
 - **Oordeel**: GEMIDDELD
-- **Toelichting**: Fisher keek naar producten met echt groeipotentieel, een innovatiecultuur,
-  beschermde marges en integer management. Pharming scoort duidelijk op het eerste punt: de
-  R&D-uitgaven bedragen 26,7% van de omzet, ruim boven wat gevestigde farmaceuten uitgeven, en het
-  budget groeit door — in 2026 komt er meer dan US$40 miljoen bij. Joenja heeft in APDS een
-  onbetwiste positie en de pijplijn is met napazimone verbreed. Op het tweede en derde punt schiet
-  het bedrijf tekort: de brutomarge glijdt al vier jaar af, van 91,5% naar 87,9%, en de moat
-  beschermt de marge van het hoofdproduct aantoonbaar niet. Het managementoordeel is neutraal, niet
-  sterk. Eén van de drie criteria voldaan, met een groeiend onderzoeksbudget.
+- **Toelichting**: Fisher keek naar bedrijven die met onderzoek jarenlang kunnen groeien. Op dat punt doet Pharming het goed. Het geeft 31% van de omzet uit aan onderzoek, tegen 21% bij een gemiddeld farmabedrijf. Het bedrag groeide in negen maanden van 68 naar 87 miljoen dollar. Dat onderzoek leverde in 2026 twee positieve studies op. De marge is minder goed beschermd, omdat RUCONEST zijn patent kwijt is. Het oordeel over het management is neutraal en niet sterk. Eén van de drie eisen is dus gehaald, met een groeiend onderzoeksbudget.
 - **Score (1-5)**: **3**
 
 ### Magic Formula (Greenblatt)
-- **Oordeel**: ONAANTREKKELIJK
-- **Earnings yield %**: 2,32
-- **Return on capital %**: 10,70
-- **Toelichting**: Greenblatt rangschikt bedrijven op twee assen: hoeveel operationele winst je
-  krijgt voor de prijs die je betaalt, en hoe efficiënt het bedrijf zijn tastbare kapitaal inzet.
-  Pharming scoort op beide zwak. Het winstrendement — operationele winst gedeeld door
-  ondernemingswaarde — bedraagt 2,32%: minder dan de helft van wat je op een Amerikaanse
-  staatsobligatie krijgt. Het rendement op kapitaal komt uit op 10,7%, ver onder de 50% die
-  Greenblatt bij zijn beste ideeën ziet en zelfs onder de 15%-ondergrens. Dat laatste komt niet
-  doordat Pharming kapitaalintensief is — de vaste activa bestaan grotendeels uit gekochte
-  immateriële rechten — maar doordat de operationele winst simpelweg te klein is ten opzichte van
-  de balans.
-- **Score (1-5)**: **1**
+- **Oordeel**: GEMIDDELD
+- **Earnings yield %**: 4,58
+- **Return on capital %**: 52,9
+- **Toelichting**: Greenblatt stelt twee vragen. Hoeveel bedrijfsresultaat krijg je voor je geld? Dat is 4,58%, minder dan de 5,0% van een Amerikaanse staatslening. En hoeveel verdient het bedrijf op zijn tastbare bezit? Dat is 52,9%, want Pharming heeft weinig gebouwen en machines nodig. De tweede uitkomst haalt net de grens van 50%. In augustus stond hier 10,7%. Toen telde ik gekochte rechten mee, en dat hoort volgens METHODE niet. Let op: beide cijfers zijn van vóór de productiestop en zullen in 2027 veel lager zijn.
+- **Score (1-5)**: **3**
 
 ### Moat
-- **Score (1-5)**: **2** — NARROW MOAT, maar de ROIC-WACC-spread is met −1,4 procentpunt negatief en
-  dus kleiner dan de 5 procentpunt die de rubric voor een score van 3 vereist.
+- **Score (1-5)**: **2**. Er is een voordeel bij Joenja, maar het rendement ligt niet boven de kosten van het geld. Voor score 3 moet dat verschil meer dan 5 procentpunt zijn.
 
 ### Management
-- **Score (1-5)**: **3** — capital allocation gemengd: een uitstekende deal in 2016, een nog niet
-  bewezen overname in 2025, en vijf jaar rendement onder de kapitaalkosten.
+- **Score (1-5)**: **3**. De inzet van geld is gemengd: een uitstekende aankoop in 2016, een onbewezen aankoop in 2025. De prikkels lopen gedeeltelijk gelijk met de aandeelhouder. Het vertrek van de topman geeft een risico richting score 2.
 
 ### Fair Value DCF
-- **Score (1-5)**: **1** — fair value basis EUR 0,38 tegen een koers van EUR 1,024: een neerwaarts
-  potentieel van 63,3%, ruim boven de drempel van 15%.
+- **Score (1-5)**: **1**. De fair value in het basisscenario is 0,54 euro, 47,9% onder de koers. De grens voor score 1 ligt bij 15%.
 
 ### Fair Value IPO-gecorr.
-- **Score (1-5)**: **1** — de beursgang was in 1999, ruim tien jaar geleden, dus gelijk aan de
-  DCF-basisscore.
+- **Score (1-5)**: **1**. De beursgang was in 1999, meer dan tien jaar geleden. Dan geldt dezelfde score als hierboven.
 
 ### Scorekaart totaal
-- **Totaalscore**: 14
+- **Totaalscore**: 16
 - **Max**: 45
 - **Eindoordeel**: **PASS**
-  - totaal 14 < 24 → PASS; bovendien Fair Value DCF-score = 1 → PASS
+  - totaal 16 < 24 → PASS; bovendien Fair Value DCF-score = 1 → PASS
 - **Samenvatting:**
 
-Pharming is een bedrijf met echte producten, echte patiënten en een echte brutomarge van bijna 88
-procent — en toch komt het uit op 14 van de 45 punten. De reden is dat vrijwel elk raamwerk in deze
-scorekaart naar hetzelfde kijkt: verdient het bedrijf meer op zijn kapitaal dan dat kapitaal kost,
-en betaal je daar een redelijke prijs voor. Op beide vragen is het antwoord nee. Het rendement op
-geïnvesteerd kapitaal ligt vijf jaar op rij onder de kapitaalkosten en kwam zelfs in het herstelde
-jaar 2025 uit op 9,1 procent tegen een WACC van 10,4 procent. De koers van EUR 1,024 impliceert dat
-de vrije kasstroom tien jaar lang met bijna 30 procent per jaar groeit — mijn basisscenario komt op
-EUR 0,38 uit en de no-growth-waarde zelfs op EUR 0,25. Het aandeel wordt pas interessant onder EUR
-0,26, en dan nog alleen voor wie het binaire risico van de fase-II-uitkomsten wil dragen. De
-voornaamste onzekerheid is niet de waardering maar de vraag hoe snel RUCONEST erodeert; die vraag
-wordt elk kwartaal opnieuw beantwoord.
+Pharming krijgt 16 van de 45 punten, tegen 14 in augustus. De twee extra punten komen van een betere berekening bij de Magic Formula, niet van een beter bedrijf. De cijfers zelf zijn wel verbeterd: meer omzet, lagere kosten en een rendement dat bijna de kosten van het geld dekt. Daar kwam op 25 november een groot risico tegenover te staan. De koers verwerkt dat maar deels. Hij staat vrijwel gelijk aan die van augustus.
+
+De belangrijkste onzekerheid is hoe lang RUCONEST niet leverbaar is. Half januari komt daar nieuws over. Dat ene bericht kan de koers flink omhoog of omlaag sturen, maar het verandert het oordeel waarschijnlijk niet. Zelfs als de stop er nooit was geweest, kom ik op ongeveer 0,74 euro. Ik vind een veiligheidsmarge van 40% nodig, omdat zo veel van één middel afhangt. Het aandeel is dan interessant onder 0,32 euro.
 
 ---
 
-## 8. Risico's
+## 8. Risico's (minimaal 5-8 stuks)
 
-| # | Omschrijving | Kans | Impact | DCF-aanname geraakt | Toelichting |
-|---|---|---|---|---|---|
-| 1 | RUCONEST verliest sneller terrein aan orale on-demand behandeling dan aangenomen | HOOG | GROOT | omzetgroei | RUCONEST is 84,5% van de omzet 2025 en daalde in de eerste helft van 2026 al met 12%. Sinds juli 2025 bestaat er met Ekterly een pil voor dezelfde indicatie, sinds juni 2026 in handen van Chiesi met een veel grotere commerciële organisatie. Elke extra procentpunt jaarlijkse daling kost in mijn model ruwweg EUR 0,08 fair value per aandeel: bij 3,5% erosie is de basiswaarde EUR 0,50, bij 6,5% nog EUR 0,26. |
-| 2 | Fase-II-uitkomsten voor leniolisib bij CVID en primaire immuundeficiënties vallen tegen | MIDDEN | GROOT | omzetgroei, terminale waarde | De uitkomst komt in het vierde kwartaal van 2026. Het management koppelt hier expliciet het "meer dan één miljard dollar"-potentieel van Joenja aan. Een negatieve uitkomst haalt vrijwel het volledige verschil tussen mijn basis- en optimistische scenario weg. Dit is een binair risico. |
-| 3 | Kostenbasis van US$315-320 mln laat geen ruimte voor omzettegenvallers | HOOG | GROOT | EBIT-marge | De operationele kosten bedragen bijna 85% van de omzet. Bij een omzet van US$375 mln en kosten van US$318 mln blijft er nauwelijks winst over; dertig miljoen dollar omzetverlies duwt het bedrijf terug in de rode cijfers zoals in 2023 en 2024. |
-| 4 | Extreme klantconcentratie: twee specialty pharmacies zijn 77% van de omzet | MIDDEN | GROOT | omzetgroei, werkkapitaal | Voorraadbeslissingen bij deze twee partijen bewogen de omzet in de eerste helft van 2026 aantoonbaar. Verlies van één relatie of een strengere inkoopvoorwaarde raakt de omzet direct en het werkkapitaal onmiddellijk. |
-| 5 | Napazimone (KL1333) faalt in de FALCON-studie | MIDDEN | MIDDEL | terminale waarde, afboeking | Er staat US$61,1 mln als immaterieel actief plus US$2,9 mln goodwill op de balans uit de Abliva-overname. De uitkomst komt in 2027. Bij falen volgt een afboeking van circa 13% van het eigen vermogen en verdwijnt de derde poot uit de groeicasus. |
-| 6 | Herfinancieringsrisico op de converteerbare obligaties van 2029 | LAAG | MIDDEL | WACC | US$98,1 mln vervalt in 2029, tegen een kaspositie van US$159,5 mln. De rentedekking was in 2025 slechts 1,4 keer de EBIT. Bij een lagere koers wordt conversie onaantrekkelijk en moet er cash op tafel komen; dat verhoogt de kapitaalkosten. |
-| 7 | Verwatering door aandelencompensatie | HOOG | KLEIN | vrije kasstroom per aandeel | De aandelencompensatie liep op naar US$13,8 mln in 2025, 25,5% van de vrije kasstroom. Het aantal aandelen groeide in zes maanden met 0,87%. Dit is structureel en niet eenmalig; ik verwerk het volledig als kosten in de DCF. |
-| 8 | Concentratie van de productie in één unieke transgene keten | LAAG | GROOT | omzetgroei | RUCONEST wordt gewonnen uit de melk van transgene konijnen — een productiemethode zonder alternatieve leverancier. Een dier- of kwaliteitsincident legt de omzet stil zonder dat er een tweede bron is. In 2026 was er al US$4,9 mln aan productiegerelateerde voorraadafboekingen. |
+### Pre-mortem
 
-**Verplichte check — pre-IPO financial engineering.** Niet van toepassing en niet geconstateerd. De
-beursgang was in juni 1999, ruim 27 jaar geleden; er is geen private-equity-eigenaar geweest, geen
-dividendrecapitalisatie vóór de notering, en geen schuldopbouw bij gerelateerde partijen die met
-beursopbrengsten is afgelost. Er is dus geen IPO-gecorrigeerde fair value nodig: die is gelijk aan
-de basiswaarde van EUR 0,38.
+Het was december 2027 en het aandeel stond op 16 cent. In januari had Pharming gemeld dat het onderzoek langer duurde. De vastgehouden partijen werden afgekeurd en de afvuller moest delen van zijn lijn vernieuwen. In april keurde de FDA de tweede pil goed. Artsen hadden hun RUCONEST-patiënten toen al op Ekterly gezet, en veel van hen bleven daar. De productie kwam pas in het najaar terug. Intussen verloor het bedrijf in één jaar 85 miljoen dollar aan kas. Een vaste topman werd pas in de zomer gevonden. De fase III-studie voor CVID werd uitgesteld om geld te sparen. Beleggers vreesden een uitgifte van nieuwe aandelen voor de lening van 2029.
+
+### Risicoregister
+
+| # | Omschrijving | Kans | Impact | Blijvend verlies | DCF-aanname geraakt | Toelichting |
+|---|---|---|---|---|---|---|
+| 1 | De productiestop van RUCONEST duurt langer dan een kwartaal | MIDDEN | GROOT | NEE | omzetgroei, kaspositie | De productie ligt stil sinds 25 november. De voorraad reikte tot half december. Een kwartaal zonder verkoop kost bijna 70 miljoen dollar brutowinst. Dat is twee keer het bedrijfsresultaat van de laatste twaalf maanden. Duurt de stop een kwartaal langer dan in mijn basisscenario, dan daalt de waarde van 0,54 naar 0,47 euro. |
+| 2 | Patiënten stappen tijdens de stop over op een pil en komen niet terug | HOOG | GROOT | JA | omzetgroei, terminale waarde | Dit is het grootste gevaar. Ik reken op 10% blijvend verlies. Wordt dat 25%, dan is het aandeel nog 0,31 euro waard. Bij het vergelijkbare middel Cinryze viel in 2017 een kwartaal lang 66% van de verkoop weg. De eigenaar verloor toen vooral nieuwe patiënten aan een concurrent. In 2018 zakte de vraag verder. |
+| 3 | Een tweede pil en betere preventie maken RUCONEST minder nodig | HOOG | GROOT | JA | omzetgroei | De FDA beslist uiterlijk 23 april 2027 over de pil van Pharvaris. Het management rekent zelf op een effect zoals bij de eerste pil. In de eerste helft van 2026 kostte die 12% omzet, samen met voorraadafbouw. Krimpt RUCONEST na de herstart 9% per jaar in plaats van 6%, dan is de waarde 0,38 euro. |
+| 4 | Joenja werkt niet goed genoeg bij CVID of de fase III mislukt | HOOG | GROOT | JA | omzetgroei, terminale waarde | De studie had 26 patiënten, geen controlegroep en geen vooraf genoemd hoofddoel in het persbericht. Vijf mensen stopten door bijwerkingen. De fase III moet nog beginnen en met de FDA worden besproken. In mijn basisscenario levert CVID niets op. Dit risico raakt dus vooral het optimistische scenario van 2,03 euro. |
+| 5 | Het patent op Joenja loopt af in juli 2036 | HOOG | MIDDEL | JA | terminale waarde | Een pil is na afloop van het patent makkelijk te kopiëren. Bij goedkeuring voor CVID rond 2031 blijven er vijf à zes beschermde jaren over. Vervalt de verkoop daarna zonder opvolger, dan daalt mijn optimistische waarde van 2,03 naar ongeveer 1,42 euro. In het basisscenario is het effect klein: van 0,54 naar 0,49 euro. |
+| 6 | Napazimone mislukt in de FALCON-studie | MIDDEN | MIDDEL | JA | afboeking, terminale waarde | Pharming betaalde ruim 65 miljoen dollar voor Abliva. De uitslag wordt nu in 2028 verwacht in plaats van eind 2027. Mislukt de studie, dan volgt een afboeking die een flink deel van het eigen vermogen van 291 miljoen dollar kan raken. De verkoop zit niet in mijn basisscenario. |
+| 7 | Aflossing van de lening van 100 miljoen euro in april 2029 | LAAG | MIDDEL | NEE | WACC, aantal aandelen | De kas is nu ruim genoeg. Na een lange productiestop is dat anders. Omzetten in aandelen is pas aantrekkelijk boven 1,2271 euro, en daar ligt de koers onder. In het pessimistische scenario houdt Pharming in april 2029 ongeveer 90 miljoen dollar over. De lening kost bij de huidige wisselkoers 107 miljoen dollar, dus dan is nieuw geld nodig. |
+| 8 | Geen vaste leiding tijdens de zwaarste periode | MIDDEN | MIDDEL | NEE | EBIT-marge | Twee directeuren doen er een tweede baan bij. Zij moeten tegelijk een productieprobleem, een tweede concurrent en een grote studie leiden. Een nieuwe topman kan de strategie weer veranderen. Dat kost tijd, en grote besluiten over kosten en onderzoek kunnen blijven liggen. |
+| 9 | Twee apotheken kopen 77% van de omzet | MIDDEN | MIDDEL | NEE | werkkapitaal, omzetgroei | Eén apotheek kocht in het derde kwartaal vroeg in. Dat gaf een mooi kwartaal en maakt het volgende zwakker. Na de stop moeten beide apotheken hun voorraad weer aanvullen. De cijfers over 2027 zullen daardoor grillig zijn en zeggen weinig over de echte vraag van patiënten. |
+
+**Verplichte check: schulden vóór de beursgang.** Niet geconstateerd. De beursgang was in 1999. Er was geen investeerder die het bedrijf vooraf met schuld belaadde en geen grote uitkering vóór de notering. De fair value hoeft daarvoor niet te worden aangepast.
 
 ---
 
 ## 9. These invalide bij
 
-Deze analyse is weerlegd wanneer de RUCONEST-omzet in de tweede helft van 2026 en in 2027 weer
-groeit in plaats van te dalen, of wanneer de fase-II-uitkomsten voor leniolisib bij CVID in het
-vierde kwartaal van 2026 positief zijn en het management dat vertaalt in een concreet, becijferd
-omzetpad. In dat geval verschuift de kansverdeling richting het optimistische scenario en ligt de
-kansgewogen waarde boven de huidige koers. Omgekeerd wordt het pessimistische scenario leidend als
-de operationele kosten in 2027 niet onder de US$310 miljoen komen terwijl de omzet onder US$370
-miljoen blijft — dan verbrandt het bedrijf zijn nettokaspositie in plaats van hem op te bouwen.
+- Herstart van RUCONEST: er komt vóór 31 maart 2027 weer product bij apotheken én de vastgehouden partijen worden vrijgegeven. Dan vervalt mijn pessimistische scenario · persbericht Pharming · half januari 2027, daarna bij de jaarcijfers in maart
+- Omzet RUCONEST per kwartaal: boven de 75 miljoen dollar in twee kwartalen op rij na de herstart. Dan is mijn aanname van krimp te somber · kwartaalbericht · tweede helft 2027
+- Actieve patiënten RUCONEST: blijft boven 90% van een jaar eerder. Dan klopt mijn 10% blijvend verlies niet. Zakt het onder 75%, dan is het basisscenario te gunstig · toelichting bij kwartaalcijfers · elk kwartaal
+- CVID: de FDA gaat akkoord met één fase III-studie die op bestaande metingen mag rekenen. Dan hoort de kans op het optimistische scenario hoger dan 25% · persbericht Pharming · 2027
 
 ---
 
@@ -959,39 +604,31 @@ miljoen blijft — dan verbrandt het bedrijf zijn nettokaspositie in plaats van 
 
 | Factor | SASB-categorie | Risiconiveau | Financiële impact | DCF-impact |
 |---|---|---|---|---|
-| Dierenwelzijn in de productieketen | Supply Chain Management (Biotechnology & Pharmaceuticals) | Hoog | RUCONEST wordt gewonnen uit de melk van transgene konijnen. Dit is een reputatie- en vergunningsrisico dat vrijwel uniek is voor Pharming en bij een incident of campagne de afzet in bepaalde markten kan raken. | omzetgroei |
-| Toegang en betaalbaarheid | Access & Affordability | Midden | Weesgeneesmiddelen behoren tot de duurste therapieën. Amerikaanse prijsdruk en de Inflation Reduction Act raken op termijn de prijszetting. | EBIT-marge |
-| Geneesmiddelveiligheid | Drug Safety | Midden | Beide producten worden bij kleine populaties gebruikt; een veiligheidssignaal weegt in zo'n populatie zwaar en kan tot labelbeperking leiden. | omzetgroei, terminale waarde |
-| Afhankelijkheid van sleutelpersoneel | Employee Recruitment & Retention | Midden | Recent verloop in het uitvoerend comité en een kleine organisatie maken het bedrijf gevoelig voor het vertrek van enkele mensen. | EBIT-marge |
-| Bedrijfsethiek en marketingpraktijken | Business Ethics | Laag | Geen controverses of handhavingsmaatregelen aangetroffen in de geraadpleegde bronnen. | — |
+| Leveringszekerheid en kwaliteit | Supply Chain Management | Hoog | De productie van het belangrijkste middel ligt stil na een mislukte steriliteitstest bij een extern bedrijf. | omzetgroei |
+| Dierenwelzijn in de productie | Supply Chain Management | Midden | RUCONEST komt uit de melk van genetisch aangepaste konijnen. Dit mag alleen zolang er geen andere methode is. | omzetgroei |
+| Toegang en betaalbaarheid | Access & Affordability | Midden | Amerikaanse plannen koppelen medicijnprijzen aan die in andere landen. | EBIT-marge |
+| Veiligheid van medicijnen | Drug Safety | Midden | In de CVID-studie stopten 5 van de 26 deelnemers door bijwerkingen. | terminale waarde |
+| Bestuur en opvolging | Business Ethics | Midden | De topman vertrok na anderhalf jaar; er is nog geen vaste opvolger. | EBIT-marge |
 
 - **Eindoordeel ESG**: **GEMIDDELD RISICO**
-- **Toelichting**: Pharming heeft geen zware milieu-voetafdruk en geen governance-schandalen, maar
-  wel één factor die je bij vrijwel geen ander beursgenoteerd farmabedrijf tegenkomt: de productie
-  van het belangrijkste medicijn loopt via transgene dieren. Dat is voor sommige beleggers een
-  uitsluitingscriterium en het maakt de toeleveringsketen kwetsbaar voor maatschappelijke druk. Aan
-  de sociale kant is het bedrijf juist sterk: het bedient patiënten die zonder deze middelen geen
-  behandeling zouden hebben. De governance is neutraal — een volledig versnipperd aandeelhouderschap
-  betekent geen dominante aandeelhouder maar ook geen tegenmacht.
+- **Toelichting**: Pharming helpt patiënten die vaak geen ander middel hebben. Dat is de sterke kant. De zwakke kant is nu de levering. Mensen met een levensbedreigende ziekte kunnen hun middel misschien niet krijgen. Het bedrijf werkt met de patiëntenvereniging aan alternatieven. Ook het gebruik van dieren voor productie is voor sommige beleggers een reden om niet mee te doen. Er lopen volgens het 20-F geen belangrijke rechtszaken.
 
 ---
 
-## 11. Katalysatoren
+## 11. Katalysatoren (5-8 stuks, chronologisch)
 
 | Datum ca. | Omschrijving | Richting | Impact |
 |---|---|---|---|
-| 2026-10 | PDUFA-datum FDA voor Joenja bij kinderen van 4 tot 11 jaar (sNDA, prioriteitsbeoordeling) | BINAIR | MIDDEL |
-| 2026-11 | Derdekwartaalcijfers: eerste toets of RUCONEST daadwerkelijk stabiliseert, zoals het management stelt | NEUTRAAL | GROOT |
-| 2026-12 | Fase-II-uitkomsten leniolisib bij CVID en genetische primaire immuundeficiënties | BINAIR | GROOT |
-| 2026-Q3/Q4 | Commerciële lancering Joenja in Japan en verdere uitrol in Duitsland | POSITIEF | KLEIN |
-| 2027-03 | Jaarcijfers 2026 en guidance 2027 — bepaalt of de kostenbasis daadwerkelijk daalt | NEUTRAAL | GROOT |
-| 2027 | Uitkomst FALCON-studie napazimone bij primaire mitochondriale ziekten | BINAIR | GROOT |
-| 2029 | Aflossing of conversie van de converteerbare obligaties (US$98,1 mln) | NEGATIEF | MIDDEL |
+| 2027-01 (half) | Bericht over het onderzoek, een herstart van RUCONEST en de vastgehouden partijen | BINAIR | GROOT |
+| 2027-01-30 | FDA-besluit over lagere doses Joenja voor kinderen van 13 tot 27 kilo | BINAIR | KLEIN |
+| 2027-03 | Jaarcijfers 2026 en de verwachting voor 2027 | NEUTRAAL | GROOT |
+| 2027-04-23 | FDA-besluit over de pil deucrictibant van concurrent Pharvaris | NEGATIEF | MIDDEL |
+| 2027 (eerste helft) | Laatste patiënt in de FALCON-studie met napazimone | POSITIEF | KLEIN |
+| 2027 | Overleg met de FDA over de fase III-studie bij CVID | BINAIR | GROOT |
+| 2027 | Benoeming van een vaste topman of topvrouw | NEUTRAAL | MIDDEL |
+| 2028 | Uitslag van de FALCON-studie | BINAIR | GROOT |
 
-De twee uitkomsten in het vierde kwartaal van 2026 zijn echt binair en bepalen samen ongeveer het
-verschil tussen mijn basisscenario (EUR 0,38) en het optimistische scenario (EUR 1,25). De
-kwartaalcijfers zijn gradueel: elk kwartaal levert een nieuw datapunt over de erosiesnelheid van
-RUCONEST, en juist die snelheid is de gevoeligste variabele in het model.
+De maand van de jaarcijfers is afgeleid van eerdere jaren (12 maart 2026). Het bericht van half januari weegt voor de korte termijn het zwaarst. Het raakt direct de omzet en de kas in 2027. Het gesprek met de FDA over CVID weegt voor de lange termijn het zwaarst.
 
 ---
 
@@ -1000,317 +637,250 @@ RUCONEST, en juist die snelheid is de gevoeligste variabele in het model.
 ### DCF-invoeren
 
 ```
-Basis            fcf=11.7 shares=707.78 net_cash=43.9 gross_debt=115.62 revenue=366.5
-                 koers=1.024 ipo_jaar=1999
-WACC             rf=4.63 erp=4.23 beta=1.10 crp=0.0 size_premium=2.00
-                 cost_of_debt_pretax=5.60 tax_rate=25.80
-Pessimistisch    g1=10.0 g2=0.5 gt=0.5 wacc_adj=1.00 kans=25
-Basis            g1=22.4 g2=2.0 gt=2.0 wacc_adj=0.00 kans=50
-Optimistisch     g1=53.5 g2=2.5 gt=2.5 wacc_adj=-0.50 kans=25
-EPV              norm_ebit_margin=5.92 maintenance_capex=11.2 da=11.2
-                 norm_ebitda_margin=8.90
-Multiples        pe=90.8 pb=3.03 p_fcf=41.2 peg=4.0
-Rendement        roic=9.07 earnings_yield=2.32 roc_greenblatt=10.70
+Basis            fcf=30.2 shares=707.781 net_cash=75.0 gross_debt=114.5 revenue=386.7
+                 koers=1.0355 ipo_jaar=1999
+WACC             rf=5.02 erp=4.62 beta=1.11 beta_type=bottom_up crp=0.0 size_premium=2.00
+                 cost_of_debt_pretax=10.70 tax_rate=25.80
+Pessimistisch    g1=-39.5 g2=-8.0 gt=-2.0 wacc_adj=1.00 kans=25
+Basis            g1=4.3 g2=2.0 gt=0.0 wacc_adj=0.00 kans=50
+Optimistisch     g1=20.0 g2=30.0 gt=0.0 wacc_adj=-0.50 kans=25
+EPV              norm_ebit_margin=6.84 maintenance_capex=12.0 da=12.0
+                 norm_ebitda_margin=9.93
+Multiples        pe=32.4 pb=2.69 p_fcf=36.3 peg=99
+Rendement        roic=11.16 earnings_yield=4.58 roc_greenblatt=52.9
 Kwalitatief      moat_oordeel=NARROW moat_categorieen_sterk=0
                  management_oordeel=NEUTRAAL
-                 capital_allocation=GEMENGD insider_alignment_pct=1.58
-                 roic_wacc_spread_5j_plus=false structureel_dividend=false debt_equity=0.42
+                 capital_allocation=GEMENGD insider_alignment_pct=0.64
+                 roic_wacc_spread_5j_plus=false structureel_dividend=false debt_equity=0.39
 Eenheid          bedragen in USD mln; percentages als getal (3.05 = 3,05%)
-                 fair values omgerekend naar EUR tegen EUR/USD 1,157
+                 koers in EUR; fair values omgerekend naar EUR tegen EUR/USD 1,0704
 ```
 
-*Toelichting bij `g1`: de scenario's zijn niet met één groeipercentage gemodelleerd maar met een
-volledig omzet- en margepad (zie de projectietabel). De opgegeven `g1` is de resulterende
-samengestelde groei van de vrije kasstroom over de vijf projectiejaren, zodat stage 2 dezelfde
-uitkomst kan reproduceren.*
+*peg=99 betekent "niet te berekenen": de verwachte winst per aandeel daalt. De groeipercentages g1 en g2 zijn afgeleid uit een volledig pad van omzet en kosten per product. Ze geven samen dezelfde waarde als dat pad (verschil kleiner dan 0,5%). De kasstromen per jaar lopen anders: in 2027 is hij in het basisscenario negatief en in de formule niet.*
 
 ### WACC-componenten
-- **Risicovrije rente %**: 4,63
-- **Bron risicovrije rente**: Amerikaanse 10-jaars staatsobligatie (FRED-serie DGS10), stand 13-08-2026.
-  De kasstromen zijn in dollars gemodelleerd, dus is de Treasury de juiste referentie en niet de
-  Nederlandse staatslening.
-- **Type**: nominaal, spot. *Let op:* de spotrente ligt circa 150 basispunten boven het tienjaars
-  gemiddelde. Ik gebruik de spotrente als basis en toon in de gevoeligheidsmatrix expliciet ook
-  lagere WACC-varianten (tot 8,5%) die met een genormaliseerde rente overeenkomen.
-- **ERP (equity risk premium) %**: 4,23
-- **Bron ERP**: Damodaran implied ERP, jaarultimo 2025 (update januari 2026)
-- **Beta (adjusted) **: 1,10
-- **Bron beta**: bottom-up uit Damodaran industry betas januari 2026 — unlevered beta gecorrigeerd
-  voor kas van Drugs (Biotechnology) 1,08 en Drugs (Pharmaceutical) 0,92, gemiddeld 1,00, gerelevered
-  naar een D/E van 13,8% bij een belastingtarief van 25,8%.
-- **Type beta**: bottom-up. *Motivatie:* Pharming voldoet formeel aan de eis voor een regressiebeta
-  (ruim vijf jaar genoteerd, gemiddeld dagvolume ruim boven 100.000 stuks), maar de gepubliceerde
-  regressiebeta's lopen extreem uiteen — 0,06 (StockAnalysis), 0,12 en 0,74 bij verschillende
-  aanbieders. Die spreiding maakt de regressiebeta onbruikbaar; een bottom-up beta is hier het
-  verdedigbare alternatief.
-- **Country risk premium %**: 0 (Nederland en de Verenigde Staten kennen geen landenrisicopremie)
-- **Size premium %**: 2,00 (marktkapitalisatie EUR 0,72 mrd, ruim onder de drempel van EUR 2 mrd)
-- **Cost of equity %**: 11,29
-- **Schuldkosten na belasting %**: 4,16 (5,60% vóór belasting × (1 − 25,8%))
-- **E/V gewicht %**: 87,9
-- **D/V gewicht %**: 12,1
-- **WACC %**: **10,43**
-- **Sector WACC % (referentie Damodaran)**: 8,49 (Drugs Biotechnology, VS, januari 2026)
-- **Illiquiditeitskorting %**: geen — het gemiddelde dagvolume ligt met miljoenen stuks ruim boven
-  de drempel van 50.000
+- **Risicovrije rente %**: 5,02
+- **Bron risicovrije rente**: Amerikaanse staatslening van 10 jaar, 22-12-2026 (FRED, DGS10). De kasstromen zijn in dollars.
+- **Type**: nominaal, spot. Het gemiddelde over tien jaar is 2,97%. Dat scheelt meer dan 1,5 procentpunt. Met dat gemiddelde wordt de WACC 9,82% en de basiswaarde 0,64 euro.
+- **ERP (equity risk premium) %**: 4,62
+- **Bron ERP**: Damodaran, implied ERP per 1 december 2026
+- **Beta (adjusted, Blume)**: 1,11
+- **Bron beta**: Damodaran januari 2026. Gemiddelde van biotech (1,08) en farma (0,92), daarna aangepast voor de schuld van Pharming (14,6% van de beurswaarde).
+- **Type beta**: bottom-up. In augustus liepen de gepubliceerde beta's uit de koershistorie uiteen van 0,06 tot 0,74. Zo'n lage beta past niet bij een aandeel dat op één dag 16,5% kan dalen.
+- **Country risk premium %**: 0
+- **Size premium %**: 2,00 (beurswaarde onder 2 miljard euro)
+- **Cost of equity %**: 12,15
+- **Schuldkosten na belasting %**: 7,94 (10,70% vóór belasting)
+- **E/V gewicht %**: 87,3
+- **D/V gewicht %**: 12,7
+- **WACC %**: **11,61**
+- **Sector WACC % (referentie Damodaran)**: 8,49 (biotech, januari 2026). Mijn WACC is hoger door de gestegen rente, de opslag voor een klein bedrijf en de dure lening. Met 8,49% wordt de basiswaarde 0,74 euro, nog steeds onder de koers.
+- **Illiquiditeitskorting %**: geen; er worden dagelijks miljoenen aandelen verhandeld
 
 ### DCF model-specs
-- **Model type**: 2-fase (vijf expliciete projectiejaren plus Gordon-terminalwaarde)
-- **FCF-definitie**: FCFF (free cash flow to firm), verdisconteerd tegen de WACC
-- **Basis FCF**: US$11,7 mln (projectiejaar 2026, opgebouwd uit de bedrijfsguidance)
-- **Basis FCF na SBC**: US$11,7 mln — de aandelencompensatie is al volledig in mindering gebracht
-- **FCF-type**: opgebouwd uit omzet en marge, niet geëxtrapoleerd uit een historisch jaar
-- **Groei fase 1 %**: 22,4 (samengestelde FCF-groei jaar 1-5, basisscenario)
-- **Groei fase 2 %**: n.v.t. — na jaar 5 gaat het model direct naar de terminale groeivoet
-- **Terminal groei %**: 2,0
+- **Model type**: 2-fase (twee keer vijf jaar, daarna een eindwaarde)
+- **FCF-definitie**: vrije kasstroom voor het hele bedrijf (FCFF), na aandelenbeloning
+- **Basis FCF**: US$30,2 mln, genormaliseerd niveau 2026 zonder productiestop
+- **Basis FCF na SBC**: US$30,2 mln (de aandelenbeloning zit al in de kosten)
+- **FCF-type**: genormaliseerd: bedrijfsresultaat 32,5 min 25,8% belasting, plus afschrijving 12,0, min investeringen 0,9, min vervanging van huur 3,0, min werkkapitaal 2,0
+- **Groei fase 1 %**: 4,3 (basisscenario)
+- **Groei fase 2 %**: 2,0 (basisscenario)
+- **Terminal groei %**: 0,0 (pessimistisch −2,0)
 - **Terminal methode**: Gordon growth
-- **Exit multiple gebruikt**: 5,3× EV/EBITDA (impliciet uit het model, zie hieronder)
-- **Bron exit multiple**: afgeleid uit het model, niet uit een peergroep — voor de HAE-sector is geen
-  betrouwbare mediaan over een volle cyclus beschikbaar omdat de twee zuivere vergelijkers
-  (BioCryst, KalVista) beide verlieslatend zijn of zijn overgenomen
-- **Terminal value Gordon growth**: US$319,5 mln nominaal
-- **Terminal value % van totaal**: **74%** — net onder de 75% die METHODE als
-  geloofwaardigheidsgrens hanteert, maar hoog genoeg om te benoemen: driekwart van de waarde zit in
-  wat er ná 2030 gebeurt. In het optimistische scenario loopt dit op tot 82%.
-- **Terminal implied EV/EBITDA**: 5,3× op de geprojecteerde EBITDA van 2030 (US$60,8 mln). Dat is
-  laag voor de sector en juist geruststellend: het model bouwt geen dure uitstapmultiple in. De
-  lage multiple is het gevolg van het gat tussen EBITDA en vrije kasstroom — aandelencompensatie
-  en belasting nemen samen ruim de helft weg.
-- **Terminal groei consistentie**: een terminale groei van 2% vereist bij een langetermijn-ROIC van
-  10% een herinvesteringsvoet van 20%. Voor een farmabedrijf dat 27% van de omzet aan R&D uitgeeft,
-  is dat ruimschoots haalbaar — de herinvestering vindt bij Pharming plaats via de winst-en-
-  verliesrekening in plaats van via capex. De 2% ligt bovendien onder de nominale BBP-groei van
-  zowel de Verenigde Staten als de eurozone, dus de bovengrens uit METHODE wordt gerespecteerd.
+- **Exit multiple gebruikt**: 16,0× EV/EBITDA (huidige multiple van Pharming zelf, alleen als toets)
+- **Bron exit multiple**: eigen berekening. Een betrouwbare mediaan van vergelijkbare bedrijven heb ik niet gevonden.
+- **Terminal value Gordon growth**: US$354,5 mln in 2036
+- **Terminal value exit multiple**: US$1.061 mln in 2036 (16,0 × EBITDA van US$66,3 mln). Dat is drie keer zo hoog. Ik gebruik hem niet, want in 2036 loopt het patent op Joenja af.
+- **Terminal value % van totaal**: 35% (basis), 60% (optimistisch); onder de grens van 75%
+- **Terminal implied EV/EBITDA**: 5,3× op de EBITDA van 2036
+- **Terminal groei consistentie**: Ik reken met nul groei na 2036, lager dan de gebruikelijke 2 tot 3%. Het patent op Joenja loopt dan af en dat op RUCONEST is al weg. Pharming moet dus blijven investeren om gelijk te blijven. Nul groei vraagt geen extra investering bovenop het onderzoek dat al in de kosten zit.
 - **Mid-year convention**: true
-- **Aandelen uitstaand (mln)**: 707,78 (30-06-2026)
-- **Nettoschuld huidig**: −43,9 (nettokaspositie, US$ mln)
+- **Aandelen uitstaand (mln)**: 707,781 (30-06-2026)
+- **Nettoschuld huidig**: −75,0 (US$ mln; meer kas dan schuld)
 
 ### DCF-toelichting
 
-Ik heb de vrije kasstroom niet uit een historisch jaar geëxtrapoleerd maar van onderaf opgebouwd,
-omdat elk afzonderlijk jaar bij Pharming vertekend is: 2025 door gunstig werkkapitaal en een lage
-belastingafdracht, 2023 en 2024 door de opbouw van voorraad voor de Joenja-lancering. Het startpunt
-voor 2026 is de eigen guidance van het bedrijf — US$375 tot 395 miljoen omzet en US$315 tot 320
-miljoen operationele kosten — waaruit bij de gerealiseerde brutomarge van 88% een bedrijfsresultaat
-van ongeveer US$24 miljoen volgt. Daarop pas ik een genormaliseerd belastingtarief van 25% toe in
-plaats van de sterk wisselende betaalde belasting, tel ik de afschrijvingen op, en trek ik capex,
-werkkapitaalgroei én de volledige aandelencompensatie af. Het bedrijf is niet cyclisch in de zin
-van METHODE, dus een mid-cyclus-normalisatie is niet aan de orde; wel is de kasbelasting
-genormaliseerd, wat de vrije kasstroom van 2025 met ongeveer US$5,7 miljoen verlaagt. De
-leaseverplichtingen behandel ik consequent als schuld — ze zitten in de nettoschuld en de
-leasebetalingen zitten daarom niét in de kasstroom, zodat er niets dubbel geteld wordt. Ik gebruik
-FCFF met de WACC, disconteer halverwege het jaar, en trek pas aan het eind de nettoschuld af. De
-terminale waarde is 74% van het totaal; dat is hoog en het cijfer moet met die wetenschap gelezen
-worden.
+Een DCF telt alle toekomstige vrije kasstromen op en rekent ze terug naar vandaag. Pharming is niet gevoelig voor de economie, dus een gemiddelde over een cyclus is niet nodig. Mijn vertrekpunt is 30,2 miljoen dollar. Dat is 40% hoger dan de 21,6 miljoen van de laatste twaalf maanden. **Dit is een rode vlag volgens METHODE regel 3.** De reden is dat er in die twaalf maanden veel geld in werkkapitaal ging. Uit de middelste historische marge volgt 24,6 miljoen dollar. Dat scheelt 23% met mijn keuze en valt binnen de grens van 25%. De belasting is genormaliseerd op 25,8%. Dat is 0,6 miljoen dollar meer dan er echt werd betaald. Er is geen correctie voor de beursgang nodig. Alle kasstromen zijn in dollars.
+
+**Correctie op versie 1.0.** In augustus trok ik de aandelenbeloning twee keer af. Die zit al in de bedrijfskosten, en ik haalde hem er daarna nog eens af. Dat drukte de waarde. Met de juiste rekenwijze was de fair value in augustus ongeveer 0,62 euro geweest, niet 0,38. Het oordeel was toen ook PASS gebleven.
 
 ### 5-jaars projectie (basisscenario, US$ mln)
 
 | Jaar | RUCONEST | Joenja | Omzet | Omzetgroei % | EBIT | EBIT-marge % | NOPAT | Capex | ΔNWC | SBC | FCF |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026 | 305,0 | 80,0 | 385,0 | +2,4 | 24,3 | 6,3 | 18,2 | 1,5 | 2 | 15 | 11,7 |
-| 2027 | 289,8 | 105,6 | 395,4 | +2,7 | 27,0 | 6,8 | 20,3 | 1,5 | 2 | 15 | 14,8 |
-| 2028 | 275,3 | 134,1 | 409,4 | +3,5 | 32,8 | 8,0 | 24,6 | 1,5 | 3 | 16 | 17,1 |
-| 2029 | 261,5 | 163,6 | 425,1 | +3,8 | 40,1 | 9,4 | 30,1 | 1,5 | 3 | 17 | 21,6 |
-| 2030 | 248,4 | 193,1 | 441,5 | +3,9 | 47,8 | 10,8 | 35,9 | 1,5 | 3 | 18 | 26,4 |
+| 2027 | 205,0 | 95,0 | 300,0 | −22,4 | −35,7 | −11,9 | −31,1 | 4,0 | −8,7 | 13,0 | −14,4 |
+| 2028 | 255,0 | 113,0 | 368,0 | +22,7 | 23,6 | 6,4 | 17,5 | 4,0 | 6,8 | 13,3 | 18,7 |
+| 2029 | 239,7 | 129,0 | 368,7 | +0,2 | 28,1 | 7,6 | 20,9 | 4,0 | 0,1 | 13,5 | 28,8 |
+| 2030 | 225,3 | 143,0 | 368,3 | −0,1 | 41,8 | 11,3 | 31,0 | 4,0 | 0,0 | 13,8 | 39,0 |
+| 2031 | 211,8 | 156,0 | 367,8 | −0,1 | 55,4 | 15,1 | 41,1 | 4,0 | −0,1 | 14,1 | 49,2 |
 
-*Opbouw: het startpunt 2026 is de eigen guidance (omzet US$385 mln, operationele kosten US$317,5
-mln). RUCONEST daalt daarna met 5% per jaar, Joenja groeit met 32%, 27%, 22% en 18%. De
-operationele kosten groeien met 2% per jaar, waardoor er operationele hefboom ontstaat naarmate
-Joenja een groter deel van de omzet uitmaakt: de EBIT-marge loopt van 6,3% naar 10,8%. De
-brutomarge blijft 88%; afschrijvingen US$12-13 mln, capex US$1,5 mln.*
+*Investeringen zijn 1,0 miljoen plus 3,0 miljoen voor het vervangen van huurcontracten. De afschrijving (12,0) wordt bij de FCF opgeteld. SBC staat er ter informatie: hij zit al in de EBIT. Bij een verlies reken ik met de helft van het normale belastingvoordeel.*
+
+**Alle drie de paden tot 2036 (US$ mln)**
+
+| Jaar | Pess. omzet | Pess. EBIT | Pess. FCF | Basis omzet | Basis EBIT | Basis FCF | Opt. omzet | Opt. EBIT | Opt. FCF |
+|---|---|---|---|---|---|---|---|---|---|
+| 2027 | 175 | −131 | −85 | 300 | −36 | −14 | 363 | 8 | 16 |
+| 2028 | 271 | −12 | −12 | 368 | 24 | 19 | 405 | 31 | 27 |
+| 2029 | 260 | 8 | 15 | 369 | 28 | 29 | 418 | 36 | 34 |
+| 2030 | 251 | 19 | 23 | 368 | 42 | 39 | 430 | 35 | 33 |
+| 2031 | 241 | 25 | 28 | 368 | 55 | 49 | 490 | 53 | 41 |
+| 2032 | 233 | 27 | 27 | 367 | 64 | 54 | 598 | 108 | 75 |
+| 2033 | 225 | 25 | 25 | 365 | 67 | 56 | 735 | 190 | 133 |
+| 2034 | 218 | 24 | 24 | 363 | 64 | 54 | 869 | 276 | 197 |
+| 2035 | 212 | 22 | 23 | 359 | 60 | 51 | 982 | 350 | 254 |
+| 2036 | 206 | 17 | 19 | 355 | 56 | 48 | 1.063 | 404 | 297 |
+
+**Aannames per scenario**
+
+- *Pessimistisch*: RUCONEST verkoopt 90 miljoen in 2027 en 175 miljoen in 2028. Daarna krimpt het 12% per jaar. Joenja groeit naar 143 miljoen. De kosten dalen van 312 naar 160 miljoen dollar per jaar.
+- *Basis*: RUCONEST verkoopt 205 miljoen in 2027 en 255 miljoen in 2028. Daarna krimpt het 6% per jaar. Joenja groeit bij APDS naar 200 miljoen in 2036. CVID en napazimone leveren niets op. De kosten dalen naar 250 miljoen, omdat de grote studies na 2030 stoppen.
+- *Optimistisch*: RUCONEST verkoopt 265 miljoen in 2027 en 285 miljoen in 2028. Daarna krimpt het 3% per jaar. Joenja groeit bij APDS naar 240 miljoen. CVID start in 2031 en groeit naar 600 miljoen in 2036. De kosten stijgen naar 470 miljoen.
+- De brutomarge is 89% bij RUCONEST, 82% bij Joenja en 79% bij CVID, omdat Novartis bij hogere verkoop meer krijgt.
 
 ### Scenarios
 
-| Scenario | FCF-groei % | WACC % | Fair value (EUR) | Upside % | Kans % |
+| Scenario | FCF-groei % | WACC % | Fair value | Upside % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | +10,0 | 11,43 | 0,15 | −85,8 | 25 |
-| Basis | +22,4 | 10,43 | 0,38 | −63,3 | 50 |
-| Optimistisch | +53,5 | 9,93 | 1,25 | +22,2 | 25 |
+| Pessimistisch | −39,5 | 12,61 | 0,16 | −84,5 | 25 |
+| Basis | +4,3 | 11,61 | 0,54 | −47,9 | 50 |
+| Optimistisch | +20,0 | 11,11 | 2,03 | +96,0 | 25 |
 
-- **Kansgewogen fair value**: EUR 0,54 (−47,6% ten opzichte van de koers)
-
-**Scenariodefinities.** Alle drie de scenario's zijn per product opgebouwd, met dezelfde
-kostenlogica. In het *pessimistische* scenario daalt RUCONEST met 10% per jaar naar US$197 miljoen
-in 2030 en groeit Joenja fors trager (25%, 18%, 12%, 8%); de omzet zakt naar US$331 miljoen en het
-management moet de kosten terugbrengen naar US$280 miljoen om überhaupt uit de rode cijfers te
-blijven — de vrije kasstroom blijft rond US$9 miljoen steken. In het *basisscenario* daalt RUCONEST
-met 5% per jaar en groeit Joenja af van 32% naar 18%. In het *optimistische* scenario slaagt de
-CVID-studie: RUCONEST daalt nog maar 3% per jaar, Joenja versnelt naar 40% groei en bereikt in 2030
-US$292 miljoen, de omzet komt uit op US$567 miljoen en de EBIT-marge op 25,5%. De kansverdeling van
-25/50/25 is bewust symmetrisch gehouden ondanks het binaire karakter van de studie-uitkomsten:
-zowel de neerwaartse als de opwaartse tak hangt aan gebeurtenissen met een reële kans.
+- **Kansgewogen fair value**: EUR 0,82 (20,8% onder de koers). Dit is de verwachte waarde: elk scenario telt mee naar zijn kans.
+- **Koers naast de scenario's**: De koers van 1,0355 euro ligt tussen basis en optimistisch. Om op de koers uit te komen, moet de kans op het optimistische scenario ongeveer 40% zijn in plaats van 25%. Die extra kans vind ik nog niet onderbouwd. De studie was klein en had geen controlegroep. Jefferies gaf vóór de uitslag 20% kans op een topomzet van 1 miljard dollar.
+- **Toets van het pessimistische scenario**: Het slechtste wat Pharming zelf meemaakte, was een bedrijfsresultaat dat van 36% van de omzet in 2020 naar −3% in 2024 ging. Het slechtste voorbeeld in de sector is Cinryze, ook een C1-middel. Daar viel in 2017 door een productiestop bij een externe fabrikant 66% van de kwartaalomzet weg. Een kwartaal later werd er weer geleverd, en over heel 2017 groeide de verkoop nog 3%. Mijn pessimistische scenario is strenger: 71% minder verkoop, een heel jaar lang. Het optimistische scenario is niet verwaterd. Boven 1,2271 euro wordt de lening aandelen, en dan is de waarde 1,93 euro.
 
 ### Reverse DCF
-- **Impliciete groei %**: **29,6** — de vrije kasstroom moet tien jaar lang met bijna 30% per jaar
-  groeien, en daarna eeuwig met 2%, om de huidige ondernemingswaarde van US$795 miljoen te
-  rechtvaardigen bij een WACC van 10,43% en een startpunt van US$11,7 miljoen.
-- **Historische FCF CAGR %**: negatief — de vrije kasstroom na aandelencompensatie ging van US$72,4
-  mln (2020) naar US$20,4 mln (TTM)
-- **Consensus groei %**: de vier analisten die het aandeel volgen ramen voor 2026 US$403,5 miljoen
-  omzet, boven de door het bedrijf zelf afgegeven bandbreedte van US$375-395 miljoen. De ramingen
-  zijn dus nog niet aangepast aan de guidance-verlaging van 30 juli 2026 en overschatten het jaar
-  met circa 5%.
-- **Interpretatie**: Dit is het meest sprekende cijfer van de hele analyse. De markt prijst in dat
-  Pharming zijn vrije kasstroom tien jaar lang met bijna 30% per jaar laat groeien. Ter vergelijking:
-  de vrije kasstroom na aandelencompensatie is de afgelopen vijf jaar juist met ruim 70 procent gedááld en de omzet groeide met
-  12% per jaar. Bijna 30% kasstroomgroei is niet onmogelijk — het is precies wat er gebeurt als de
-  CVID-studie slaagt en Joenja richting een miljard dollar gaat — maar het is wel wat je moet
-  geloven om vandaag te kopen. Je koopt op deze koers geen ondergewaardeerd bedrijf, je koopt een
-  optie op twee klinische uitkomsten.
+- **Impliciete groei %**: **14,6** per jaar, tien jaar lang, daarna nul
+- **Historische FCF CAGR %**: negatief (na aandelenbeloning van US$72,4 mln in 2020 naar US$21,6 mln in de laatste twaalf maanden)
+- **Consensus groei % (analisten)**: omzet 2026 US$383,4 mln, +1,9% (StockAnalysis, september 2026). Voor 2027 was US$417 mln de raming van vóór de productiestop.
+- **Eindbeeld**: De vrije kasstroom moet groeien van 30 miljoen dollar nu naar 118 miljoen in 2036. In mijn basisscenario is dat 48 miljoen, in het optimistische 297 miljoen. Sinds 2020 daalde de kasstroom juist.
+- **Interpretatie**: Een reverse DCF draait de vraag om. Welke groei moet je geloven om de koers eerlijk te vinden? Hier is dat bijna 15% per jaar, tien jaar achter elkaar. Dat begint met een jaar waarin de kasstroom waarschijnlijk negatief is. Met alleen RUCONEST en Joenja bij APDS lukt dat volgens mij niet. Er moet een nieuw middel of een nieuwe toepassing bij komen. Wie nu koopt, koopt dus vooral een kans op CVID. Dat kan goed uitpakken, maar het is geen koop met korting.
 
 ### EPV (Bruce Greenwald)
-- **Genormaliseerde EBIT-marge %**: 5,92 (mediaan van de EBIT-marges 2021-2025 plus TTM: 6,82; 8,87;
-  −2,20; −2,90; 6,87; 5,02)
-- **Genormaliseerde NOPAT**: US$16,7 mln (genormaliseerde EBIT US$22,3 mln × (1 − 25%))
-- **Maintenance capex**: US$11,2 mln — gelijkgesteld aan de afschrijvingen. Pharming heeft nauwelijks
-  fysieke capex (US$0,75 mln in 2025), maar zijn werkelijke onderhoudsinvestering is de amortisatie
-  van gekochte productrechten; die moet vervangen worden door nieuwe in-licenties. Deze
-  gelijkstelling is de conservatieve keuze en laat de aangepaste verdiencapaciteit gelijk aan NOPAT.
-- **Adjusted earnings power**: US$16,7 mln
-- **EPV per aandeel**: **EUR 0,25** (US$160,2 mln bedrijfswaarde plus US$43,9 mln nettokas, gedeeld
-  door 707,78 mln aandelen, omgerekend tegen 1,157)
-- **Groeipremie %**: de DCF-basiswaarde ligt 51% boven de EPV; de **koers** ligt 311% boven de EPV,
-  ofwel 4,1 keer de waarde zonder enige groei.
+- **Genormaliseerde EBIT-marge %**: 6,84 (middelste waarde van 2021 tot en met 2025 en de laatste twaalf maanden)
+- **Genormaliseerde NOPAT**: US$19,6 mln (bedrijfsresultaat US$26,5 mln min 25,8% belasting)
+- **Maintenance capex**: US$12,0 mln, gelijk aan de afschrijvingen. Dat is voorzichtig, want de gekochte rechten moeten ooit worden vervangen.
+- **Adjusted earnings power**: US$19,6 mln
+- **EPV per aandeel**: **EUR 0,32** (US$169,1 mln waarde plus US$75,0 mln nettokas)
+- **Groeipremie %**: de DCF-basiswaarde ligt 69% boven de EPV
+- **De koers in twee stukken**: Van de koers van 1,04 euro betaal je 0,32 euro voor het bedrijf zoals het nu is. De andere 0,71 euro betaal je voor groei, en dat is 69% van de koers. Dat eerste deel gaat ervan uit dat RUCONEST weer wordt gemaakt. Pharming verdient op zijn geld nu net iets minder dan het kost (11,2% tegen 11,6%). Groei voegt op dit niveau dus nauwelijks waarde toe.
 
 ### Andere methoden
-- **DDM uitgevoerd?** false — Pharming keert geen dividend uit en zal dat binnen de horizon niet doen.
-- **SOTP uitgevoerd?** false — geen conglomeraat; de twee producten delen dezelfde verkoop- en
-  onderzoeksorganisatie en zijn niet los te waarderen zonder de kostenbasis willekeurig toe te delen.
+- **DDM uitgevoerd?** false (geen dividend)
+- **SOTP uitgevoerd?** false (de twee middelen delen dezelfde kosten)
 
 ### Synthese fair value
-- **Bandbreedte laag**: 0,15
-- **Bandbreedte centraal**: 0,38
-- **Bandbreedte hoog**: 1,25
-- **Methode-gewichten**: DCF 60%, EPV 30%, multiples 10%
-- **Margin of safety vereist %**: 30
-- **Koopniveau**: 0,26 (fair value basis EUR 0,38 × 0,70)
+- **Bandbreedte laag**: 0,16
+- **Bandbreedte centraal**: 0,53
+- **Bandbreedte hoog**: 2,03
+- **Methode-gewichten** (som = 100%):
+  - DCF %: 60
+  - EPV %: 30
+  - Multiples %: 10
+- **Margin of safety vereist %**: 40
+- **Koopniveau**: 0,32 (fair value basis 0,54 × 0,60)
 - **Synthese-toelichting:**
 
-De drie methoden wijzen dezelfde kant op, maar met een grote spreiding. De DCF geeft EUR 0,38, de
-waarde zonder groei EUR 0,25, en de relatieve waardering — 2,2 keer de omzet tegenover 16 keer bij
-de overname van KalVista — is de enige die voor het aandeel pleit. Ik weeg de DCF het zwaarst omdat
-die de kostenbasis expliciet meeneemt, en de EPV substantieel omdat die laat zien wat je krijgt als
-de pijplijn niets oplevert: een kwart van de huidige koers. De multiples krijgen weinig gewicht,
-want een omzetmultiple zegt niets over een bedrijf waarvan de kosten 85% van de omzet bedragen. De
-markt betaalt vandaag ruim vier keer de no-growth-waarde; dat is de groeipremie waar het om draait.
-Gegeven de binaire pijplijn, de negatieve ROIC-WACC-spread en het feit dat 74% van de DCF-waarde
-in de terminale waarde zit, is een veiligheidsmarge van 30% het minimum. Onder EUR 0,26 wordt het
-aandeel interessant voor wie het klinische risico bewust wil nemen.
+De drie methoden geven 0,54 euro (DCF), 0,32 euro (EPV) en 1,10 euro (multiples). Het laatste getal gebruikt de verhouding tussen beurswaarde en omzet van BioCryst, 2,16 keer. Ik geef dat weinig gewicht, want BioCryst groeit veel harder. Gewogen kom ik op 0,53 euro. De bandbreedte van 0,16 tot 2,03 is erg groot. Dat is eerlijk: de uitkomst hangt af van een fabriek en een studie. Daarom vraag ik 40% korting, tegen 30% in augustus. Voor de beslissing: op deze koers krijg je geen vergoeding voor het risico dat je loopt. Een overname zou de uitkomst kunnen veranderen, maar die is niet te voorspellen en zit niet in dit getal.
 
 ### Gevoeligheid (DCF)
 
-Fair value per aandeel in EUR. Rijen: samengestelde groei van de vrije kasstroom in de vijf
-projectiejaren. Kolommen: WACC. Terminale groei constant op 2%.
+Fair value per aandeel in euro. Rijen: groei van de vrije kasstroom in jaar 1 tot en met 5. Daarna 2% per jaar tot en met jaar 10 en dan nul. Kolommen: WACC.
 
-| FCF-groei ↓ / WACC → | 8,5% | 9,5% | 10,5% | 11,5% | 12,5% | 13,5% |
+| Groei ↓ / WACC → | 8,5% | 9,5% | 10,5% | 11,5% | 12,5% | 13,5% |
 |---|---|---|---|---|---|---|
-| −5,0% | 0,229 | 0,207 | 0,190 | 0,177 | 0,166 | 0,157 |
-| 0,0% | 0,262 | 0,235 | 0,214 | 0,198 | 0,185 | 0,174 |
-| +5,0% | 0,300 | 0,267 | 0,242 | 0,222 | 0,206 | 0,193 |
-| +10,0% | 0,343 | 0,304 | 0,274 | 0,250 | 0,231 | 0,215 |
-| +15,0% | 0,392 | 0,346 | 0,310 | 0,282 | 0,259 | 0,241 |
+| −5% | 0,51 | 0,47 | 0,43 | 0,41 | 0,38 | 0,36 |
+| 0% | 0,61 | 0,55 | 0,51 | 0,48 | 0,45 | 0,42 |
+| +5% | 0,73 | 0,66 | 0,60 | 0,56 | 0,52 | 0,49 |
+| +10% | 0,87 | 0,78 | 0,72 | 0,66 | 0,61 | 0,57 |
+| +15% | 1,04 | 0,93 | 0,85 | 0,78 | 0,72 | 0,67 |
 
-Deze matrix varieert alleen de disconteringsvoet en een uniforme kasstroomgroei; het
-basisscenario hierboven komt hoger uit (EUR 0,376) omdat de kasstroom daar niet gelijkmatig groeit
-maar versnelt naarmate Joenja de omzetmix domineert. De boodschap is dezelfde: zelfs bij een WACC
-van 8,5% — de sectorwaarde van Damodaran, dus zonder size premium — en 15% gelijkmatige
-kasstroomgroei komt de waarde niet boven EUR 0,40. De huidige koers van EUR
-1,024 valt volledig buiten deze matrix. Om daar te komen moet de kasstroom niet met 15% maar met
-ongeveer 30% per jaar groeien, en dat is precies wat de reverse DCF laat zien. De waardering is dus
-niet gevoelig voor de disconteringsvoet; ze is gevoelig voor één ding: de vraag of de vrije
-kasstroom kan verdriedubbelen.
+**Wat beweegt de basiswaarde van 0,54 euro het meest?**
+
+| Verandering | Fair value |
+|---|---|
+| Er was nooit een productiestop | 0,74 |
+| De stop duurt een kwartaal langer | 0,47 |
+| Geen blijvend verlies van patiënten (in plaats van 10%) | 0,66 |
+| 25% blijvend verlies van patiënten | 0,31 |
+| RUCONEST blijft na de herstart gelijk | 0,98 |
+| RUCONEST krimpt 9% per jaar | 0,38 |
+| Joenja verkoopt elk jaar 10% meer | 0,66 |
+| De kosten zijn elk jaar 10% lager | 0,78 |
+
+Geen van deze veranderingen brengt de basiswaarde boven de koers. Daar zijn er twee of meer tegelijk voor nodig, of succes bij CVID.
 
 ---
 
 ## 13. Databronnen
 
 ### Bronnen-hiërarchie
-- **Jaarverslag PDF / IR-pagina / SEC-filing** → betrouwbaarheid **HOOG**
+- **Jaarverslag / SEC-melding / IR-pagina** → betrouwbaarheid **HOOG**
 - **Beursmelding / persbericht met jaarrekening** → betrouwbaarheid **HOOG**
-- **Aggregator** (StockAnalysis / MarketScreener / Simply Wall St) → betrouwbaarheid **AGGREGATOR**
+- **Aggregator** (StockAnalysis, MarketScreener, 6ix) → betrouwbaarheid **AGGREGATOR**
 
 ### Financiële bronnen (10 jaar historie)
 
 | Jaar | Bron | URL | Betrouwbaarheid |
 |---|---|---|---|
-| 2016 | Pharming Report on Preliminary Financial Results 2016 | https://www.pharming.com/sites/default/files/imce/Public%20Documents/2016/PR%20Full%20Year%20Results%202016.pdf | HOOG |
-| 2017 | Pharming Full Year Results 2018 (vergelijkende kolom) | https://www.pharming.com/files/1-pr-full-year-results-2018.pdf | HOOG |
-| 2018 | Pharming Full Year Results 2018 | https://www.pharming.com/files/1-pr-full-year-results-2018.pdf | HOOG |
-| 2019 | Pharming Full Year Results 2020 (herziene vergelijkende kolom) | https://www.pharming.com/files/2020-full-year-results-pr-04mar21-final-pdf.pdf | HOOG |
-| 2020 | Pharming Full Year Results 2021 (USD) en 2020 (EUR) | https://www.pharming.com/files/pharming-group-financial-results-full-year-2021-final-1.pdf | HOOG |
-| 2021 | Pharming Annual Report 2021 + persbericht FY2021 | https://www.pharming.com/sites/default/files/imce/Public%20Documents/Annual%20report%202022%2006APR22%20compressed.pdf | HOOG |
-| 2022 | Pharming 4Q/FY2023 persbericht (vergelijkende kolom) | https://www.pharming.com/files/pharming-group-4q-2023-financial-results-en-14mar2024-final.pdf | HOOG |
-| 2023 | Form 20-F FY2025, R3/R5/R7 (herzien) | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R3.htm | HOOG |
-| 2024 | Form 20-F FY2025, R3/R5/R7 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R5.htm | HOOG |
-| 2025 | Form 20-F FY2025, R3/R5/R7 + persbericht 4Q/FY2025 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R7.htm | HOOG |
-
-*2015 is eveneens gedekt (vergelijkende kolom in het persbericht over 2016, HOOG), maar valt buiten
-het tienjaarsvenster 2016-2025 dat de tabel hanteert.*
-
-**Alle tien jaren zijn HOOG.** Er is geen enkel jaar op een aggregator gebaseerd en er staat geen
-enkele cel in de financiële tabellen die niet uit een geopend document komt.
+| 2016 | Report on Preliminary Financial Results 2016 | https://www.pharming.com/sites/default/files/imce/Public%20Documents/2016/PR%20Full%20Year%20Results%202016.pdf | HOOG |
+| 2017 | Persbericht FY2018 (vergelijkende kolom) | https://www.pharming.com/files/1-pr-full-year-results-2018.pdf | HOOG |
+| 2018 | Persbericht FY2018 en SEC-cijferbestand | https://www.pharming.com/files/1-pr-full-year-results-2018.pdf | HOOG |
+| 2019 | Persbericht FY2020 (euro); dollar uit SEC-cijferbestand | https://www.pharming.com/files/2020-full-year-results-pr-04mar21-final-pdf.pdf | HOOG |
+| 2020 | Persbericht FY2021 en SEC-cijferbestand | https://www.pharming.com/files/pharming-group-financial-results-full-year-2021-final-1.pdf | HOOG |
+| 2021 | Annual Report 2021 en SEC-cijferbestand | https://www.pharming.com/sites/default/files/imce/Public%20Documents/Annual%20report%202022%2006APR22%20compressed.pdf | HOOG |
+| 2022 | Persbericht FY2023 en SEC-cijferbestand | https://www.pharming.com/files/pharming-group-4q-2023-financial-results-en-14mar2024-final.pdf | HOOG |
+| 2023 | Persbericht FY2023 en Form 20-F FY2025 | https://www.pharming.com/files/pharming-group-4q-2023-financial-results-en-14mar2024-final.pdf | HOOG |
+| 2024 | Persbericht FY2025 en Form 20-F FY2025 | https://www.pharming.com/files/pharming-group-reports-4q25-fy25-results-en-12mar26.pdf | HOOG |
+| 2025 | Persbericht FY2025 en Form 20-F FY2025 | https://www.pharming.com/files/pharming-group-reports-4q25-fy25-results-en-12mar26.pdf | HOOG |
 
 ### Jaarverslagen geraadpleegd
 
 | Jaar | Bron | URL |
 |---|---|---|
-| 2025 | Annual Report 2025 (online) / Form 20-F | https://annualreport.pharming.com/ |
-| 2023 | Annual Report 2023 (PDF) | https://www.pharming.com/sites/default/files/imce/Public%20Documents/2024/Pharming%20Annual%20Report%202023_website.pdf |
-| 2021 | Annual Report 2021 (PDF) | https://www.pharming.com/sites/default/files/imce/Public%20Documents/Annual%20report%202022%2006APR22%20compressed.pdf |
-| 2019 | Annual Report 2019 (PDF) | https://www.pharming.com/sites/default/files/imce/Public%20Documents/Annual%20report%202019%20complete%20copy%2031MAR2020%20SEM.pdf |
+| 2025 | Form 20-F FY2025 (met vergelijkende cijfers 2024 en 2023) | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/pharm-20251231.htm |
+| 2018-2025 | SEC-cijferbestand uit alle 20-F-jaarverslagen | https://data.sec.gov/api/xbrl/companyfacts/CIK0001828316.json |
 
 ### Beursmeldingen geraadpleegd
 
 | Datum | Omschrijving | URL |
 |---|---|---|
-| 2026-07-30 | 2Q/1H2026-resultaten en verlaging jaarverwachting met US$30 mln | https://www.pharming.com/files/pharming-group-reports-2q-1h26-results-en-30july2026.pdf |
-| 2026-07-30 | Presentatie 2Q/1H2026 (pijplijn, mijlpalen, kaspositie) | https://www.pharming.com/files/pharming-2q-1h2026-presentation-final-30july2026.pdf |
-| 2026-07-30 | Transcript analistencall 2Q/1H2026 | https://www.pharming.com/files/2q-1h-2026-results-call-transcript-30july26.pdf |
-| 2026-03-12 | 4Q/FY2025-resultaten en oorspronkelijke guidance 2026 | https://www.pharming.com/files/pharming-group-reports-4q25-fy25-results-en-12mar26.pdf |
-| 2016-12-08 | Afronding overname Noord-Amerikaanse RUCONEST-rechten van Valeant | https://www.pharming.com/files/closing-of-acquisition.pdf |
+| 2026-12-23 | Productie RUCONEST blijft stil; nieuws half januari | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000057/pharmingprovidesupdateonru.htm |
+| 2026-11-30 | Positieve fase II-resultaten bij CVID | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000055/pharmingreportspositivepha.htm |
+| 2026-11-25 | Productie RUCONEST stilgelegd | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000053/pharmingtemporarilypausesr.htm |
+| 2026-11-06 | Britse goedkeuring Joenja voor kinderen | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000051/mhraapprovespharmingsjoenj.htm |
+| 2026-10-27 | Resultaten derde kwartaal 2026 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm |
+| 2026-10-14 | Fase II-resultaten bij genetische afweerstoornissen | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000045/pharmingpresentspositiveph.htm |
+| 2026-09-29 | Vertrek topman Chouraqui | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000043/pharmingannouncesceotransi.htm |
+| 2026-07-30 | Halfjaarcijfers 2026 en verlaagde verwachting | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000033/a2026hy1pressrelease.htm |
+| 2026-05-07 | Resultaten eerste kwartaal 2026 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000023/a2026q1pressrelease.htm |
+| 2026-03-12 | Jaarcijfers 2025 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000008/a2025q4pressrelease.htm |
+| 2025-11-06 | Resultaten derde kwartaal 2025 | https://www.sec.gov/Archives/edgar/data/1828316/000182831625000049/a2025q3pressrelease.htm |
 
 ### IPO-prospectus
 - **Geraadpleegd?** false
 - **URL**: n.v.t.
 - **Pre-IPO data beschikbaar?** false
-- **Pre-IPO bron**: n.v.t. — de beursgang dateert van juni 1999 en valt ruim buiten het
-  analysevenster. Een IPO-correctie is niet van toepassing.
+- **Pre-IPO bron**: n.v.t. (beursgang in 1999, ruim buiten het venster)
 
 ### Non-GAAP
 - **Gebruikt?** false
-- **Toelichting**: Pharming publiceert uitsluitend IFRS-cijfers. Alle bedragen in dit rapport zijn
-  IFRS zoals gerapporteerd. De enige eigen bewerkingen zijn: (a) de TTM-reeks, berekend als FY2025
-  minus 1H2025 plus 1H2026; (b) de aftrek van aandelencompensatie in de vrije-kasstroommaatstaven;
-  (c) de normalisatie van de kasbelasting naar 25% in de waardering. Alle drie zijn expliciet
-  benoemd op de plaats waar ze gebruikt worden.
+- **Toelichting**: Alle bedragen volgen de boekhoudregels (IFRS). Eigen bewerkingen zijn: de laatste twaalf maanden (TTM), de aftrek van aandelenbeloning in de vrije kasstroom, en de genormaliseerde belasting in de waardering.
 
 ### Ontbrekende data (eerlijke lijst)
-- **Gewogen gemiddeld aantal aandelen per jaar** — niet zichtbaar in de R-pagina's van het 20-F en
-  niet in de persberichten. De kolom "aandelen" bevat waar mogelijk het aantal uitstaande aandelen
-  ultimo periode; voor 2022, 2023 en 2024 blijft de cel leeg.
-- **Aandelencompensatie 2015, 2016 en 2022** — niet als last gepubliceerd in de geopende bronnen;
-  de FCF-na-SBC voor 2022 blijft daarom leeg.
-- **Afschrijvingen 2020, 2021 en 2022** — niet apart in de geopende bronnen, waardoor EBITDA en
-  nettoschuld/EBITDA voor die jaren leeg blijven.
-- **Omzetsplitsing naar geografie** — de segmentnoot van het 20-F (R11, R42) rendert leeg in de
-  XBRL-viewer. Alleen de klantconcentratie (77% via twee Amerikaanse specialty pharmacies) is hard.
-- **Beloning CEO en CFO over 2025, bonuscriteria, CEO pay ratio, aandelenbezitseis** — Item 6.B van
-  het 20-F en het remuneratierapport 2025 waren niet volledig op te halen. Staat op de haallijst.
-- **Personeelsaantal 2024 en 2025** — laatste geverifieerde stand is 415 per ultimo 2023.
-- **Individuele insidertransacties** — de enige beschikbare aggregator geeft koersen die met een
-  factor 50 tot 100 afwijken van de werkelijke beurskoers en is dus intern inconsistent. Niet
-  overgenomen.
-- **Grootaandeelhouders via het AFM-register** — het register is een JavaScript-toepassing die niet
-  te lezen is; de top-5 komt uit een aggregator en is als zodanig gemarkeerd.
-- **Dollarcijfers voor 2015 tot en met 2019** — bestaan niet: het bedrijf heeft alleen 2020
-  herrekend bij de valutawissel. Niet zelf omgerekend.
-- **Historische tienjaarsgemiddelden van de waarderingsratio's** — niet zinvol te berekenen omdat de
-  winst in vier van de tien jaren negatief was.
-- **Segmentcijfers HAE-portfolio van Takeda, CSL en Ionis** — niet als segment gerapporteerd.
-- **IPO-koers 1999** — niet uit een openbare bron te verifiëren.
+- **De omvang van de vastgehouden partijen RUCONEST en de voorraad bij apotheken.** Pharming noemt geen aantallen. Dit is het belangrijkste gat in de analyse.
+- **De financiële gevolgen van de productiestop.** Pharming geeft geen schatting en zegt in de berichten van 25 november en 23 december niets over de verwachting voor 2026.
+- **De naam van de afvuller waar de test mislukte.** Het persbericht noemt hem niet. Het 20-F noemt BioConnection de vaste partner voor afvullen; Pharming bezit daar 23% van.
+- **De kosten en startdatum van de fase III-studie bij CVID.**
+- **Aandelenaantal per 30 september 2026.** Ik gebruik dat van 30 juni 2026.
+- **Bruto schuld 2019 in dollars**, en daardoor de ROIC over 2019.
+- **RUCONEST-omzet 2021 apart**, en marktaandelen van concurrenten.
+- **Actuele consensus na de productiestop.** De ramingen van StockAnalysis zijn van eind september.
+- **IPO-koers 1999.**
 
 ### Peildatum analyse
-- 2026-08-17 (koersdatum; EUR/USD 1,157 per 14-08-2026, laatst beschikbare noteringsdag)
+- 2026-12-24
 
 ---
 
@@ -1318,47 +888,44 @@ enkele cel in de financiële tabellen die niet uit een geopend document komt.
 
 | Titel | URL | Type |
 |---|---|---|
-| Pharming Group — Financial documents (IR-index) | https://www.pharming.com/investors/financial-documents | beurswebsite |
-| Pharming Group — SEC filings (index) | https://www.pharming.com/investors/sec-filings | beurswebsite |
-| Form 20-F FY2025 — FilingSummary | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/FilingSummary.xml | jaarverslag |
-| Form 20-F FY2025 — geconsolideerde winst-en-verliesrekening (R3) | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R3.htm | jaarverslag |
-| Form 20-F FY2025 — geconsolideerde balans (R5) | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R5.htm | jaarverslag |
-| Form 20-F FY2025 — geconsolideerd kasstroomoverzicht (R7) | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R7.htm | jaarverslag |
-| Form 20-F FY2025 — Abliva-overnamebalans (R41) | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/R41.htm | jaarverslag |
-| Form 20-F FY2025 (volledig document) | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/pharm-20251231.htm | jaarverslag |
-| Pharming Annual Report 2025 (online) | https://annualreport.pharming.com/ | jaarverslag |
-| Pharming Annual Report 2023 (PDF) | https://www.pharming.com/sites/default/files/imce/Public%20Documents/2024/Pharming%20Annual%20Report%202023_website.pdf | jaarverslag |
-| Pharming Annual Report 2021 (PDF) | https://www.pharming.com/sites/default/files/imce/Public%20Documents/Annual%20report%202022%2006APR22%20compressed.pdf | jaarverslag |
-| Pharming Annual Report 2019 (PDF) | https://www.pharming.com/sites/default/files/imce/Public%20Documents/Annual%20report%202019%20complete%20copy%2031MAR2020%20SEM.pdf | jaarverslag |
-| Pharming 2Q/1H 2026 results (persbericht) | https://www.pharming.com/files/pharming-group-reports-2q-1h26-results-en-30july2026.pdf | beursmelding |
-| Pharming 2Q/1H 2026 presentatie | https://www.pharming.com/files/pharming-2q-1h2026-presentation-final-30july2026.pdf | beursmelding |
-| Pharming 2Q/1H 2026 analistencall transcript | https://www.pharming.com/files/2q-1h-2026-results-call-transcript-30july26.pdf | beursmelding |
-| Pharming 4Q/FY 2025 results (persbericht) | https://www.pharming.com/files/pharming-group-reports-4q25-fy25-results-en-12mar26.pdf | beursmelding |
-| Pharming 4Q/FY 2023 results (persbericht) | https://www.pharming.com/files/pharming-group-4q-2023-financial-results-en-14mar2024-final.pdf | beursmelding |
-| Pharming FY2021 results (persbericht) | https://www.pharming.com/files/pharming-group-financial-results-full-year-2021-final-1.pdf | beursmelding |
-| Pharming FY2020 results (persbericht, EUR) | https://www.pharming.com/files/2020-full-year-results-pr-04mar21-final-pdf.pdf | beursmelding |
-| Pharming FY2019 results (persbericht) | https://www.pharming.com/files/pr-full-year-results-2019-1300-analyst-call-sem-1.pdf | beursmelding |
-| Pharming FY2018 results (persbericht) | https://www.pharming.com/files/1-pr-full-year-results-2018.pdf | beursmelding |
-| Pharming FY2016 results (persbericht) | https://www.pharming.com/sites/default/files/imce/Public%20Documents/2016/PR%20Full%20Year%20Results%202016.pdf | beursmelding |
-| Pharming — afronding overname RUCONEST Noord-Amerika van Valeant | https://www.pharming.com/files/closing-of-acquisition.pdf | beursmelding |
-| Pharming — About Pharming (bedrijfsgeschiedenis en mijlpalen) | https://www.pharming.com/our-company/about-pharming | beurswebsite |
-| Pharming — Leadership team | https://www.pharming.com/our-company/our-leadership | beurswebsite |
-| Beursgenoten — koers Pharming (Euronext, 17-08-2026) | https://www.beursgenoten.nl/koersen/euronext-aandelen-amsterdam/pharming/koers | databron |
-| CentralCharts — koers en volume Pharming | https://www.centralcharts.com/en/8697-pharming-group/quotes | databron |
-| MarketScreener — Pharming quotes en marktkapitalisatie | https://www.marketscreener.com/quote/stock/PHARMING-GROUP-N-V-12738425/quotes/ | aggregator |
-| StockAnalysis — Pharming (PHAR) forecast en consensus | https://stockanalysis.com/stocks/phar/forecast/ | aggregator |
-| StockAnalysis — BioCryst Pharmaceuticals (BCRX) | https://stockanalysis.com/stocks/bcrx/ | aggregator |
-| StockAnalysis — KalVista Pharmaceuticals (KALV) | https://stockanalysis.com/stocks/kalv/ | aggregator |
-| Simply Wall St — Pharming ownership | https://simplywall.st/stocks/us/pharmaceuticals-biotech/otc-phgu.f/pharming-group/ownership | aggregator |
-| FRED — 10-Year Treasury Constant Maturity Rate (DGS10) | https://fred.stlouisfed.org/series/DGS10 | databron |
-| Damodaran — Historical Implied Equity Risk Premiums | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html | onderzoeksrapport |
-| Damodaran — Industry betas (januari 2026) | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html | onderzoeksrapport |
-| Damodaran — Cost of capital by industry (VS, januari 2026) | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html | onderzoeksrapport |
-| Grand View Research — Hereditary Angioedema Therapeutics Market | https://www.grandviewresearch.com/industry-analysis/hereditary-angioedema-hae-therapeutics-market | onderzoeksrapport |
-| Chiesi Group — overname KalVista Pharmaceuticals | https://www.chiesi.com/en/media-hub/press-releases/chiesi-group-to-acquire-kalVista-pharmaceuticals-expanding-its-global-rare-disease-portfolio | nieuwsartikel |
-| KalVista — FDA-goedkeuring EKTERLY (sebetralstat) | https://ir.kalvista.com/news-releases/news-release-details/kalvista-pharmaceuticals-announces-fda-approval-ekterlyr | nieuwsartikel |
-| Pharming — openbaar bod op Abliva AB | https://www.pharming.com/sites/default/files/imce/Press%20releases/Pharming%20announces%20public%20cash%20offer%20to%20the%20shareholders%20of%20Abliva%20AB_EN_15DEC24.pdf | beursmelding |
-| Nasdaq — Pharming Group ADS (1 ADS = 10 gewone aandelen) | https://www.nasdaq.com/market-activity/stocks/phar/financials | databron |
+| Form 20-F FY2025 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000015/pharm-20251231.htm | jaarverslag |
+| SEC-cijferbestand Pharming | https://data.sec.gov/api/xbrl/companyfacts/CIK0001828316.json | jaarverslag |
+| Overzicht SEC-meldingen Pharming | https://data.sec.gov/submissions/CIK0001828316.json | databron |
+| Pharming financial documents | https://www.pharming.com/investors/financial-documents | beurswebsite |
+| Persbericht derde kwartaal 2026 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm | beursmelding |
+| Persbericht productiestop 25-11-2026 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000053/pharmingtemporarilypausesr.htm | beursmelding |
+| Persbericht vervolg 23-12-2026 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000057/pharmingprovidesupdateonru.htm | beursmelding |
+| Persbericht CVID 30-11-2026 | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000055/pharmingreportspositivepha.htm | beursmelding |
+| Persbericht vertrek topman | https://www.sec.gov/Archives/edgar/data/1828316/000182831626000043/pharmingannouncesceotransi.htm | beursmelding |
+| Plaatsing converteerbare lening 2029 | https://www.pharming.com/files/pharming-pricing-press-release-en-18april24.pdf | beursmelding |
+| Motley Fool, transcript derde kwartaal 2026 | https://www.fool.com/earnings/call-transcripts/2026/10/27/pharming-phar-q3-2026-earnings-call-transcript/ | nieuwsartikel |
+| Pharmexec, topman stapt op | https://www.pharmexec.com/view/ceo-fabrice-chouraqui-steps-down | nieuwsartikel |
+| De Aandeelhouder, Jefferies over de productiestop | https://www.deaandeelhouder.nl/nieuws/2026/11/25/beursblik-overdreven-koersreactie-bij-pharming/ | nieuwsartikel |
+| Beursgenoten, Jefferies over de kans bij CVID | https://www.beursgenoten.nl/analyses/nieuwsflash/pharming-1-16-speculatief-maar-met-steeds-meer-inhoud | nieuwsartikel |
+| IEX, vertraging FALCON naar 2028 | https://www.iex.nl/Nieuws/882301/Beursblik-geruststellende-update-Pharming.aspx | nieuwsartikel |
+| Investing.com, H.C. Wainwright houdt koopadvies | https://nl.investing.com/news/analyst-ratings/hc-wainwright-handhaaft-koopadvies-pharming-group-na-ruconestupdate-93CH-1006583 | nieuwsartikel |
+| Shire 10-Q derde kwartaal 2017 (Cinryze) | https://www.sec.gov/Archives/edgar/data/0000936402/000093640217000039/q310q-093017.htm | jaarverslag |
+| Shire 10-K 2017 (Cinryze) | https://www.sec.gov/Archives/edgar/data/936402/000093640218000007/q410k-123117.htm | jaarverslag |
+| Shire resultaten tweede kwartaal 2018 | https://www.sec.gov/Archives/edgar/data/936402/000093640218000052/erq22018-exhibit991.htm | beursmelding |
+| Yahoo Finance, Shire over verlies van nieuwe patiënten | https://uk.finance.yahoo.com/news/shire-delivers-third-quarter-earnings-111645255.html | nieuwsartikel |
+| HCPLive, FDA-datum deucrictibant | https://www.hcplive.com/view/fda-accepts-nda-oral-deucrictibant-hae-attacks | nieuwsartikel |
+| KalVista, cijfers Ekterly tot februari 2026 | https://www.stocktitan.net/sec-filings/KALV/8-k-kal-vista-pharmaceuticals-inc-reports-material-event-978b0dd56ad6.html | beursmelding |
+| BigGo, KalVista-call maart 2026 | https://finance.biggo.com/quote/KALV/earnings-call/US_KALV_2026-03-25 | nieuwsartikel |
+| KalVista, afronding overname door Chiesi | https://ir.kalvista.com/news-releases | beursmelding |
+| StockAnalysis, BioCryst | https://stockanalysis.com/stocks/bcrx/ | aggregator |
+| StockAnalysis, ramingen Pharming | https://stockanalysis.com/stocks/phar/forecast/ | aggregator |
+| MarketScreener, koers en consensus Pharming | https://nl.marketscreener.com/koers/aandeel/PHARMING-GROUP-N-V-116960810/ | aggregator |
+| 6ix, AFM-meldingen grootaandeelhouders | https://6ix.com/stock/euronext-pharm/pharming-group-nv-1 | aggregator |
+| Pennywatch, shortposities | https://pennywatch.nl/aandelen-2/pharming/ | aggregator |
+| AFM-register, verkoop door A. Relan | https://www.afm.nl/en/sector/registers/meldingenregisters/transacties-leidinggevenden-mar19-/details?id=20251126321F460C-1976-4503-8AE8-D92C7E10CE71 | databron |
+| FRED, Amerikaanse 10-jaarsrente | https://fred.stlouisfed.org/series/DGS10 | databron |
+| Damodaran, ERP 1 december 2026 | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm | onderzoeksrapport |
+| Damodaran, beta per sector | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html | onderzoeksrapport |
+| Damodaran, R&D per sector | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/R&D.html | onderzoeksrapport |
+| Damodaran, WACC per sector (17-08-2026) | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html | onderzoeksrapport |
+| Grand View Research, HAE-markt (17-08-2026) | https://www.grandviewresearch.com/industry-analysis/hereditary-angioedema-hae-therapeutics-market | onderzoeksrapport |
+| Pharming, terugkoop rechten van Valeant (17-08-2026) | https://www.pharming.com/files/closing-of-acquisition.pdf | beursmelding |
+| Pharming, geschiedenis (17-08-2026) | https://www.pharming.com/our-company/about-pharming | beurswebsite |
 
 ---
 
@@ -1366,40 +933,44 @@ enkele cel in de financiële tabellen die niet uit een geopend document komt.
 
 | Datum | Versie | Wijziging |
 |---|---|---|
-| 2026-08-17 | 1.0 | Eerste publicatie |
+| 2026-08-17 | 1.0 | Eerste publicatie: PASS, 14/45, fair value basis 0,38 bij koers 1,024 |
+| 2026-12-27 | 2.0 | Volledige herziening op koers 1,0355: productiestop RUCONEST, vertrek topman, CVID-uitslag, cijfers derde kwartaal. Rekenfout hersteld (aandelenbeloning werd dubbel afgetrokken). Model van 5 naar 10 jaar. Magic Formula van 1 naar 3 door juiste definitie. Aantreden Chouraqui verbeterd naar maart 2025. Uitkomst: PASS, 16/45, fair value basis 0,54, kansgewogen 0,82 |
 
 ---
 
-## Opmerkingen voor Claude Code (stage 2)
+## Afronding (check voor oplevering)
 
-1. **Twee resultatentabellen, twee valuta.** De valutawissel per 1-1-2021 maakt één doorlopende
-   tienjaarsreeks onmogelijk zonder zelf om te rekenen. Ik heb dat bewust niet gedaan. Bij de
-   JSON-conversie: `valuta_label` = "USD mln" en vul `financieel.resultatenrekening[]` met de
-   jaren 2020-2025 plus TTM. De eurojaren 2015-2019 horen als toelichtende tabel in
-   `toelichting_resultaten` of als aparte noot — niet als numerieke rijen in dezelfde reeks.
-2. **De DCF is niet met één groeipercentage gemodelleerd** maar met een volledig omzet- en
-   margepad. Het blok "DCF-invoeren" bevat de resulterende samengestelde FCF-groei per scenario,
-   zodat `dcf_calculator.py` reproduceerbaar is. Let op: `g1` is een resultante, geen invoer —
-   het script zal met een uniform groeipercentage een lagere waarde vinden (zie de
-   gevoeligheidsmatrix, rij +15% bij 10,5% WACC geeft EUR 0,310) omdat het versnellende karakter
-   van het kasstroompad verloren gaat. Wijkt de scriptuitkomst meer dan 1% af van EUR 0,38 (basis),
-   noteer het verschil hier en neem de scriptuitkomst over.
-3. **Fair values zijn in EUR**, de kasstromen in USD, omgerekend tegen EUR/USD 1,157 (14-08-2026).
-   Zet `fair_value.valuta_kasstromen` op "USD" en let erop dat `executive_summary.fair_value_basis`
-   in EUR staat, consistent met `meta.koers`.
-4. **Openstaande haallijst** (zie Stap 0.5): 20-F FY2025 volledig, Annual Report 2025 PDF,
-   remuneratierapport 2024/2025. Deze dekken de beloningssectie, het personeelsaantal, de
-   grootaandeelhouders en de geografische omzetsplitsing.
-5. **Wat werkte en wat niet — voor de METHODE-lijst:**
-   - *Betrouwbaar:* SEC R-pagina's van het 20-F (R3/R5/R7/R41) geven de volledige geauditeerde
-     jaarrekening in kleine, goed leesbare stukken. Voor elke SEC-filer is dit sneller en
-     betrouwbaarder dan het hoofddocument. De IR-index van Pharming zelf is uitzonderlijk compleet
-     en gaat terug tot 2016.
-   - *Werkt niet:* de segmentpagina's van het 20-F (R11, R42) renderen leeg — de XBRL-viewer toont
-     alleen puntjes. Yahoo Finance en StockAnalysis geven voor PHARM.AS structureel verouderde
-     koersen (weken tot maanden achter). live.euronext.com levert geen koersdata via fetch.
-     Beursduivel, IEX en de FT blokkeren via robots.txt. Voor een actuele Euronext-koers werkte
-     **beursgenoten.nl** wel, bevestigd door centralcharts.com.
-   - *Let op bij Nederlandse dubbelnoteringen:* Pharming's Nasdaq-notering is een ADS die tien
-     gewone aandelen vertegenwoordigt. Analistenkoersdoelen in dollars (US$34,35) moeten door tien
-     én door de wisselkoers voordat ze met de Amsterdamse koers vergelijkbaar zijn.
+- [x] Elk cijfer in de tabellen heeft een bron of staat op "—"
+- [x] De recente 5 jaren in sectie 13 zijn allemaal HOOG
+- [x] Geen enum-variant verzonnen
+- [x] Scorekaart heeft 9 frameworks (1+1+1+3+3+2+3+1+1 = 16, max 45)
+- [x] Synthese-toelichting aanwezig
+- [x] Non-GAAP toegelicht
+- [x] IPO-correctie niet van toepassing (1999)
+- [x] De vier leesblokken staan in de samenvatting
+- [x] De koers ligt binnen de scenario's en dat staat er
+- [x] Pre-mortem aanwezig; elk risico heeft JA of NEE bij blijvend verlies
+- [x] Sectie 9 is een lijst meetpunten
+
+---
+
+## Opmerkingen voor Claude Code
+
+1. **Ankers voor de controle:** koers 1,0355; fair value basis 0,54; kansgewogen 0,82; EPV 0,32; upside −47,9; scenario's 0,16 / 0,54 / 2,03 met kansen 25/50/25; scorekaart 1,1,1,3,3,2,3,1,1 = 16; synthese centraal 0,53; koopniveau 0,32; impliciete groei 14,6.
+2. **Rekenwijze:** tien jaar, kasstromen halverwege het jaar, eindwaarde teruggerekend met (1+WACC)^10. De fair value is (ondernemingswaarde + 75,0) / 707,781 / 1,0704. Onafgerond: 0,1557 / 0,5432 / 2,0280.
+3. **Valuta:** kasstromen in dollar, koers en fair value in euro. Geeft het script een waarde in dollar per aandeel, deel die dan door 1,0704.
+4. **Negatieve groei:** g1 is in het pessimistische scenario −39,5 en gt is −2,0. Controleer of het script dat aankan.
+5. **Fout in versie 1.0:** aandelenbeloning werd dubbel afgetrokken in de projectie. Met dezelfde fout reproduceer ik 0,376; zonder de fout is het 0,62. Kijk of andere rapporten met een productpad hetzelfde hebben, zoals analyses waarin de FCF-kolom gelijk is aan NOPAT + afschrijving − capex − werkkapitaal − SBC.
+6. **PEG:** niet te berekenen, daarom peg=99. De score is 1.
+7. **Magic Formula ligt op de grens:** 52,9% tegen een drempel van 50%. Met score 1 zou het totaal 14 zijn. Het oordeel blijft PASS.
+8. **Het oordeel is stevig:** ook zonder productiestop (0,74), met de sector-WACC (0,74) of met een genormaliseerde rente (0,64) blijft de DCF-score 1.
+9. **Volgende update:** direct na het bericht van half januari 2027. Vul dan de duur van de stop en de vrijgegeven partijen in.
+10. **Bronnen die goed werken:** sec.gov en data.sec.gov zijn vanuit de werkomgeving rechtstreeks te downloaden met een gewone downloadopdracht. Daarmee is het hele 20-F te lezen en vervalt de haallijst voor bedrijven die bij de SEC melden.
+11. **Ongewijzigd gelaten:** PHARM.pdf in deze map hoort nog bij versie 1.0.
+
+---
+
+## Leesbewijs (stap 0)
+- Kop STAP 0.5 uit METHODE.md, letterlijk: "STAP 0.5 — VERPLICHTE BRONNEN-INVENTARIS (VÓÓR JE ÉÉN WOORD VAN HET RAPPORT SCHRIJFT)"
+- Aantal genummerde secties volgens TEMPLATE.md: 15
+

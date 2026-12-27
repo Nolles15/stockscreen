@@ -78,7 +78,7 @@ Jaren 2015-2017 — GEEN BRON BESCHIKBAAR (binnen sessie-tijd)
 
 ## Metadata
 - **Ticker (bare):** SHEL
-- **Yahoo symbol:** SHEL.AS (Amsterdam) / SHEL.L (Londen) / SHEL (NYSE)
+- **Yahoo symbol:** SHELL.AS
 - **Exchange:** AEX (Euronext Amsterdam) — primaire notering tezamen met LSE; ook NYSE-ADR
 - **Sector (GICS-achtig):** Energie
 - **Industrie:** Geïntegreerde olie & gas (Upstream + LNG + Marketing/Mobility + Chemicals + Renewables)

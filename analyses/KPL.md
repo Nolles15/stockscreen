@@ -2,6 +2,28 @@
 
 ## Bronnen-inventaris (Stap 0.5)
 
+**Versie 2.0 (27 december 2026): alleen nieuw materiaal sinds augustus.** Bedragen in tys. PLN.
+
+```
+Jaar 2026 (9 maanden) — HOOG
+  Bron: Skonsolidowany raport kwartalny Grupy Kapitałowej Kino Polska TV S.A. za III kwartał 2026 r. (PDF)
+  URL:  https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2026/11/Skonsolidowany-raport-kwartalny-Grupy-Kapitalowej-Kino-Polska-TV-SA-za-III-kwartal-2026-r.pdf
+  Daadwerkelijk geopend: ja, het eerste deel (cijfers en toelichtingen); het slot van het rapport is niet gelezen
+  Cijfers overgenomen: resultatenrekening, balans, kasstroom, segmenten, vordering op SPI, kijkcijfers
+
+Jaar 2026 (eerste halfjaar) — HOOG
+  Bron: Skonsolidowany raport półroczny 1H2026 (PDF)
+  URL:  https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2026/09/Skonsolidowany-raport-polroczny-GK-Kino-Polska-TV-SA_1H2026-r.pdf
+  Daadwerkelijk geopend: ja
+
+Beursberichten ESPI 27/2026 (14 december) en 28/2026 (17 december) — HOOG
+  Cijfers overgenomen: gecorrigeerde rentevoorwaarden van de vordering op SPI, rente over 2025
+
+Koers 23 december 2026 — AGGREGATOR (biznesradar.pl)
+```
+
+**Hieronder staat de inventaris van versie 1.0 (20 augustus 2026), ongewijzigd.**
+
 Alle bedragen in **tys. PLN** tenzij anders vermeld. De vijf meest recente boekjaren (2021-2025) zijn volledig gedekt met primaire bronnen: de ESEF/iXBRL-jaarrekeningen die Janco heeft aangeleverd. Elk cijfer in de tabellen hieronder is terug te voeren op één van de onderstaande bronnen.
 
 ```
@@ -140,39 +162,47 @@ TTM (Q2 2025 t/m Q1 2026) — HOOG
 - **Sector (GICS-achtig):** Communicatiediensten
 - **Industrie:** Media — televisieomroep en contentdistributie
 - **Land:** Polen
-- **Peildatum analyse:** 2026-08-20
-- **Koers op peildatum:** 19,05
+- **Peildatum analyse:** 2026-12-27
+- **Koers op peildatum:** 16,80
 - **Valuta:** PLN
-- **Marktkapitalisatie:** PLN 377,6 mln
-- **Marktkap in mln (lokale valuta):** 378
+- **Marktkapitalisatie:** PLN 333,0 mln
+- **Marktkap in mln (lokale valuta):** 333
 - **Free float pct:** 20,3
 - **Indexlidmaatschap:** sWIG80 / WIG-Media
 - **Domein:** kinopolska.pl
+
+De koers is de slotkoers van 23 december 2026.
 
 ---
 
 ## 1. Executive summary
 
-- **Kernthese:**
-
-Kino Polska TV S.A. maakt en distribueert thematische televisiekanalen. Het bedrijf begon in 2003 met Telewizja Kino Polska, het eerste kanaal ter wereld dat volledig aan de Poolse film was gewijd, en groeide uit tot een groep die zes kanaalfamilies exploiteert: de FilmBox-pakketten, de Kino Polska-merken, het gratis te ontvangen Stopklatka, Zoom TV, eigen kanaalproductie en de handel in licentierechten. De omzet komt uit twee ongeveer even grote bronnen: vergoedingen die kabel-, satelliet- en IPTV-operatoren per abonnee betalen om de kanalen door te geven, en de verkoop van reclametijd. De eerste bron is contractueel en meerjarig, de tweede beweegt mee met de Poolse advertentiemarkt. Ongeveer 71% van de omzet komt uit Polen, de rest uit ruim veertig landen, met Hongarije, Tsjechië, Slowakije, Roemenië, de Balkan en de Baltische staten als kernmarkten. De structurele groeidrijver is niet de Poolse televisiemarkt zelf — die groeide in 2025 met 1,2% — maar de combinatie van prijsstijgingen per reclameblok, stijgende kijkcijfers voor film- en seriekanalen, en de uitrol van hetzelfde contentpakket over meer landen zonder dat de contentkosten meestijgen. Het bedrijf verdient structureel een rendement op geïnvesteerd kapitaal van boven de 25% en heeft geen netto schuld. Het belangrijkste risico is niet operationeel maar structureel van aard: 66% van de aandelen is in handen van SPI International B.V., een volledige dochter van Canal+, en de vrije kasstroom die de groep genereert wordt sinds 2023 grotendeels als lening aan die moeder uitgeleend in plaats van uitgekeerd.
-
+- **Kernthese:** Kino Polska maakt filmkanalen voor televisie in Polen en ruim veertig andere landen. Het verdient aan abonnementen via kabelaars en aan reclame, ongeveer half om half. Het bedrijf haalt al elf jaar een hoog rendement op zijn kapitaal en heeft geen nettoschuld. In 2026 stokt de groei. De omzet daalde in negen maanden met 1% en de tv-reclamemarkt krimpt. Vooral de gratis zender Stopklatka verdiende veel minder. De internationale kanalen onder de naam FilmBox maakten dat grotendeels goed. Het grote probleem zit niet in het bedrijf zelf. Twee derde van de aandelen is van Canal+, en meer dan de helft van de beurswaarde is als lening bij die eigenaar geparkeerd.
 - **Oordeel:** **KOOP**
-- **Fair value basis:** 33,21
-- **Fair value kansgewogen:** 31,41
-- **EPV per aandeel:** 30,65
-- **Upside pct:** 74,3
+- **Fair value basis:** 33,50
+- **Fair value kansgewogen:** 31,20
+- **EPV per aandeel:** 31,39
+- **Upside pct:** 99,4
 - **Fair value scenarios:**
 
 | Scenario | Fair value | Upside % | FCF groei % | WACC % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | 20,81 | 9,2 | -3,0 | 13,96 | 30 |
-| Basis | 33,21 | 74,3 | 2,5 | 12,21 | 50 |
-| Optimistisch | 42,79 | 124,6 | 6,0 | 11,71 | 20 |
+| Pessimistisch | 19,41 | 15,6 | −5,0 | 13,62 | 30 |
+| Basis | 33,50 | 99,4 | 2,5 | 11,87 | 50 |
+| Optimistisch | 43,15 | 156,8 | 6,0 | 11,37 | 20 |
 
-- **Reverse-DCF impliciete groei pct:** -8,6
-- **Grootste kans:** De markt waardeert de 174 mln zł die de groep aan haar moeder heeft uitgeleend op vrijwel niets; elke stap richting uitkering of terugbetaling maakt die waarde zichtbaar.
-- **Grootste risico:** SPI International/Canal+ houdt met 66% van de stemmen de kasstroom binnen de groepstresorie tegen een vergoeding van slechts 0,1 procentpunt boven de interbancaire rente.
+- **Reverse-DCF impliciete groei pct:** −13,2
+
+- **Wat de koers al weet:** Als het bedrijf blijft verdienen wat het nu verdient, is het aandeel 31 zł waard. Je betaalt 16,80. Voor groei betaal je niets, en op het bestaande bedrijf krijg je bijna de helft korting. De koers klopt pas als de vrije kasstroom elk jaar met 13% daalt, van 55 miljoen zł nu naar 13 miljoen in 2036. Reken je de lening aan Canal+ als verloren, dan is het nog steeds 4% krimp per jaar. Tussen 2020 en 2025 groeide de kasstroom met 19% per jaar.
+- **Waar wij afwijken:** Iedereen weet dat gewone televisie krimpt en dat Canal+ de baas is. De koers doet alsof de lening niets waard is én het bedrijf snel verdwijnt. Wij rekenen de lening voor 80% mee en gaan uit van 2,5% groei. Zelfs zonder de lening komen we op 27,12 zł. Wij denken dat de markt twee zorgen dubbel telt. Er is wel een reden om voorzichtig te zijn: een kleine aandeelhouder kan niet afdwingen dat het geld ooit terugkomt.
+- **De knop:** De winstmarge, en binnen die marge de reclame-inkomsten. Eén procentpunt marge is ongeveer 1,2 zł per aandeel waard. De tweede knop is de lening aan Canal+: elke 10% die er meer of minder van terugkomt, is 0,8 zł. Sectie 9 noemt de meetpunten voor beide.
+- **Scenario's in gewone woorden:** De koers ligt onder alle drie de scenario's, 13% onder het pessimistische. Tel je de lening aan Canal+ helemaal niet mee, dan ligt de koers net boven het pessimistische scenario (15,43). De markt gaat er dus van uit dat dit geld niet bij gewone aandeelhouders terechtkomt.
+  - Pessimistisch: kijkers stappen snel over op streaming en kabelaars drukken de prijs. De kasstroom daalt tien jaar lang en van de lening komt maar de helft terug.
+  - Basis: de kanalen in het buitenland groeien rustig door en vangen de daling van de Poolse reclame op. Canal+ betaalt het meeste terug of keert het uit.
+  - Optimistisch: de reclamemarkt herstelt, Stopklatka wint kijkers terug en de hele lening komt vrij via een hoger dividend.
+- **Grootste kans:** Canal+ gebruikt de lening om de minderheid uit te kopen of een groot dividend te betalen, waardoor de waarde in één keer zichtbaar wordt.
+- **Grootste risico:** Canal+ laat de lening verder oplopen tegen een lage rente, terwijl het bedrijf zelf langzaam krimpt.
+- **Wat is er veranderd sinds versie 1.0 (20 augustus 2026):** De koers daalde van 19,05 naar 16,80, waarvan 1,18 door het dividend. De waarde in het basisscenario ging van 33,21 naar 33,50. De omzet en de normale kasstroom zijn iets lager, maar de lening liep op en de rendementseis daalde van 12,21% naar 11,87%. Die daling komt door een andere rekenwijze voor Poolse rente, dezelfde als bij PZU. Zonder die wijziging was de basiswaarde 31,99. De score zakte van 36 naar 33, precies op de grens voor KOOP. Nieuw is ook dat het bedrijf op 14 december zijn eigen uitleg over de lening moest corrigeren, over drie jaar terug.
 
 ---
 
@@ -253,13 +283,15 @@ De afnemers zijn B2B. De belangrijkste groep zijn de Poolse en Centraal-Europese
 | 2023 | 294.205 | 3,3 | 65.272 | 22,2 | 66.508 | 22,6 | 124.080 | 42,2 | 51.871 | 17,6 | 2,62 | 8,8 | 19,82 |
 | 2024 | 315.499 | 7,2 | 87.355 | 27,7 | 84.241 | 26,7 | 147.164 | 46,6 | 66.718 | 21,1 | 3,37 | 28,6 | 19,82 |
 | 2025 | 333.733 | 5,8 | 94.386 | 28,3 | 99.443 | 29,8 | 170.643 | 51,1 | 79.449 | 23,8 | 4,01 | 19,1 | 19,82 |
-| TTM | 336.025 | 0,7 | — | — | 101.352 | 30,2 | 172.762 | 51,4 | 80.498 | 24,0 | 4,06 | 1,3 | 19,82 |
+| TTM | 331.481 | −0,7 | — | — | 94.819 | 28,6 | 161.322 | 48,7 | 77.306 | 23,3 | 3,90 | −2,7 | 19,82 |
 
 - **Toelichting resultaten:**
 
 De reeks kent twee breuken. De eerste is 2018-2019: de overname van de resterende belangen in Zoom TV en Stopklatka bracht twee volledig geconsolideerde kanalen binnen, waarmee de omzet in twee jaar met twee derde steeg. Het EBIT-cijfer van 2018 (41,6 mln zł) is daarbij vertekend door een eenmalige bate uit de acquisitie en is niet vergelijkbaar met de omliggende jaren. De tweede breuk is 2021: vanaf dat jaar tilt een combinatie van hogere reclametarieven, hogere kijkcijfers en internationale distributie de EBIT-marge van circa 17% naar 22-30%. De omzet-CAGR over 2015-2025 bedraagt 12,0%, de nettowinst-CAGR 17,3% — bij een gelijk gebleven aantal aandelen, zodat de winst per aandeel evenredig meegroeide van 0,81 naar 4,01 zł. Let wel: de gerapporteerde EBIT van 2025 bevat 5,7 mln zł koerswinst; exclusief valuta-effect was de EBIT 93,7 mln zł en de groei 7,1% in plaats van 18%.
 
 - **Omzet-CAGR:** 12,0% over 2015-2025
+
+- **Negen maanden 2026 (nieuw in versie 2.0):** De omzet was 239,3 miljoen zł, 1% minder dan een jaar eerder. De EBIT daalde van 72,8 naar 68,2 miljoen. Dat lijkt slecht, maar het komt door wisselkoersen: die gaven vorig jaar 6,0 miljoen winst en nu 3,4 miljoen verlies. Zonder dat effect steeg de EBIT met 7%, van 66,8 naar 71,6 miljoen. De nettowinst was 56,0 miljoen (58,2). In het derde kwartaal alleen was de EBIT 18,0 miljoen tegen 24,2. De TTM-regel hierboven is 2025 plus negen maanden 2026 min negen maanden 2025.
 
 ### Kasstromen
 
@@ -276,6 +308,7 @@ De reeks kent twee breuken. De eerste is 2018-2019: de overname van de resterend
 | 2023 | 50.024 | 4.017 | 70.111 | 46.007 | 1.529 | 44.478 | 2,32 | 15,6 | 105,4 | 88,7 | 6.938 |
 | 2024 | 79.465 | 6.791 | 55.505 | 72.674 | 1.152 | 71.522 | 3,67 | 23,0 | 58,0 | 108,9 | 12.487 |
 | 2025 | 62.256 | 4.452 | 62.426 | 57.804 | 1.269 | 56.535 | 2,92 | 17,3 | -20,5 | 72,8 | 12.487 |
+| TTM | 66.159 | 2.980 | 58.013 | 63.179 | — | — | 3,19 | 19,1 | — | 81,7 | 23.389 |
 
 - **Toelichting kasstromen:**
 
@@ -301,13 +334,14 @@ Twee dingen springen eruit. Ten eerste: de capex is verwaarloosbaar (4-7 mln zł
 
 De balans is in vijf jaar volledig omgedraaid. Eind 2020 stond er nog 47,6 mln zł bruto schuld tegenover 9,1 mln zł kas — een nettoschuld van 38,5 mln. Eind 2025 is de bruto schuld teruggebracht tot 11,0 mln (waarvan 8,0 mln leaseverplichtingen) en staat daar 19,9 mln kas én 153,0 mln zł aan verstrekte leningen tegenover: een netto financiële positie van +161,9 mln zł, oftewel 8,17 zł per aandeel. Bruto schuld en nettopositie bewogen dus in tegengestelde richting van wat een vluchtige blik suggereert — de balans is niet zwaarder maar juist leeg geworden. Het cruciale punt zit echter in de kolom "Leningen aan SPI": die 153,0 mln zł (31.03.2026: 174,4 mln) is geen bankdeposito maar een vordering op de eigen 66%-aandeelhouder onder een cash-poolovereenkomst van 6 december 2022, zonder aflossingsdatum en zonder zekerheden. Het eigen vermogen groeide van 117 naar 359 mln zł; de goodwill van 55,7 mln staat er sinds 2019 ongewijzigd op en verwatert tot 12,1% van de activa.
 
-### Kapitaalstructuur huidig (31.03.2026)
-- **Nettoschuld (huidig):** netto financiële activa van +195.165 (kas 31.630 + leningen aan SPI 174.388 − lease 7.672 − cash-poolschuld 3.181)
-- **Bruto schuld:** 10.853
-- **Cash & equivalents:** 31.630
-- **Lease-verplichtingen (IFRS-16):** 7.672
-- **Gemiddelde rente %:** ontvangen op de verstrekte leningen 2025: 3,49% (4.510 rente op een gemiddeld saldo van 129.324); betaald op de cash-poolschuld: SOFR + 1,0%
-- **Rente-dekking (EBIT/rente):** 60,3x (EBIT 2025 99.443 / financiële lasten 1.648)
+### Kapitaalstructuur huidig (30.09.2026)
+- **Nettoschuld (huidig):** netto financiële activa van 204.101 (kas 38.957 + leningen aan SPI 175.551 − huurverplichtingen 7.059 − schuld aan SPI 3.348)
+- **Bruto schuld:** 10.407
+- **Cash & equivalents:** 38.957
+- **Lease-verplichtingen (IFRS-16):** 7.059
+- **Gemiddelde rente %:** het bericht van 14 december 2026 noemt 1,97 miljoen zł rente van SPI over 2025. Versie 1.0 leidde uit het jaarverslag 4,51 miljoen af (3,49%). Het verschil is niet uitgezocht
+- **Rente-dekking (EBIT/rente):** ruim 80x (EBIT negen maanden 68.175 / financiële lasten 816)
+- **Eigen vermogen:** 399.502, oftewel 20,16 zł per aandeel
 
 ### Non-GAAP / aanpassingen
 - **Gebruikt?** false — het bedrijf publiceert uitsluitend IFRS-cijfers en rapporteert geen "adjusted" of "underlying" resultaat.
@@ -350,26 +384,23 @@ De accruals-ratio schommelt rond nul zonder trend: negatief in 2020, 2021 en 202
 Het rendement op geïnvesteerd kapitaal ligt elf jaar op rij boven de kapitaalkosten, en de marge waarmee dat gebeurt is de laatste vijf jaar opgelopen van 19 naar 27 procentpunt. Dat komt door twee dingen tegelijk: de EBIT groeide, én het geïnvesteerd kapitaal groeide nauwelijks mee omdat de kas en de leningen aan de moeder er in deze berekening juist worden afgehaald. Het onderliggende bedrijf heeft dus maar circa 198 mln zł kapitaal nodig om 99 mln zł bedrijfsresultaat te maken. Dat is de kwantitatieve onderbouwing van de moat: wie zulke rendementen elf jaar volhoudt, doet meer dan alleen goedkoop content inkopen. Het is ook de reden dat de balansliquiditeit zo hard oploopt — het bedrijf kan zijn winst niet in zichzelf herinvesteren.
 
 
-### Waardering (peildatum 2026-08-20, koers 19,05)
+### Waardering (peildatum 2026-12-27, koers 16,80)
 
-| Maatstaf | Huidig | Toelichting |
-|---|---|---|
-| P/E (TTM) | 4,69 | EPS TTM 4,06 |
-| P/E historisch gemiddelde 10j | — | geen gecontroleerde reeks beschikbaar; BiznesRadar toont 2024-2025 in de band 5,2-6,4 en 2011-2013 in de band 8-26 |
-| P/B | 0,988 | boekwaarde per aandeel 19,29 (31.03.2026) |
-| P/FCF | 6,53 | FCF 2025 57.804 |
-| EV/EBITDA (leningen aan SPI op nominale waarde) | 1,06 | EV 182.433 |
-| EV/EBITDA (leningen aan SPI op nul) | 2,07 | EV 356.821 |
-| EV/EBIT (leningen op 80% van nominaal) | 2,14 | EV 217.310 |
-| EV/omzet (leningen op 80%) | 0,65 | |
-| FCF-yield op marktkapitalisatie | 15,3 | |
-| Dividendrendement | 6,19 | DPS 1,18 over boekjaar 2025 |
-| PEG | 0,94 | P/E 4,69 gedeeld door 5% verwachte winstgroei |
-| Graham number | 41,98 | wortel(22,5 × 4,06 × 19,29) |
+| Maatstaf | Huidig | In augustus | Toelichting |
+|---|---|---|---|
+| P/E (TTM) | 4,31 | 4,69 | winst per aandeel 3,90 |
+| P/E historisch gemiddelde 10j | — | — | geen gecontroleerde reeks beschikbaar |
+| P/B | 0,83 | 0,99 | boekwaarde per aandeel 20,16 |
+| P/FCF | 5,27 | 6,53 | vrije kasstroom TTM 63.179 |
+| EV/EBITDA (lening op nominale waarde) | 0,80 | 1,06 | EV 128.899 |
+| EV/EBITDA (lening op nul) | 1,89 | 2,07 | EV 304.450 |
+| EV/EBIT (lening op 80%) | 1,73 | 2,14 | EV 164.009 |
+| FCF-yield op beurswaarde | 19,0 | 15,3 | |
+| Dividendrendement | 7,0 | 6,2 | 1,18 zł over 2025 |
+| PEG | 1,72 | 0,94 | gedeeld door 2,5% groei (basisscenario); in augustus door 5% |
+| Graham number | 42,06 | 41,98 | wortel(22,5 × 3,90 × 20,16) |
 
-- **Toelichting waardering:**
-
-Elke multiple die je op dit aandeel loslaat geeft hetzelfde antwoord, en dat antwoord is ongemakkelijk laag. Bij 4,7 keer de winst en 0,99 keer de boekwaarde betaalt de belegger minder dan het eigen vermogen voor een bedrijf dat 22% rendement op dat vermogen maakt. De ondernemingswaarde is het scherpst: trek je de netto financiële activa van de marktkapitalisatie af, dan resteert 182 mln zł voor een operatie die 101 mln zł bedrijfsresultaat draait — 1,8 keer de EBIT. Zelfs als je de volledige 174 mln zł vordering op de moeder afschrijft, staat er nog 3,5 keer de EBIT. Ter vergelijking: het Poolse Agora noteert op 4,0x EV/EBITDA en 0,57x boekwaarde met een ROE van 3,9%, het Amerikaanse AMC Networks op 7,0x EV/EBITDA en 0,55x boekwaarde met een negatieve ROE. De hele lineaire-televisiesector wordt dus goedkoop geprijsd; Kino Polska is binnen die sector uitzonderlijk winstgevend, maar de markt geeft daar nauwelijks krediet voor.
+- **Toelichting waardering:** Het aandeel is sinds augustus nog goedkoper geworden. Je betaalt 4,3 keer de winst en 83 cent voor elke zloty eigen vermogen. Trek je alle kas en de lening van de beurswaarde af, dan kost het hele bedrijf 129 miljoen zł, minder dan anderhalf jaar bedrijfsresultaat. Schrijf je de lening volledig af, dan is het 3,2 keer. Andere tv-bedrijven zijn ook goedkoop: het Poolse Agora stond in juli op 4,0 keer EBITDA. Zij verdienen alleen veel minder op hun kapitaal. De korting zegt dus vooral iets over het wantrouwen tegen de grootaandeelhouder.
 
 ### Dividend
 
@@ -388,12 +419,12 @@ Elke multiple die je op dit aandeel loslaat geeft hetzelfde antwoord, en dat ant
 | 2025 | 1,18 | 87,3 | 29,4 | 2,47x | regulier | dzień dywidendy 21-08-2026, betaling 28-08-2026 |
 
 - **Huidig DPS:** 1,18
-- **Huidig rendement:** 6,19%
+- **Huidig rendement:** 7,02%
 - **Dividend-CAGR 2015-2025:** 1,7%
 - **FCF-dekkingsratio 2025:** 2,47x
 - **FCF payout ratio 2025:** 40,5%
 - **Progressief beleid:** nee — geen uitgesproken payout-target, geen progressief beleid
-- **Eerstvolgende ex-dividend:** de dividenddag is 21 augustus 2026, betaling 28 augustus 2026; de koers van 19,05 op 20 augustus noteert daarmee feitelijk al zonder het dividend
+- **Eerstvolgende ex-dividend:** het dividend over 2025 is op 28 augustus 2026 betaald (23,4 miljoen zł). Over 2026 beslist de jaarvergadering medio 2027
 
 - **Toelichting dividend:**
 
@@ -416,6 +447,19 @@ Het dividendbeleid van Kino Polska is niet geformaliseerd en niet progressief: d
 - **Toelichting sector-KPI's:**
 
 De twee omzetstromen zijn bewust in balans gehouden: 46% abonnementsomzet die contractueel vastligt en 46% reclameomzet die met de conjunctuur meebeweegt. De reclamekant groeide in 2025 met 12,7% in Polen terwijl de hele Poolse tv-reclamemarkt met 1,2% groeide — het bedrijf wint dus marktaandeel, van 2,63% naar 2,93%. De contentuitgaven zijn de beste voorlopende indicator voor de marge: zij bewegen in een tweejaarlijkse golf tussen 17,6% en 26,7% van de omzet en verklaren vrijwel de hele volatiliteit in de vrije kasstroom. In 2025 lagen de uitgaven (62,4 mln) net onder de afschrijving (62,0 mln), wat betekent dat de programmabibliotheek op peil blijft zonder te groeien.
+
+**Per onderdeel, negen maanden (tys. PLN, nieuw in versie 2.0)**
+
+| Onderdeel | Omzet 2026 | Omzet 2025 | Resultaat 2026 | Resultaat 2025 |
+|---|---|---|---|---|
+| FilmBox en internationale kanalen | 127.520 | 125.067 | 49.788 | 45.274 |
+| Kino Polska-kanalen | 26.661 | 26.876 | 13.542 | 11.364 |
+| Stopklatka | 45.876 | 47.441 | 4.330 | 11.269 |
+| Zoom TV | 20.940 | 24.238 | 3.979 | −2.077 |
+| Productie van kanalen | 13.286 | 10.934 | 917 | 883 |
+| Handel in licenties | 2.917 | 4.818 | −593 | −58 |
+
+Stopklatka is het zorgenkind. Het kijkaandeel zakte met 10% naar 1,07% en het resultaat met 62%. Zoom TV verloor nog meer kijkers (−32%, naar 0,39%), maar maakt winst sinds het de dure zendplek opgaf. FilmBox levert nu 69% van alle resultaat. Daarmee hangt het bedrijf minder aan de Poolse reclame dan een jaar geleden. De tv-reclamemarkt kromp in de eerste helft van 2026 met 2,4%.
 
 ---
 
@@ -446,6 +490,9 @@ De twee omzetstromen zijn bewust in balans gehouden: 46% abonnementsomzet die co
 - **CFO-naam + tenure:** geen aparte CFO; Woźnicka combineerde de financiële verantwoordelijkheid tot haar benoeming tot CEO. Patrycja Gałązka-Struzik is sinds 16 februari 2026 COO en bestuurslid; zij kwam in 2020 bij het bedrijf met een achtergrond in marketing, digitaal en business development
 - **Oprichter nog betrokken?** nee — de vennootschap is sinds 2007 in handen van SPI International, sinds 2022/2023 volledig binnen de Canal+-groep
 - **Insider ownership %:** 0,0 — de jaarrekening 2025 stelt uitdrukkelijk dat de bestuurders en commissarissen géén aandelen van de vennootschap bezitten, en evenmin belangen in Filmbox Iberia of Filmbox International
+
+- **Insidertransacties:** geen; de bestuurders bezitten geen aandelen en er zijn sinds augustus 2026 geen meldingen gevonden
+- **Correctie van 14 december 2026 (nieuw in versie 2.0):** Kino Polska meldde dat de uitleg over de lening aan SPI in alle verslagen van het eerste halfjaar van 2023 tot en met het derde kwartaal van 2026 fouten bevatte. Voor de FilmBox-dochters was de opslag op de rente 0,1 procentpunt, waar 1,0 had gestaan. Ook was de basisrente een andere dan vermeld. De winst verandert er niet door. Het laat wel zien dat ruim drie jaar lang niemand binnen het bedrijf deze afspraak, de belangrijkste voor kleine aandeelhouders, goed controleerde. Op 30 november en 17 december waren er een buitengewone vergadering en een wijziging van de statuten; de inhoud daarvan is niet beoordeeld.
 
 - **Capital allocation track record:**
 
@@ -513,77 +560,83 @@ Operationeel is er weinig op dit management aan te merken. De EBIT-marge exclusi
 
 ### Graham
 - **Oordeel:** VOLDOET
-- **Graham number:** 41,98
-- **Margin of safety %:** 42,6 (t.o.v. de fair value basis van 33,21)
-- **Toelichting:** Graham vroeg om een koers-winstverhouding onder 15, een koers-boekwaardeverhouding onder 1,5 en een balans zonder overmatige schuld. Kino Polska voldoet aan alle drie met ruime marge: 4,69 keer de winst, 0,99 keer de boekwaarde en een verhouding schuld/eigen vermogen van 0,03. De Graham number — de theoretische bovengrens die Graham voor een defensieve belegger acceptabel achtte — komt uit op 41,98 zł, meer dan het dubbele van de huidige koers. Het bedrijf keert bovendien al vijftien jaar dividend uit, met twee onderbrekingen. In Grahams eigen termen is dit een klassieke net-net-achtige situatie: je koopt de operatie onder de boekwaarde en krijgt de netto financiële activa van 9,85 zł per aandeel er feitelijk bij.
+- **Graham number:** 42,06
+- **Margin of safety %:** 49,8 (t.o.v. de waarde in het basisscenario)
+- **Toelichting:** Graham wilde een lage prijs voor winst en bezit, en weinig schuld. Kino Polska voldoet aan alles. Je betaalt 4,3 keer de winst, tegen zijn grens van 15. Je betaalt 0,83 keer het eigen vermogen, tegen zijn grens van 1,5. De schuld is 3% van het eigen vermogen. De veiligheidsmarge is 50%, waar 30% genoeg is. Eén bedenking zou Graham hebben: 44% van het eigen vermogen is een lening aan de eigenaar, zonder onderpand en zonder einddatum.
 - **Score (1-5):** 5
 
 ### Buffett / Munger
 - **Oordeel:** GEDEELTELIJK
 - **ROIC structureel boven WACC?** true
-- **Toelichting:** Op de twee harde criteria scoort het bedrijf uitstekend. Het rendement op geïnvesteerd kapitaal ligt elf jaar op rij boven de kapitaalkosten en de laatste vijf jaar zelfs boven het dubbele daarvan (26,6% tot 38,9% tegen een WACC van 12,21%), en met 6,5 keer de vrije kasstroom is de prijs alles behalve vol. Waar het schuurt is bij de twee zachte criteria. De slotgracht is smal, niet breed: hij beschermt een distributiepositie in kleine markten, geen merk waar de consument rechtstreeks aan hangt. En "excellent management" is hier niet aan de orde — niet omdat het bestuur slecht opereert, maar omdat de kapitaalallocatie niet door het bestuur wordt bepaald. Buffett zou de winstgevendheid herkennen en de eigendomsstructuur wantrouwen.
+- **Toelichting:** Het rendement op kapitaal ligt al elf jaar boven de kapitaalkosten, en de laatste vijf jaar boven het dubbele. Over de laatste twaalf maanden is het 39% als je kas en lening niet meetelt. De prijs is 5,3 keer de vrije kasstroom. Voor een hogere score moet de moat breed zijn, en die is smal. Buffett zou bovendien niet instappen naast een grootaandeelhouder die het geld van het bedrijf voor zichzelf gebruikt. Dat is hier het hele probleem.
 - **Score (1-5):** 3
 
 ### Peter Lynch
-- **Categorie:** Stalwart
-- **Oordeel:** INTERESSANT
-- **PEG-ratio:** 0,94
-- **Toelichting:** Lynch zou dit een stalwart noemen: een volwassen bedrijf met een nettowinst die over vier jaar met 13,1% per jaar groeide, geen schuld en een betrouwbaar dividend. Het verhaal is in twee zinnen uit te leggen — het bedrijf maakt filmkanalen, verkoopt die aan kabelmaatschappijen in Polen en Centraal-Europa, en verdient daarnaast aan reclame. Voor de PEG-ratio gebruik ik 5% verwachte winstgroei, wat overeenkomt met de plus 5,5% die het eerste kwartaal van 2026 liet zien en met de verwachting van het management dat de Poolse tv-reclamemarkt in 2026 vlak blijft; dat is bewust conservatiever dan de gerealiseerde groei. Bij 4,69 keer de winst geeft dat een PEG van 0,94. Zou je de historische groei van 13,1% gebruiken, dan komt de PEG op 0,36 uit.
-- **Score (1-5):** 4
+- **Categorie:** Slow grower
+- **Oordeel:** NEUTRAAL
+- **PEG-ratio:** 1,72
+- **Toelichting:** De PEG deelt de koers-winstverhouding door de verwachte groei. In augustus rekende dit rapport met 5% groei. Dat is niet meer te verdedigen: de winst daalde in negen maanden met 4% en de reclamemarkt krimpt. Ik gebruik nu de 2,5% uit het basisscenario. Dat geeft 1,72 en score 2. Met de oude 5% zou het score 4 zijn. Het verhaal is wel helder: filmkanalen maken, doorverkopen aan kabelaars en reclame verkopen. Lynch zou vooral naar het dividend kijken.
+- **Score (1-5):** 2
 
 ### Phil Fisher
 - **Oordeel:** GEMIDDELD
-- **Toelichting:** Fisher zocht bedrijven met producten die jaren van groei voor zich hadden, een cultuur van investeren in vernieuwing, marges die beschermd worden, en een management met onbetwistbare integriteit. Op het tweede punt scoort Kino Polska goed: de contentuitgaven stegen van 55,5 naar 62,4 mln zł en het management kondigde voor 2026 verdere investeringen in eigen producties aan — voor een omroep is dat de tegenhanger van R&D. Op het derde punt ook: de EBIT-marge exclusief valuta klom vijf jaar op rij, van 16,7% naar 28,1%. Maar de contentuitgaven bedragen 18,7% van de omzet waar 30-50% in de sector gebruikelijk is, dus van bovengemiddelde investeringsintensiteit is geen sprake, en op integriteit kan ik het management geen "sterk" geven zolang 174 mln zł onbezekerd bij de moeder uitstaat. Twee van de vier Fisher-pijlers staan overeind.
-- **Score (1-5):** 3
+- **Toelichting:** Fisher keek naar vernieuwing, bescherming van de marge en betrouwbaar bestuur. De marge zonder wisselkoerseffect bleef in 2026 stijgen, dus dat punt is gehaald. Score 3 vraagt ook een groeiend budget voor vernieuwing. Bij een omroep zijn dat de uitgaven aan films en series. Die daalden in negen maanden van 38,8 naar 34,4 miljoen zł, 11% minder. Het bestuur krijgt neutraal, geen sterk. Daarom gaat de score van 3 naar 2.
+- **Score (1-5):** 2
 
 ### Magic Formula (Greenblatt)
 - **Oordeel:** AANTREKKELIJK
-- **Earnings yield %:** 46,6
-- **Return on capital %:** 70,1
-- **Toelichting:** Greenblatt rangschikt bedrijven op twee assen: hoeveel bedrijfsresultaat je krijgt per euro ondernemingswaarde, en hoe efficiënt dat bedrijfsresultaat wordt verdiend met tastbaar kapitaal. Op beide assen staat Kino Polska in de uiterste hoek. De earnings yield bedraagt 46,6% bij een ondernemingswaarde waarin de lening aan de moeder voor 80% is meegeteld; zelfs als je die lening volledig afschrijft blijft er 28,4% over, tegen de 10% die Greenblatt als drempel voor zijn hoogste categorie hanteert. Het rendement op geïnvesteerd kapitaal in Greenblatts eigen definitie — bedrijfsresultaat gedeeld door netto werkkapitaal plus vaste activa — komt uit op 70,1%, ruim boven de 50%-drempel. Dit is precies het profiel dat de formule zoekt.
+- **Earnings yield %:** 57,8
+- **Return on capital %:** 65,5
+- **Toelichting:** Je betaalt 164 miljoen zł voor een bedrijf met 95 miljoen bedrijfsresultaat per jaar. Dat is 58%, ver boven de grens van 10%. Schrijf je de lening helemaal af, dan is het nog 31%. Het rendement op tastbaar kapitaal is 65,5%, gerekend met het kapitaal uit versie 1.0 omdat de losse posten per september niet zijn overgenomen. Beide getallen halen ruim de hoogste score.
 - **Score (1-5):** 5
 
 ### Moat
-- **Score (1-5):** 3 — NARROW MOAT: twee van de vijf categorieën zijn sterk (immateriële activa en efficiënte schaal) en de ROIC-WACC-spread bedraagt structureel meer dan vijf procentpunt (gemiddeld 15,7pp over elf jaar). Voor score 4 zou de moat WIDE moeten zijn, oftewel drie sterke categorieën; kostenvoordeel en overstapkosten halen dat niveau niet.
+- **Score (1-5):** 3 — smalle moat met twee sterke categorieën (immateriële activa en efficiënte schaal). Het rendement ligt ruim meer dan 5 procentpunt boven de kapitaalkosten.
 
 ### Management
-- **Score (1-5):** 3 — de kapitaalallocatie is GEMENGD: operationeel uitstekend (margeopbouw, het Zoom-besluit, dividendverdubbeling), financieel discutabel (174 mln zł onbezekerd bij de meerderheidsaandeelhouder tegen interbancair plus 0,1pp, terwijl de groep zelf inleent tegen plus 1,0pp). Geen fraude, geen waardevernietigende overnames, geen aandeelhoudersverwatering — daarmee vallen de scores 1 en 2 af; het ontbreken van uitgelijnde prikkels en het feit dat er wél controverses zijn (zestien bezwaren op de AVA van 29 juni 2026) sluiten score 4 uit.
+- **Score (1-5):** 3 — het dagelijkse werk is goed, maar de besteding van geld is gemengd. De lening aan de eigenaar en de correctie van december wegen zwaar. De eerste regel van boven die past, is score 3. Score 2 (serieuze zorgen over het bestuur) ligt dichtbij.
 
 ### Fair Value DCF
-- **Score (1-5):** 5 — de opwaartse ruimte in het basisscenario bedraagt 74,3% (fair value 33,21 tegen een koers van 19,05), ruim boven de drempel van 30%.
+- **Score (1-5):** 5 — de waarde in het basisscenario (33,50) ligt 99% boven de koers.
 
 ### Fair Value IPO-gecorr.
-- **Score (1-5):** 5 — de beursgang vond plaats op 12 april 2011, meer dan tien jaar geleden. Conform de rubriek is de score daarom gelijk aan die van Fair Value DCF basis. Er is geen IPO-correctie toegepast: er zijn geen aanwijzingen voor pre-IPO schuldopbouw, dividendrecapitalisatie of gebruik van emissieopbrengsten voor aflossing aan insiders, en de kapitaalstructuur is sinds 2013 ongewijzigd.
+- **Score (1-5):** 5 — de beursgang was in april 2011, meer dan tien jaar geleden. De score volgt die van de DCF.
 
 ### Scorekaart totaal
-- **Totaalscore:** 36
+- **Totaalscore:** 33
 - **Max:** 45
-- **Eindoordeel:** **KOOP** (totaal 36 ≥ 33 én Fair Value DCF-score 5 ≥ 3)
-- **Samenvatting:**
-
-Kino Polska TV is uitzonderlijk winstgevend in een krimpende bedrijfstak, en goedkoop om een reden die daar niets mee te maken heeft. De onderneming haalt 30% bedrijfsmarge, elf jaar op rij een rendement op kapitaal boven de kapitaalkosten, en heeft geen schuld — maar 66% van de aandelen is in handen van Canal+, en 174 mln zł van de 378 mln zł beurswaarde bestaat uit een onbezekerd, aflossingsvrij tegoed bij diezelfde eigenaar. Wie dat tegoed op nominale waarde waardeert, koopt de operatie voor 1,8 keer het bedrijfsresultaat; wie het volledig afschrijft, betaalt nog altijd maar 3,5 keer. Het basisscenario geeft 33,21 zł, de synthese 31,01 zł en het koopniveau na 30% veiligheidsmarge 21,71 zł — alle drie boven de koers van 19,05. De voornaamste onzekerheid is niet de operatie maar de intentie van de meerderheidsaandeelhouder; de katalysator is het bijna verdubbelde dividend dat op 28 augustus 2026 wordt betaald. Het oordeel kantelt naar HOLD zodra de genormaliseerde vrije kasstroom onder circa 30 mln zł zakt; op de WACC is het robuust tot ver boven 16%.
+- **Eindoordeel:** **KOOP** (33 is precies de grens, en de DCF-score is 5)
+- **Samenvatting:** Kino Polska blijft een winstgevend bedrijf tegen een zeer lage prijs. De score daalde van 36 naar 33, doordat de groei wegviel en er minder in films is geïnvesteerd. Het oordeel staat daarmee precies op de grens: één punt minder en het is HOLD. Dat zegt iets over de kwaliteit, niet over de prijs, want die is alleen maar lager geworden. Zelfs zonder de lening aan Canal+ is de basiswaarde 27,12 zł, 61% boven de koers. De grote onzekerheid is wat Canal+ met de minderheid van plan is. Daar is geen enkel nieuws over. De correctie van december maakt het vertrouwen kleiner. De volgende toets zijn de jaarcijfers in maart 2027 en daarna het dividendbesluit in juni. Een oordeel op de grens vraagt om een ruime veiligheidsmarge; dit rapport houdt 30% aan, en ook dan ligt het koopniveau (21,70) boven de koers.
 
 ---
 
 ## 8. Risico's
 
-| # | Omschrijving | Kans | Impact | DCF-aanname geraakt | Toelichting |
-|---|---|---|---|---|---|
-| 1 | De 174 mln zł cash-poolvordering op SPI International/Canal+ blijft onbeperkt uitstaan of wordt op andere voorwaarden herschikt | HOOG | GROOT | nettokaspositie in de equity bridge | De vordering kent geen aflossingsdatum, geen zekerheden en een vergoeding van slechts 0,1 procentpunt boven WIBOR respectievelijk EURIBOR, terwijl de groep zelf van dezelfde partij leent tegen SOFR plus 1,0 procentpunt. De groep past er bovendien een verwacht-kredietverliespercentage van 0% op toe. Het kredietrisico is beperkt — Canal+ is een beursgenoteerde groep van formaat — maar het toegangsrisico is reëel: een minderheidsaandeelhouder kan terugbetaling of uitkering niet afdwingen. In het basisscenario waardeer ik de vordering daarom op 80% van nominaal, in het pessimistische scenario op 50%. |
-| 2 | Structurele verschuiving van lineaire televisie naar streaming | HOOG | GROOT | FCF-groei fase 1 en 2, terminal groei | Streamingreclame groeide in Polen in 2025 met 52% en streaming beslaat inmiddels ruim 16% van de kijktijd op het televisietoestel, terwijl de lineaire kijktijd in de commerciële doelgroep met 1% daalde. Kino Polska heeft geen eigen consumentenrelatie; verdwijnt het kabel- of satellietabonnement, dan verdwijnt 46% van de omzet zonder vervanging. De terminal groei van 1,0% in het basisscenario — onder de inflatie, dus reële krimp — is de plek waar dit risico is ingeprijsd. |
-| 3 | Machtige afnemers drukken de doorgiftetarieven | MIDDEN | GROOT | EBIT-marge en daarmee de genormaliseerde FCF-marge | De grootste Poolse kabelaars bereiken samen ongeveer 75% van de kabelabonnees en kunnen contracten met drie maanden opzegtermijn beëindigen. Een tariefdaling van tien procent op de abonnementsomzet kost circa 15 mln zł EBIT, oftewel 15% van het bedrijfsresultaat. |
-| 4 | Transacties met verbonden partijen onttrekken de prijsvorming aan het zicht | MIDDEN | MIDDEL | EBIT-marge | In het eerste kwartaal van 2026 kwam 13,9 mln zł van de 78,9 mln zł omzet (17,6%) van Canal+ Polska, C+ Luxembourg en Mediabox Broadcasting International. Die tarieven worden binnen dezelfde groep vastgesteld. Zolang de belangen samenvallen is dat neutraal; bij een herschikking van de Canal+-structuur kan de marge in beide richtingen bewegen zonder dat er iets in de markt verandert. |
-| 5 | Concessies en frequentierechten lopen af of worden niet verlengd | LAAG | GROOT | omzet Stopklatka en Kino Polska | De concessie van Stopklatka op MUX-1 loopt tot oktober 2032 en die van Telewizja Kino Polska tot 17 december 2033. Zoom TV heeft eind december 2025 zijn plek op MUX-8 al vrijwillig opgegeven en is in mei 2026 op een Spaanse vergunning overgestapt. Op de horizon van vijf jaar is het risico klein, daarna niet meer. |
-| 6 | Valuta-effecten vertekenen het resultaat en drukken bij een sterkere zloty de winst | MIDDEN | MIDDEL | EBIT-marge | Ruim een kwart van de omzet komt in euro of daaraan gekoppelde valuta binnen tegen een overwegend zlotykostenbasis. Het valutaresultaat in de EBIT zwaaide van min 3,2 mln zł in 2024 naar plus 5,7 mln in 2025 — een verschil van 8,9 mln zł, oftewel negen procent van het bedrijfsresultaat. Ik heb dit effect voor de genormaliseerde marges eruit gehaald, maar het blijft de gerapporteerde cijfers bewegen. |
-| 7 | Heffing op reclameomzet of andere regelgeving | LAAG | MIDDEL | EBIT-marge | Het bestuursverslag 2025 noemt het risico van een heffing op reclameopbrengsten expliciet als een van de belangrijkste regelgevende onzekerheden. Een eerdere Poolse poging daartoe strandde, maar het onderwerp is niet van tafel. |
-| 8 | Illiquiditeit en afhankelijkheid van één analist | HOOG | KLEIN | geen — beïnvloedt de realiseerbaarheid, niet de waarde | Het gemiddelde dagvolume bedraagt circa 11.400 aandelen bij een free float van 20,3%. Er is één huis dat het aandeel volgt (DM BDM). Een positie opbouwen of afbouwen kost tijd en beweegt de koers. Ik heb hier een illiquiditeitskorting van 10% voor toegepast op de uitkomst van elk waarderingsscenario. |
-| 9 | Pre-IPO financial engineering | LAAG | KLEIN | geen | Verplichte controle conform METHODE H8.1: er zijn geen aanwijzingen voor pre-IPO schuldopbouw bij verbonden partijen, geen dividendrecapitalisatie vóór de beursgang van april 2011, en geen aanwijzing dat emissieopbrengsten zijn gebruikt om insiders af te lossen. **Niet geconstateerd.** De beursgang ligt vijftien jaar terug en de kapitaalstructuur is sinds de aandelenemissie voor de Filmbox-overname in 2013 ongewijzigd. |
+### Pre-mortem
+Het is december 2027 en het aandeel staat op 14 zł. Canal+ kondigde in het voorjaar aan dat het geld in de groep nodig had. De lening liep op naar 230 miljoen, en het dividend ging terug naar 0,63 zł. In de zomer liet een grote kabelaar twee kanalen vallen. Stopklatka maakte voor het eerst verlies, omdat adverteerders naar streaming gingen. Het contract met de reclameverkoper werd verlengd tegen slechtere voorwaarden. Total FIZ verkocht zijn belang na een verloren stemming, waardoor de koers wegzakte. Wij hadden gezien dat het bedrijf drie jaar lang foute informatie over de lening gaf, en vonden het aandeel toch goedkoop genoeg.
+
+### Risicoregister
+
+| # | Omschrijving | Kans | Impact | Blijvend verlies | DCF-aanname geraakt | Toelichting |
+|---|---|---|---|---|---|---|
+| 1 | De lening van 176 miljoen zł aan Canal+ komt niet terug bij gewone aandeelhouders | HOOG | GROOT | JA | Nettokas | De lening heeft geen einddatum en geen onderpand. Voor een deel is de opslag op de rente maar 0,1 procentpunt. Canal+ kan waarschijnlijk wel betalen, maar hoeft dat niet. Telt de lening helemaal niet mee, dan is de basiswaarde 27,12 in plaats van 33,50. |
+| 2 | Kijkers stappen over van gewone tv naar streaming | HOOG | GROOT | JA | Groei in alle fasen | Het kijkaandeel van Stopklatka daalde met 10% en dat van Zoom TV met 32%. Kino Polska heeft geen eigen abonnees. Zegt een huishouden de kabel op, dan verdwijnt ook die vergoeding. |
+| 3 | Kabelaars drukken de tarieven | MIDDEN | GROOT | JA | Marge | De grootste Poolse kabelaars bereiken 75% van de abonnees en kunnen met drie maanden opzeggen. Tien procent lagere tarieven kost ongeveer 15 miljoen zł, een zesde van het bedrijfsresultaat. |
+| 4 | Het reclamecontract met Polsat Media loopt eind 2026 af | MIDDEN | MIDDEL | NEE | Marge | Deze partij verkoopt de reclametijd. Een bericht over verlenging is niet gevonden. Slechtere voorwaarden raken bijna de helft van de omzet. Een nieuw contract is wel waarschijnlijk, omdat beide partijen eraan verdienen. |
+| 5 | De Poolse tv-reclamemarkt blijft krimpen | HOOG | MIDDEL | JA | Groei fase 1 | De markt daalde in de eerste helft van 2026 met 2,4% en het bedrijf verwacht verdere daling. FilmBox vangt dat tot nu toe op. |
+| 6 | Zaken met de eigen groep zijn niet te controleren | MIDDEN | MIDDEL | JA | Marge | In het eerste kwartaal van 2026 kwam 17,6% van de omzet van bedrijven van Canal+. De prijs daarvan wordt binnen de groep bepaald. De correctie van december laat zien dat de uitleg erover niet altijd klopte. |
+| 7 | Wisselkoersen | HOOG | KLEIN | NEE | geen | In negen maanden scheelde dat 9,4 miljoen zł tussen 2025 en 2026. Voor de waardering is dit effect uit de marge gehaald. |
+| 8 | Weinig handel in het aandeel | HOOG | KLEIN | NEE | geen | Er worden ongeveer 11.000 aandelen per dag verhandeld. Hiervoor is 10% van de waarde afgetrokken. |
+| 9 | Pre-IPO financial engineering | LAAG | KLEIN | NEE | geen | Niet geconstateerd. De beursgang was in 2011, en er zijn geen aanwijzingen voor schulden aan insiders die met de opbrengst zijn afgelost. |
 
 ---
 
 ## 9. These invalide bij
 
-Deze these is weerlegd wanneer een van de volgende drie dingen gebeurt. Ten eerste: als de vordering op SPI International verder oploopt zonder dat de rentevergoeding marktconform wordt gemaakt of er een aflossingsschema komt — dan is de conclusie dat de kaspositie structureel onbereikbaar is en verdient zij een haircut van meer dan de 50% uit mijn pessimistische scenario. Ten tweede: als de genormaliseerde vrije kasstroom twee jaar op rij onder de 30 mln zł zakt, oftewel een FCF-marge onder 9%, want dan valt de fair value terug naar circa 21 zł en verdwijnt de veiligheidsmarge. Ten derde: als de abonnementsomzet gaat krimpen in plaats van groeien — dat zou betekenen dat de operatoren tarieven afdwingen of kanalen laten vallen, en dan is de terminal groei van 1,0% te optimistisch. Bij een koers boven 31 zł is de veiligheidsmarge hoe dan ook verdwenen.
+- Lening aan SPI International — boven 200 miljoen zł zonder hoger dividend of aflossingsplan (was 175,6) · kwartaalbericht, balans · maart 2027 en daarna elk kwartaal
+- Resultaat van FilmBox en de internationale kanalen — lager dan een jaar eerder, twee kwartalen op rij (nu +10%) · kwartaalbericht, segmenten · elk kwartaal
+- Resultaat van Stopklatka — negatief over een heel jaar (4,3 miljoen zł in negen maanden) · jaarverslag, segmenten · maart 2027
+- Dividend over 2026 — onder 1,00 zł per aandeel (was 1,18) · besluit jaarvergadering · juni 2027
 
 ---
 
@@ -608,14 +661,12 @@ Deze these is weerlegd wanneer een van de volgende drie dingen gebeurt. Ten eers
 
 | Datum ca. | Omschrijving | Richting | Impact |
 |---|---|---|---|
-| 2026-08 | Uitbetaling dividend over 2025 van 1,18 zł per aandeel (dividenddag 21 augustus, betaling 28 augustus) — bijna een verdubbeling ten opzichte van 0,63 zł | POSITIEF | MIDDEL |
-| 2026-08/09 | Publicatie halfjaarcijfers 2026; de oorspronkelijke publicatiedatum is op 13 augustus 2026 verschoven. Eerste volledige halfjaar zonder de uitzendkosten van Zoom TV op MUX-8 | POSITIEF | MIDDEL |
-| 2026-11 | Kwartaalcijfers over het derde kwartaal 2026 | NEUTRAAL | KLEIN |
-| 2026-Q4 | Uitkomst van de KRRiT-aanbesteding voor de twee vrijgekomen plaatsen op MUX-8; de groep kan besluiten opnieuw mee te dingen of definitief de pan-regionale koers te bevestigen | BINAIR | MIDDEL |
-| 2027-03 | Voorlopige jaarcijfers 2026 — de eerste toetssteen of de margeopbouw zonder valutameewind standhoudt | NEUTRAAL | GROOT |
-| 2027-06 | Jaarvergadering met het winstverdelingsbesluit over 2026; de sleutelvraag is of de verhoging naar 1,18 zł een trend of een eenmalige toegift was | BINAIR | GROOT |
-| doorlopend | Verdere opbouw of juist afbouw van de cash-poolvordering op SPI International; elk kwartaalbericht toont de stand | BINAIR | GROOT |
-| doorlopend | Verdere aankopen door Total FIZ (13,70% per 10 augustus 2026) of een nieuwe stap van Canal+ richting uitkoop van de minderheid | POSITIEF | GROOT |
+| 2027-01 | Nieuws over het reclamecontract met Polsat Media, dat tot eind 2026 liep | BINAIR | MIDDEL |
+| 2027-03 | Jaarcijfers 2026; eerste toets of Stopklatka nog winst maakt en of de lening verder oploopt | BINAIR | GROOT |
+| 2027-05 | Kwartaalcijfers Q1 2027 | NEUTRAAL | KLEIN |
+| 2027-06 | Jaarvergadering met het dividendbesluit over 2026; blijft het op 1,18 zł of hoger? | BINAIR | GROOT |
+| onbekend | Bod van Canal+ op de overige aandelen | POSITIEF | GROOT |
+| onbekend | Verkoop of vergroting van het belang van Total FIZ (13,70%) | BINAIR | MIDDEL |
 
 ---
 
@@ -624,158 +675,155 @@ Deze these is weerlegd wanneer een van de volgende drie dingen gebeurt. Ten eers
 ### DCF-invoeren
 
 ```
-Basis            fcf=55644  shares=19.821404  net_cash=160287  gross_debt=10853  revenue=336025  koers=19.05  ipo_jaar=2011
-WACC             rf=5.96  erp=4.23  beta=0.553  crp=1.10  size_premium=3.00  cost_of_debt_pretax=7.00  tax_rate=20.54
-Pessimistisch    g1=-3.0  g2=-3.0  gt=-1.0  wacc_adj=1.75  kans=30
+Basis            fcf=54866  shares=19821.404  net_cash=168991  gross_debt=10407  revenue=331481  koers=16.80  ipo_jaar=2011
+WACC             rf=5.40  erp=4.62  beta=0.554  crp=1.10  size_premium=3.00  cost_of_debt_pretax=7.00  tax_rate=19.00
+Pessimistisch    g1=-5.0  g2=-4.0  gt=-2.0  wacc_adj=1.75  kans=30
 Basis            g1=2.5   g2=1.5   gt=1.0   wacc_adj=0.00  kans=50
 Optimistisch     g1=6.0   g2=3.0   gt=2.0   wacc_adj=-0.50 kans=20
-EPV              norm_ebit_margin=23.53  maintenance_capex=71410  da=71410  norm_ebitda_margin=44.78
-Multiples        pe=4.69  pb=0.988  p_fcf=6.53  peg=0.94
-Rendement        roic=38.95  earnings_yield=46.64  roc_greenblatt=70.05
+EPV              norm_ebit_margin=23.53  maintenance_capex=66518  da=66518  norm_ebitda_margin=43.60
+Multiples        pe=4.31  pb=0.834  p_fcf=5.27  peg=1.72
+Rendement        roic=38.56  earnings_yield=57.81  roc_greenblatt=65.5
 Kwalitatief      moat_oordeel=NARROW  moat_categorieen_sterk=2  management_oordeel=NEUTRAAL
                  capital_allocation=GEMENGD  insider_alignment_pct=0.0
-                 roic_wacc_spread_5j_plus=true  structureel_dividend=true  debt_equity=0.029
-Eenheid          bedragen in PLN tys.; percentages als getal (12.21 = 12,21%)
-Opmerking        net_cash is scenario-afhankelijk: de cash-poolvordering op SPI International
-                 (174388) telt mee voor 50% (pessimistisch) / 80% (basis) / 100% (optimistisch).
-                 Bijbehorende net_cash: 107971 / 160287 / 195165.
-                 Op de uitkomst van elk scenario is een illiquiditeitskorting van 10% toegepast.
+                 roic_wacc_spread_5j_plus=true  structureel_dividend=true  debt_equity=0.026
+Eenheid          bedragen in PLN tys., aandelen in duizenden
+Opmerking        net_cash verschilt per scenario, omdat de lening aan SPI International (175551) voor
+                 50% / 80% / 100% meetelt: 116326 / 168991 / 204101.
+                 Op elke uitkomst en op de EPV is 10% illiquiditeitskorting toegepast.
+                 tax_rate 19 geldt voor de rente; de EPV rekent met 20,54% (gemiddelde druk uit versie 1.0).
 ```
 
 ### WACC-componenten
-- **Risicovrije rente %:** 5,96
-- **Bron risicovrije rente:** Poolse 10-jaars staatsobligatie, stand 20 augustus 2026 (TradingEconomics)
-- **Type:** spot, nominaal. De huidige stand ligt ruim 150 basispunten boven het tienjaars gemiddelde; de gevoeligheidsmatrix hieronder toont daarom expliciet ook de uitkomsten bij een 200 basispunten lagere disconteringsvoet (WACC 10,0%).
-- **ERP (equity risk premium) %:** 4,23
-- **Bron ERP:** Damodaran, mature market equity risk premium, tabel bijgewerkt 5 januari 2026
-- **Beta (adjusted):** 0,553
-- **Bron beta:** Damodaran industry betas januari 2026 — 50% Broadcasting (unlevered, gecorrigeerd voor kas: 0,32) en 50% Entertainment (0,76), relevered naar de eigen kapitaalstructuur (D/E 2,87%, belastingtarief 19%): 0,54 × (1 + 0,81 × 0,0287) = 0,553
-- **Type beta:** bottom_up. METHODE H7 stap 4D schrijft een bottom-up beta voor bij een gemiddeld dagvolume onder 100.000 aandelen; dat volume bedraagt circa 11.400. De regressiebeta van StockAnalysis (0,02 over vijf jaar) is een meetartefact van de illiquiditeit en niet bruikbaar.
-- **Country risk premium %:** 1,10 (Damodaran, Polen, januari 2026)
-- **Size premium %:** 3,00 — marktkapitalisatie van PLN 377,6 mln, oftewel circa EUR 89 mln; bovenste band van de door METHODE voorgeschreven 1-3%
-- **Cost of equity %:** 12,40
-- **Schuldkosten na belasting %:** 5,67 (7,00% vóór belasting, tarief 19%)
-- **E/V gewicht %:** 97,21
-- **D/V gewicht %:** 2,79
-- **WACC %:** 12,21
-- **Sector WACC % (referentie Damodaran):** niet apart opgevraagd; de Damodaran-sectorkolom voor Broadcasting geeft een aanzienlijk lagere kapitaalkostenvoet omdat die op een Amerikaanse risicovrije rente is gebaseerd. De relevante toets is de Poolse: 12,21% ligt logisch boven de Poolse 10-jaarsrente van 5,96%.
+- **Risicovrije rente %:** 5,40
+- **Bron risicovrije rente:** Poolse staatsobligatie 10 jaar 6,12% (25 december 2026, tradingeconomics.com) min 0,72 voor het kredietrisico van Polen (Damodaran). Versie 1.0 trok dat niet af, waardoor het landenrisico dubbel telde. PZU rekende al zo; nu doen beide Poolse rapporten hetzelfde.
+- **Type:** spot, nominaal
+- **ERP (equity risk premium) %:** 4,62
+- **Bron ERP:** Damodaran, 1 december 2026
+- **Beta (adjusted):** 0,554
+- **Bron beta:** Damodaran januari 2026, half Broadcasting (0,32) en half Entertainment (0,76) zonder schuld en kas, aangepast aan de eigen schuld
+- **Type beta:** bottom-up; het aandeel wordt te weinig verhandeld voor een eigen meting
+- **Country risk premium %:** 1,10 (Polen, Damodaran)
+- **Size premium %:** 3,00 (beurswaarde rond 80 miljoen euro)
+- **Cost of equity %:** 12,06
+- **Schuldkosten na belasting %:** 5,67
+- **E/V gewicht %:** 97,0
+- **D/V gewicht %:** 3,0
+- **WACC %:** 11,87
+- **Sector WACC % (referentie Damodaran):** niet opgezocht
 - **Illiquiditeitskorting %:** 10,0
 
 ### DCF model-specs
-- **Model type:** 2-fase (5 + 5 jaar) met eindwaarde volgens Gordon Growth
-- **FCF-definitie:** FCF to firm
-- **Basis FCF:** 55.644
-- **Basis FCF na SBC:** 55.644 (er is geen aandelencompensatie ten laste van de groep)
-- **FCF-type:** Genormaliseerde FCF 55,6 mln zł (mid-cyclus), zie de onderbouwing hieronder
-- **Groei fase 1 %:** 2,5 (jaar 1-5)
-- **Groei fase 2 %:** 1,5 (jaar 6-10)
+- **Model type:** 2-fase (5 + 5 jaar) met eindwaarde
+- **FCF-definitie:** vrije kasstroom voor alle geldschieters, na aankoop van films en na huur
+- **Basis FCF:** 54.866
+- **Basis FCF na SBC:** 54.866 (geen beloning in aandelen)
+- **FCF-type:** genormaliseerd: mediane marge 2020-2025 van 17,04% × omzet 331.481 = 56.484, min 1.618 huur
+- **Groei fase 1 %:** 2,5
+- **Groei fase 2 %:** 1,5
 - **Terminal groei %:** 1,0
-- **Terminal methode:** Gordon growth
-- **Exit multiple gebruikt:** 4,0x EV/EBITDA (mediaan van de Poolse peer Agora, als kruiscontrole)
-- **Bron exit multiple:** StockAnalysis, peildatum 31 juli 2026
-- **Terminal value Gordon growth:** 611.036
-- **Terminal value exit multiple:** 842.320 (4,0x maal de naar jaar 10 doorgetrokken EBITDA van 210.580). Deze kruiscontrole is hier zwakker dan gebruikelijk: de EBITDA-marge van Kino Polska (51,4%) is niet vergelijkbaar met die van Agora, omdat de contentafschrijving bij Kino Polska een terugkerende operationele uitgave vertegenwoordigt die boven de EBITDA-lijn hoort. De kruiscontrole bevestigt vooral dat de Gordon-uitkomst niet aan de hoge kant zit.
-- **Terminal value % van totaal:** 35,8
-- **Terminal implied EV/EBITDA:** 2,90 — ver onder de grens van 20x die METHODE als rode vlag hanteert, en 27% lager dan de exit-multiple-kruiscontrole. De Gordon-methode is hier dus de conservatieve van de twee; ik gebruik haar als basis en noem het verschil.
-- **Terminal groei consistentie:** Bij een terminaal ROIC van 20% — ruim onder de huidige 38,9%, om normalisatie van de rendementen in te bouwen — vergt een groeivoet van 1,0% een herinvesteringsvoet van 5%. Voor een contentbedrijf dat zijn programmabibliotheek al binnen de operationele kasstroom op peil houdt en waarvan de capex slechts 1,3% van de omzet bedraagt, is dat ruimschoots haalbaar. De terminale groei van 1,0% ligt bovendien ver onder de nominale bbp-groei van Polen (circa 5%), wat past bij een bedrijfstak die reëel krimpt.
+- **Terminal methode:** Gordon growth, met een exit multiple als controle
+- **Exit multiple gebruikt:** 4,0x EV/EBITDA (Agora, 31 juli 2026)
+- **Bron exit multiple:** stockanalysis.com
+- **Terminal value Gordon growth:** 621.600
+- **Terminal value exit multiple:** 786.508
+- **Terminal value % van totaal:** 35,6
+- **Terminal implied EV/EBITDA:** 3,16
+- **Terminal groei consistentie:** 1% ligt onder de inflatie. Het bedrijf krimpt in dit scenario dus na inflatie, wat past bij gewone televisie.
 - **Mid-year convention:** true
 - **Aandelen uitstaand (mln):** 19,821404
-- **Nettoschuld huidig:** netto financiële activa van 195.165 nominaal; in het basisscenario 160.287 na een haircut van 20% op de vordering op SPI International
+- **Nettoschuld huidig:** nettokas van 168.991 in het basisscenario
 
 ### DCF-toelichting
-
-De cycliciteitscheck uit METHODE H7 valt genuanceerd uit: televisiereclame is conjunctuurgevoelig, maar de helft van de omzet is contractuele abonnementsomzet. Belangrijker nog is dat de vrije kasstroom hier niet door de conjunctuur maar door twee kastimingposten wordt bewogen: de contentaankopen, die tussen 17,6% en 26,7% van de omzet golven, en de betaalde winstbelasting. Die laatste vraagt om REGEL 5. Over 2020-2025 betaalde de groep in totaal 85.602 aan winstbelasting tegen een last van 86.192 — over de cyclus dus gelijk, maar per jaar tot 6,6 mln zł uiteenlopend. Het jaar 2024 oogt daardoor uitzonderlijk sterk (73 mln FCF, met 6,6 mln te weinig betaalde belasting) en 2025 teleurstellend (58 mln, met 5,3 mln te veel). Ik heb elk jaar naar de belastinglast genormaliseerd; dat geeft een genormaliseerde FCF-reeks van 25,5 / 49,4 / 25,5 / 44,6 / 66,1 / 63,1 mln zł over 2020-2025, met een mediane marge van 17,04%. Omdat de omzet 54% boven het historisch gemiddelde ligt, schrijft REGEL 2c voor die mediane marge op de huidige omzetschaal toe te passen: 17,04% × 336.025 = 57.262, minus de genormaliseerde jaarlijkse leasebetaling van 1.618, geeft een basis-FCF van 55.644. Dat ligt 3,7% onder de gerapporteerde FCF van 2025 en 11,9% onder de belastinggenormaliseerde FCF van 2025 — ruim binnen de marges van REGEL 3 en REGEL 4. De piek-FCF bedroeg 72.674 (2024), het dal 9.310 (2017). De kasstromen zijn in zloty gemodelleerd, de valuta waarin het bedrijf rapporteert. Er is geen aandelencompensatie om af te trekken: het aantal aandelen ligt sinds 2014 vast en het bonusprogramma wordt door de aandeelhouder gedragen. Leasebetalingen zijn conform METHODE afgetrokken van de FCF én meegenomen in de bruto schuld, zodat ze niet dubbel of helemaal niet worden geteld. De nettoschuld is negatief: de groep heeft 195 mln zł netto financiële activa, waarvan 174 mln een vordering op de eigen moeder. Die vordering waardeer ik scenario-afhankelijk, en op elke uitkomst is nog eens 10% illiquiditeitskorting toegepast.
+De kasstroom schommelt vooral door het moment waarop films en belasting worden betaald. Daarom gebruik ik net als in augustus de middelste marge over 2020-2025, toegepast op de huidige omzet. Dat geeft 54,9 miljoen zł. De echte vrije kasstroom over de laatste twaalf maanden was 63,2 miljoen, 13% hoger. In die periode betaalde het bedrijf ongeveer 15 miljoen meer belasting dan het verschuldigd was. Zonder dat verschil zou de kasstroom bijna 79 miljoen zijn. Ik ga dus aan de voorzichtige kant zitten. Het pessimistische scenario is strenger gemaakt: 5% krimp per jaar in plaats van 3%, en daarna door blijven krimpen. De reden is de daling van de kijkcijfers. De eindwaarde wordt nu over tien jaar teruggerekend in plaats van negen en een half, zoals in alle nieuwe rapporten. Dat verlaagt de basiswaarde licht.
 
 ### 5-jaars projectie
 
 | Jaar | Omzet | Omzetgroei % | EBIT | EBIT-marge % | NOPAT | Capex | ΔNWC | SBC | FCFF |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026 | 344.426 | 2,5 | 81.043 | 23,5 | 64.397 | 5.147 | — | 0 | 57.035 |
-| 2027 | 353.036 | 2,5 | 83.069 | 23,5 | 66.007 | 5.147 | — | 0 | 58.461 |
-| 2028 | 361.862 | 2,5 | 85.146 | 23,5 | 67.657 | 5.147 | — | 0 | 59.923 |
-| 2029 | 370.909 | 2,5 | 87.275 | 23,5 | 69.349 | 5.147 | — | 0 | 61.421 |
-| 2030 | 380.181 | 2,5 | 89.457 | 23,5 | 71.082 | 5.147 | — | 0 | 62.956 |
+| 2027 | 339.768 | 2,5 | 79.947 | 23,5 | 63.526 | 5.147 | — | 0 | 56.238 |
+| 2028 | 348.262 | 2,5 | 81.946 | 23,5 | 65.114 | 5.147 | — | 0 | 57.644 |
+| 2029 | 356.969 | 2,5 | 83.995 | 23,5 | 66.742 | 5.147 | — | 0 | 59.085 |
+| 2030 | 365.893 | 2,5 | 86.095 | 23,5 | 68.411 | 5.147 | — | 0 | 60.562 |
+| 2031 | 375.040 | 2,5 | 88.247 | 23,5 | 70.121 | 5.147 | — | 0 | 62.076 |
 
-De EBIT-marge in deze projectie is de genormaliseerde marge exclusief valuta-effecten over 2020-2025 (23,53%), niet de gerapporteerde marge van 2025 (29,80%) — bewust conservatief. Capex is het gemiddelde over 2020-2025. De kolom ΔNWC is leeg gelaten omdat ik geen geverifieerde basis heb om de werkkapitaalmutatie vooruit te projecteren; de FCFF-kolom komt rechtstreeks uit het DCF-model, dat op de genormaliseerde vrije kasstroom werkt en de werkkapitaalgolf daarmee impliciet uitmiddelt.
+*De EBIT-marge is het gemiddelde over 2020-2025 zonder wisselkoerseffecten, lager dan de 28,6% van nu.*
 
 ### Scenarios
 
 | Scenario | FCF-groei % | WACC % | Fair value | Upside % | Kans % |
 |---|---|---|---|---|---|
-| Pessimistisch | -3,0 | 13,96 | 20,81 | 9,2 | 30 |
-| Basis | 2,5 | 12,21 | 33,21 | 74,3 | 50 |
-| Optimistisch | 6,0 | 11,71 | 42,79 | 124,6 | 20 |
+| Pessimistisch | −5,0 | 13,62 | 19,41 | 15,6 | 30 |
+| Basis | 2,5 | 11,87 | 33,50 | 99,4 | 50 |
+| Optimistisch | 6,0 | 11,37 | 43,15 | 156,8 | 20 |
 
-- **Kansgewogen fair value:** 31,41
+- **Kansgewogen fair value:** 31,20
+- **Koers naast de scenario's:** De koers van 16,80 ligt onder het pessimistische scenario (19,41). Dat vraagt een verklaring. Zonder de lening aan Canal+ geeft het pessimistische scenario 15,43, net onder de koers. De markt rekent dus óf met een snelle neergang én een verloren lening, óf met een veel hogere rendementseis. Beide zijn mogelijk, maar ik vind de combinatie te somber zolang het bedrijf 95 miljoen zł per jaar verdient.
+- **Toets van het pessimistische scenario:** Het slechtste in de reeks was 2016-2017: de kasstroom halveerde door hoge uitgaven aan films, en in 2019 en 2020 verviel het dividend. De omzet daalde nooit in elf jaar. Het pessimistische scenario laat de kasstroom in tien jaar met 37% dalen, naar 35 miljoen zł. Dat is slechter dan alles wat het bedrijf meemaakte. Het past bij wat Amerikaanse kabelzenders de laatste jaren overkomt.
 
-De kansverdeling wijkt bewust af van de standaard 25/50/25. Ik geef het pessimistische scenario 30% in plaats van 25% en het optimistische 20% in plaats van 25%, om twee redenen: de structurele krimp van lineaire televisie is een gerichte, niet-symmetrische bedreiging, en het risico dat de vordering op de moeder nooit bij de minderheidsaandeelhouder terechtkomt is groter dan de kans dat zij volledig wordt uitgekeerd.
+**Zonder de lening aan SPI International:**
 
-**Stresstest — vordering op SPI International volledig afgeschreven:**
+| Scenario | Fair value zonder de lening | Upside % |
+|---|---|---|
+| Pessimistisch | 15,43 | −8,2 |
+| Basis | 27,12 | 61,4 |
+| Optimistisch | 35,18 | 109,4 |
 
-| Scenario | Fair value zonder de vordering |
-|---|---|
-| Pessimistisch | 16,85 |
-| Basis | 26,88 |
-| Optimistisch | 34,87 |
+**Bij een andere vrije kasstroom (basisscenario):**
 
-Zelfs wanneer de volledige 174 mln zł wordt afgeschreven, geeft het basisscenario nog 41% opwaartse ruimte en beperkt het pessimistische scenario de neerwaartse ruimte tot 12%.
-
-**Stresstest — lagere genormaliseerde vrije kasstroom (basisscenario):**
-
-| Genormaliseerde FCF | FCF-marge % | Fair value | Upside % |
-|---|---|---|---|
-| 30.000 | 8,9 | 21,26 | 11,6 |
-| 40.000 | 11,9 | 25,92 | 36,1 |
-| 50.000 | 14,9 | 30,58 | 60,5 |
-| 55.644 (gebruikt) | 16,6 | 33,21 | 74,3 |
-| 63.133 (2025 genormaliseerd) | 18,8 | 36,70 | 92,7 |
+| Vrije kasstroom | Fair value | Upside % |
+|---|---|---|
+| 30.000 | 21,79 | 29,7 |
+| 40.000 | 26,50 | 57,7 |
+| 54.866 (gebruikt) | 33,50 | 99,4 |
+| 63.179 | 37,41 | 122,7 |
+| 78.600 | 44,67 | 165,9 |
 
 ### Reverse DCF
-- **Impliciete groei %:** -8,6
-- **Historische FCF CAGR %:** 18,7 over 2020-2025 (belastinggenormaliseerd 19,8)
-- **Consensus groei % (analisten):** niet gepubliceerd; DM BDM hanteert een koopadvies met koersdoel 28,50 zł (17 december 2025)
-- **Interpretatie:** Bij een koers van 19,05 zł en de vordering op de moeder gewaardeerd op 80% van nominaal, moet de vrije kasstroom van dit bedrijf tot in de eeuwigheid met 8,6% per jaar krimpen om de huidige beurswaarde te rechtvaardigen. Schrijf je die vordering volledig af, dan is nog altijd een eeuwigdurende krimp van 2,2% per jaar nodig. Ter vergelijking: de vrije kasstroom is de afgelopen vijf jaar met 18,7% per jaar gegroeid en de EBIT-marge steeg vijf jaar op rij. De markt prijst dus niet een vertraging in maar een aflopende reeks — en dat terwijl de abonnementsomzet contractueel vastligt en de reclameomzet in 2025 met 12,7% groeide in een markt die met 1,2% groeide. Dat is de kern van de onderwaardering: het is niet nodig dat het bedrijf groeit om deze koers te rechtvaardigen, alleen dat het niet ineenstort.
+- **Impliciete groei %:** −13,2 (voor altijd, met de lening op 80%); −4,4 als de lening niets waard is
+- **Historische FCF CAGR %:** 18,7 over 2020-2025
+- **Consensus groei % (analisten):** niet gepubliceerd; het laatste gevonden koersdoel is 28,50 zł (DM BDM, december 2025)
+- **Eindbeeld:** De koers klopt als de vrije kasstroom in 2036 nog 13 miljoen zł is, tegen 55 nu. Als de lening niets waard is, moet hij naar 35 miljoen dalen. In de afgelopen vijf jaar groeide hij met 19% per jaar.
+- **Interpretatie:** De markt verwacht dat dit bedrijf binnen tien jaar grotendeels verdwijnt, of dat de winst nooit bij kleine aandeelhouders aankomt. Het eerste past niet bij de cijfers: zonder wisselkoerseffect steeg het bedrijfsresultaat in 2026 met 7%. Het tweede is een serieuze zorg. Het dividend over 2025 was 30% van de winst; de rest ging naar kas en naar Canal+. De koers is dus vooral een oordeel over de eigenaar.
 
 ### EPV (Bruce Greenwald)
-- **Genormaliseerde EBIT-marge %:** 23,53 (gemiddelde 2020-2025, exclusief in de EBIT geboekte koersverschillen)
-- **Genormaliseerde NOPAT:** 62.838
-- **Maintenance capex:** 71.410
-- **Adjusted earnings power:** 62.838
-- **EPV per aandeel:** 30,65
-- **Groeipremie %:** 8,4
-
-De EPV waardeert het bedrijf zonder enige groei: het genormaliseerde bedrijfsresultaat na belasting, eeuwigdurend, tegen de kapitaalkosten. De onderhoudsinvestering is hier gelijkgesteld aan de afschrijving, omdat de belangrijkste afschrijvingspost — 62,0 mln zł op programma-activa — één op één gedekt moet worden door nieuwe contentaankopen (62,4 mln zł in 2025) om de bibliotheek op peil te houden. Dat de EPV met 30,65 zł per aandeel 61% boven de koers ligt, betekent dat de belegger op dit niveau niet alleen niets voor groei betaalt, maar zelfs een korting krijgt op de bestaande verdiencapaciteit. De groeipremie van 8,4% — het verschil tussen de DCF-basis en de EPV — is klein, wat aangeeft dat de waardering vrijwel volledig op de huidige winstkracht rust en nauwelijks op toekomstige expansie.
+- **Genormaliseerde EBIT-marge %:** 23,53
+- **Genormaliseerde NOPAT:** 61.977
+- **Maintenance capex:** 66.518 (gelijk aan de afschrijving, vooral films)
+- **Adjusted earnings power:** 61.977
+- **EPV per aandeel:** 31,39
+- **Groeipremie %:** 6,7
+- **De koers in twee stukken:** Het bedrijf zoals het nu is, is 31,39 zł waard, inclusief de lening op 80%. Je betaalt 16,80. Voor groei betaal je niets en je krijgt 46% korting. Het bedrijf verdient op nieuw geld veel meer dan het kost, maar het vindt weinig om in te investeren. Daarom stroomt het geld naar Canal+.
 
 ### Andere methoden
-- **DDM uitgevoerd?** false — het dividend wordt uit de enkelvoudige moederwinst betaald, die met 55,6 mln zł structureel afwijkt van de geconsolideerde 79,4 mln; een dividenddiscontomodel zou daardoor de waarde van de buitenlandse dochters missen.
-- **SOTP uitgevoerd?** false — de segmenten delen dezelfde contentbibliotheek, dezelfde uitzendinfrastructuur en dezelfde reclameverkoop; een som der delen zou een scheiding suggereren die er operationeel niet is.
+- **DDM uitgevoerd?** false — het dividend hangt af van de wil van Canal+, niet van de winst
+- **SOTP uitgevoerd?** false — de onderdelen delen dezelfde films en dezelfde verkoop
 
 ### Synthese fair value
-- **Bandbreedte laag:** 20,81
+- **Bandbreedte laag:** 19,41
 - **Bandbreedte centraal:** 31,01
-- **Bandbreedte hoog:** 42,79
+- **Bandbreedte hoog:** 43,15
 - **Methode-gewichten:**
   - DCF: 40%
   - EPV: 30%
   - Multiples: 30%
 - **Margin of safety vereist %:** 30
-- **Koopniveau:** 21,71
-- **Synthese-toelichting:** De drie methoden geven opvallend dicht bij elkaar liggende antwoorden: de DCF 33,21 zł, de EPV 30,65 zł en een waardering op zeven keer de winst 28,43 zł. Ik geef de DCF geen dominant gewicht maar 40%, omdat de bottom-up beta van 0,55 de kapitaalkostenvoet mogelijk te laag zet voor een gecontroleerde micro-cap in een krimpende bedrijfstak; de EPV (30%) en de multiples (30%) fungeren als tegenwicht omdat zij impliciet de rendementseis bevatten die de markt werkelijk hanteert. Het multiple-anker van zeven keer de winst is een discretionaire keuze en de zwakste schakel in de synthese: het is een forse korting op wat een winstgevend bedrijf normaal doet, gerechtvaardigd door de structurele krimp van lineaire televisie en de eigendomsstructuur, maar tegelijk een premie op de boekwaardemultiples van Agora (0,57x) en AMC Networks (0,55x), gerechtvaardigd doordat Kino Polska 22% rendement op eigen vermogen maakt waar die twee negatief of laag positief staan. De veiligheidsmarge van 30% is aan de hoge kant van wat METHODE voor een small-cap voorschrijft, en dat is bewust: het gaat hier niet om onzekerheid over de cijfers — die zijn volledig uit gecontroleerde jaarrekeningen — maar over de vraag of de eigenaar van 66% van de stemmen de waarde ooit deelt. Het koopniveau komt daarmee op 21,71 zł, boven de huidige koers van 19,05.
+- **Koopniveau:** 21,70
+- **Synthese-toelichting:** De DCF geeft 33,50 zł, de EPV 31,39 en zeven keer de winst 27,30. De gewichten zijn dezelfde als in augustus. De gewogen waarde komt toevallig op hetzelfde getal uit als toen: de lagere winst en de lagere rendementseis heffen elkaar op. De korting van 30% is hoog voor een bedrijf met zulke stabiele winst. Zij is nodig omdat niet de waarde onzeker is, maar de vraag wie die waarde krijgt. Het koopniveau van 21,70 zł ligt ruim boven de koers.
 
 ### Gevoeligheid (DCF)
-- **WACC range:** 10,0% / 11,0% / 12,21% / 13,0% / 14,0% / 15,0%
-- **Groei range (fase 1):** -3,0% / -1,0% / 1,0% / 2,5% / 4,0%
-- **Matrix (fair value per aandeel):**
+- **WACC range:** 10,0% / 11,0% / 11,87% / 13,0% / 14,0% / 15,0%
+- **Groei range (fase 1; fase 2 één punt lager; eindgroei 1,0%):** −3,0% / −1,0% / 1,0% / 2,5% / 4,0%
+- **Matrix (fair value per aandeel, lening op 80%):**
 
-| Groei fase 1 \ WACC | 10,0% | 11,0% | 12,21% | 13,0% | 14,0% | 15,0% |
+| Groei fase 1 \ WACC | 10,0% | 11,0% | 11,87% | 13,0% | 14,0% | 15,0% |
 |---|---|---|---|---|---|---|
-| -3,0% | 28,67 | 27,04 | 25,40 | 24,48 | 23,45 | 22,54 |
-| -1,0% | 31,91 | 29,86 | 27,82 | 26,69 | 25,43 | 24,34 |
-| 1,0% | 35,85 | 33,25 | 30,70 | 29,29 | 27,75 | 26,42 |
-| 2,5% | 39,39 | 36,25 | 33,21 | 31,56 | 29,75 | 28,21 |
-| 4,0% | 43,55 | 39,75 | 36,10 | 34,14 | 32,02 | 30,22 |
+| −3,0% | 29,04 | 27,21 | 25,90 | 24,46 | 23,38 | 22,46 |
+| −1,0% | 32,10 | 29,90 | 28,32 | 26,59 | 25,31 | 24,22 |
+| 1,0% | 35,65 | 33,01 | 31,12 | 29,05 | 27,53 | 26,22 |
+| 2,5% | 38,69 | 35,66 | 33,50 | 31,14 | 29,40 | 27,92 |
+| 4,0% | 42,09 | 38,62 | 36,15 | 33,46 | 31,48 | 29,79 |
 
-In deze matrix is de vordering op SPI International steeds op 80% van nominaal gewaardeerd en is de illiquiditeitskorting van 10% toegepast. De laagste cel — eeuwigdurende krimp van 3% bij een kapitaalkostenvoet van 15% — geeft nog altijd 22,54 zł, oftewel 18% boven de huidige koers. Dat is de kernobservatie van de hele waardering: er is geen combinatie van redelijke aannames binnen dit raster waarbij de huidige koers gerechtvaardigd is.
+Geen enkele combinatie in deze tabel komt onder de koers van 16,80. De rij van 2,5% gebruikt in fase 2 precies de groei van het basisscenario.
 
 ---
 
@@ -822,6 +870,10 @@ In deze matrix is de vordering op SPI International steeds op 80% van nominaal g
 
 | Datum | Omschrijving | URL |
 |---|---|---|
+| 2026-12-17 | ESPI 28/2026: wijziging van de statuten | https://relacjeinwestorskie.kinopolska.pl/ |
+| 2026-12-14 | ESPI 27/2026: correctie van de toelichting op de lening aan SPI, 1H 2023 tot en met Q3 2026 | https://relacjeinwestorskie.kinopolska.pl/ |
+| 2026-11 | Skonsolidowany raport kwartalny za III kwartał 2026 r. | https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2026/11/Skonsolidowany-raport-kwartalny-Grupy-Kapitalowej-Kino-Polska-TV-SA-za-III-kwartal-2026-r.pdf |
+| 2026-09 | Skonsolidowany raport półroczny 1H2026 | https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2026/09/Skonsolidowany-raport-polroczny-GK-Kino-Polska-TV-SA_1H2026-r.pdf |
 | 2026-08-10 | Zawiadomienie art. 69 — Ipopema TFI (Total FIZ) naar 13,70% | https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2026/08/raport_Zawiadomienie-o-zmianie-stanu-posiadania-akcji-Kino-Polska-TV-S.A._final.pdf |
 | 2026-07-13 | Odpowiedzi na pytania akcjonariusza z ZWZ (raportdeel; bijlage niet toegankelijk) | https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2026/07/raport__Odpowiedzi-na-pytania-akcjonariusza.pdf |
 | 2026-07-10 | Zawiadomienie art. 69 — Nationale-Nederlanden OFE onder 5% | https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2026/07/raport_Zawiadomienie-o-zmianie-stanu-posiadania-akcji-Kino-Polska-TV-S.A.pdf |
@@ -849,6 +901,10 @@ In deze matrix is de vordering op SPI International steeds op 80% van nominaal g
 - **Toelichting:** Het bedrijf publiceert uitsluitend IFRS-cijfers zonder alternatieve prestatiemaatstaven. De twee normalisaties in dit rapport zijn van mij, niet van het bedrijf, en zijn hierboven cijfermatig verantwoord: (1) koersverschillen uit de EBIT-reeks gehaald, (2) kasbelasting genormaliseerd naar de belastinglast conform METHODE REGEL 5.
 
 ### Ontbrekende data
+- *Versie 2.0:* het slot van het rapport over het derde kwartaal is niet gelezen, en de leasebetaling over de laatste twaalf maanden daarom niet ingevuld.
+- *Versie 2.0:* over het reclamecontract met Polsat Media na 31 december 2026 is geen bericht gevonden.
+- *Versie 2.0:* van de vergadering van 30 november en de statutenwijziging van 17 december 2026 is alleen bekend dat ze er waren.
+- *Versie 2.0:* de rechtstreekse links van ESPI 27 en 28 zijn niet genoteerd; in de tabel staat de overzichtssite.
 - Betaalde winstbelasting 2015-2019: niet uitgelezen; de kasbelastingnormalisatie is daarom alleen op 2020-2025 toegepast en de genormaliseerde FCF-reeks beslaat zes jaar in plaats van elf.
 - Contentaankopen en leasebetalingen 2015-2019: niet beschikbaar (IFRS 16 gold pas vanaf 2019); de kolommen zijn leeg gelaten in plaats van geschat.
 - Brutowinst, D&A en bruto schuld 2015-2019: uit BiznesRadar (AGGREGATOR), gekruiscontroleerd tegen de primaire bronnen voor de jaren waarvoor beide bestaan.
@@ -860,7 +916,7 @@ In deze matrix is de vordering op SPI International steeds op 80% van nominaal g
 - De bijlage bij het ESPI-bericht van 13 juli 2026 met de antwoorden van het bestuur op de vragen van de aandeelhouder tijdens de AVA: het rapportdeel is toegankelijk, de bijlage-PDF niet. Dit is naar verwachting het document waarin het bestuur zich uitspreekt over de cash-poolvordering en het dividendbeleid. Zie de opmerkingen hieronder.
 
 ### Peildatum analyse
-- 2026-08-20 (koersdatum, bevestigd door twee onafhankelijke bronnen: BiznesRadar en StockWatch geven beide 19,05 zł om 17:00)
+- 2026-12-27 (slotkoers 23-12-2026, BiznesRadar; gelijk aan de koers in StockScreen)
 
 ---
 
@@ -868,6 +924,10 @@ In deze matrix is de vordering op SPI International steeds op 80% van nominaal g
 
 | Titel | URL | Type |
 |---|---|---|
+| Raport za III kwartał 2026 | https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2026/11/Skonsolidowany-raport-kwartalny-Grupy-Kapitalowej-Kino-Polska-TV-SA-za-III-kwartal-2026-r.pdf | beursmelding |
+| Raport półroczny 1H2026 | https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2026/09/Skonsolidowany-raport-polroczny-GK-Kino-Polska-TV-SA_1H2026-r.pdf | beursmelding |
+| Damodaran — risicopremie december 2026 | https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm | onderzoeksrapport |
+| Poolse 10-jaarsrente | https://tradingeconomics.com/poland/government-bond-yield | aggregator |
 | Skonsolidowane sprawozdanie finansowe GK KPTV SA za 2025 r. (ESEF) | https://relacjeinwestorskie.kinopolska.pl/raporty-okresowe/ | jaarverslag |
 | Sprawozdanie Zarządu z działalności GK KPTV SA w 2025 r. (ESEF) | https://relacjeinwestorskie.kinopolska.pl/raporty-okresowe/ | jaarverslag |
 | Skonsolidowane sprawozdanie finansowe GK KPTV SA za 2023 r. (ESEF) | https://relacjeinwestorskie.kinopolska.pl/wp-content/uploads/sites/3/2024/04/SKONSOLIDOWANE-SPRAWOZDANIE-FINANSOWE-GK-KPTV-SA-ZA-2023-R.zip | jaarverslag |
@@ -936,10 +996,21 @@ In deze matrix is de vordering op SPI International steeds op 80% van nominaal g
 | Datum | Versie | Wijziging |
 |---|---|---|
 | 2026-08-20 | 1.0 | Eerste publicatie |
+| 2026-12-27 | 2.0 | Bijgewerkt tot en met het derde kwartaal van 2026. Koers 16,80 (was 19,05). Fair value basis 33,50 (33,21), kansgewogen 31,20 (31,41). Oordeel KOOP blijft, score 33 (36). Leesblokken, pre-mortem en meetpunten toegevoegd. |
 
 ---
 
 ## Opmerkingen voor Claude Code
+
+**Bij versie 2.0 (27 december 2026)**
+
+- **Het oordeel staat precies op de grens (33).** Lynch ging van 4 naar 2 (2,5% groei in plaats van 5%) en Fisher van 3 naar 2 (uitgaven aan films dalen). Met een strenger oordeel over het bestuur (score 2) wordt het HOLD.
+- **Rekenwijze gewijzigd op twee punten.** Eindwaarde over tien jaar terug in plaats van negen en een half. Risicovrije rente min het kredietrisico van Polen (0,72), gelijk aan PZU.
+- **net_cash per scenario** wijkt af, zie het invoerblok. Het script heeft daar mogelijk drie losse runs voor nodig.
+- De kolom WACC en spread in de tabel "Rendementsindicatoren" gebruikt nog de 12,21% van versie 1.0. Met 11,87% is elke spread 0,3 punt groter.
+- Sectie 2, 4, 6 en 10 zijn inhoudelijk niet gewijzigd.
+
+**Bij versie 1.0 (20 augustus 2026), ongewijzigd**
 
 1. **De cash-poolvordering is de kern van deze analyse.** De post "Pożyczki udzielone" van 153.001 tys. zł (31.12.2025) respectievelijk 174.388 (31.03.2026) is géén kasequivalent en géén gewone lening: het is een cash-poolvordering op de 66%-aandeelhouder SPI International B.V. onder een overeenkomst van 6 december 2022, verdeeld over PLN (WIBOR1M + 0,1%) en EUR (EURIBOR1M + 0,1%), zonder aflossingsdatum en zonder zekerheden. Ik waardeer haar scenario-afhankelijk op 50% / 80% / 100% van nominaal. Dat is een beoordelingskeuze, geen gemeten grootheid, en zij bepaalt ongeveer een derde van de fair value. Wie een andere haircut redelijker vindt, kan de uitkomst rechtstreeks aflezen uit de stresstest in sectie 12.
 

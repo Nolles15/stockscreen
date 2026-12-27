@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+{% block title %}Mijn onderzoek{% endblock %}
+
+{% block content %}
+<style>
+  .page-head  { margin-bottom: 20px; }
+  .page-title { font-size: 24px; font-weight: 800; color: var(--text-1); letter-spacing: -0.4px; }
+  .page-sub   { font-size: 13px; color: var(--text-2); margin-top: 6px; max-width: 680px; line-height: 1.6; }
+
+  .filterbalk { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 16px; }
+  .chip-groep { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 600;
+    background: var(--surface); border: 1px solid var(--border);
+    color: var(--text-2); cursor: pointer;
+  }
+  .chip:hover { border-color: var(--text-3); }
+  .chip-aan { background: var(--text-1); border-color: var(--text-1); color: #fff; }
+  .keuze {
+    padding: 6px 10px; border-radius: 8px; font-size: 13px;
+    background: var(--surface); border: 1px solid var(--border); color: var(--text-1);
+    font-family: var(--font);
+  }
+  .tel { font-size: 13px; color: var(--text-2); margin-left: auto; }
+
+  .oz-kader {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); overflow-x: auto;
+  }
+  .oz-tabel { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .oz-tabel th {
+    text-align: left; padding: 10px 14px; white-space: nowrap;
+    font-size: 11px; font-weight: 600; color: var(--text-2);
+    border-bottom: 1px solid var(--border);
+  }
+  .oz-tabel td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  .oz-tabel tr:last-child td { border-bottom: 0; }
+  .oz-tabel .getal { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .oz-tabel tr.verborgen { display: none; }
+  .oz-naam { font-weight: 700; color: var(--text-1); text-decoration: none; }
+  .oz-naam:hover { text-decoration: underline; text-underline-offset: 2px; }
+  .oz-klein { font-size: 11px; color: var(--text-2); margin-top: 2px; }
+  .oz-stap { text-decoration: none; display: inline-block; white-space: nowrap; }
+  .oz-tabel .oordeel { font-size: 11px; padding: 2px 9px; }
+  .oz-leeg { color: var(--text-3); }
+  .up-pos { color: var(--buy); font-weight: 700; }
+  .up-neg { color: var(--pass); font-weight: 700; }
+
+  @media (max-width: 720px) {
+    .oz-tabel thead { display: none; }
+    .oz-tabel tr { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; padding: 14px; border-bottom: 1px solid var(--border); }
+    .oz-tabel tr:last-child { border-bottom: 0; }
+    .oz-tabel td { padding: 0; border: 0; }
+    .oz-tabel td:first-child { grid-column: 1 / -1; }
+    .oz-tabel .getal { text-align: left; }
+    .oz-tabel td[data-kop]::before { content: attr(data-kop); display: block; font-size: 11px; color: var(--text-2); }
+  }
+</style>
+
+<div style="max-width: 1320px; margin: 0 auto; padding: 32px;">
+  {% include "_onderzoek_kop.html" %}
+
+  <div class="page-head">
+    <h1 class="page-title">Mijn onderzoek</h1>
+    <p class="page-sub">
+      Alle {{ regels|length }} bedrijven die je hebt bekeken, het nieuwste bovenaan.
+      Een <strong>tussencheck</strong> zegt of een bedrijf verder onderzoek waard is.
+      Een <strong>analyse</strong> zegt wat het waard is. Klik op een oordeel om het stuk te lezen.
+    </p>
+  </div>
+
+  <div class="filterbalk">
+    <input id="oz-zoek" class="keuze" type="search" placeholder="Zoek een bedrijf" aria-label="Zoek een bedrijf">
+    <div class="chip-groep" id="oz-chips">
+      <button class="chip chip-aan" data-kies="">Alles</button>
+      <button class="chip" data-kies="analyse">Met analyse</button>
+      <button class="chip" data-kies="KOOP">Koop</button>
+      <button class="chip" data-kies="HOLD">Hold</button>
+      <button class="chip" data-kies="PASS">Pass</button>
+      <button class="chip" data-kies="open">Verdiepen, nog geen analyse</button>
+    </div>
+    <select id="oz-sorteer" class="keuze" aria-label="Sorteren">
+      <option value="datum">Nieuwste eerst</option>
+      <option value="ruimte">Meeste ruimte tot de waarde</option>
+      <option value="score">Hoogste score</option>
+      <option value="naam">Naam A–Z</option>
+    </select>
+    <span id="oz-tel" class="tel"></span>
+  </div>
+
+  <div class="oz-kader">
+    <table class="oz-tabel">
+      <thead>
+        <tr>
+          <th>Bedrijf</th><th>Tussencheck</th><th>Analyse</th>
+          <th class="getal">Score</th><th class="getal">Koers nu</th>
+          <th class="getal">Waarde volgens analyse</th><th class="getal">Ruimte</th>
+        </tr>
+      </thead>
+      <tbody id="oz-rijen">
+        {% for r in regels %}
+        <tr class="oz-rij" data-naam="{{ r.naam|lower }}" data-zoek="{{ (r.naam ~ ' ' ~ r.ticker)|lower }}"
+            data-datum="{{ r.datum or '' }}" data-analyse="{{ r.analyse or '' }}" data-check="{{ r.tussencheck or '' }}"
+            data-score="{{ r.score if r.score is not none else -1 }}"
+            data-ruimte="{{ r.ruimte if r.ruimte is not none else -9999 }}">
+          <td>
+            <a class="oz-naam" href="{{ r.link_an or r.link_tc }}">{{ r.naam }}</a>
+            <div class="oz-klein">{{ r.symbolen[0] if r.symbolen else r.ticker }}{% if r.sector %} · {{ r.sector }}{% endif %}</div>
+          </td>
+          <td data-kop="Tussencheck">
+            {% if r.link_tc %}
+            <a class="oz-stap" href="{{ r.link_tc }}"><span class="oordeel oordeel-{{ r.tussencheck or 'neutraal' }}">{{ (r.tussencheck or 'lezen')|capitalize }}</span>
+            <div class="oz-klein">{{ r.tc_datum|datum_nl }}</div></a>
+            {% else %}<span class="oz-leeg">niet gedaan</span>{% endif %}
+          </td>
+          <td data-kop="Analyse">
+            {% if r.link_an %}
+            <a class="oz-stap" href="{{ r.link_an }}"><span class="oordeel oordeel-{{ r.analyse or 'neutraal' }}">{{ (r.analyse or 'lezen')|capitalize }}</span>
+            <div class="oz-klein">{{ r.an_datum|datum_nl }}{% if r.kort %} · kort{% endif %}</div></a>
+            {% else %}<span class="oz-leeg">nog niet</span>{% endif %}
+          </td>
+          <td class="getal" data-kop="Score">{% if r.score is not none %}{{ r.score }} van 45{% else %}<span class="oz-leeg">—</span>{% endif %}</td>
+          <td class="getal" data-kop="Koers nu">
+            {% if r.koers %}{{ r.koers_valuta }} {{ r.koers|bedrag }}{% if r.koers_oud %}<div class="oz-klein">uit het onderzoek</div>{% endif %}
+            {% else %}<span class="oz-leeg">—</span>{% endif %}
+          </td>
+          <td class="getal" data-kop="Waarde volgens analyse">{% if r.waarde %}{{ r.an_valuta }} {{ r.waarde|bedrag }}{% else %}<span class="oz-leeg">—</span>{% endif %}</td>
+          <td class="getal" data-kop="Ruimte">{% if r.ruimte is not none %}<span class="{{ 'up-pos' if r.ruimte >= 0 else 'up-neg' }}">{{ r.ruimte|pct }}</span>{% else %}<span class="oz-leeg">—</span>{% endif %}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+(function () {
+  const lijst = document.getElementById('oz-rijen');
+  const rijen = [...lijst.querySelectorAll('.oz-rij')];
+  const zoek = document.getElementById('oz-zoek');
+  const sorteer = document.getElementById('oz-sorteer');
+  let kies = '';
+
+  const past = {
+    '':      () => true,
+    analyse: (d) => d.analyse !== '',
+    open:    (d) => d.check === 'VERDIEPEN' && d.analyse === '',
+  };
+  const volgorde = {
+    datum:  (a, b) => b.dataset.datum.localeCompare(a.dataset.datum),
+    ruimte: (a, b) => parseFloat(b.dataset.ruimte) - parseFloat(a.dataset.ruimte),
+    score:  (a, b) => parseFloat(b.dataset.score) - parseFloat(a.dataset.score),
+    naam:   (a, b) => a.dataset.naam.localeCompare(b.dataset.naam),
+  };
+
+  function toepassen() {
+    const tekst = zoek.value.trim().toLowerCase();
+    const toets = past[kies] || ((d) => d.analyse === kies);
+    let n = 0;
+    for (const r of rijen) {
+      const zichtbaar = toets(r.dataset) && r.dataset.zoek.includes(tekst);
+      r.classList.toggle('verborgen', !zichtbaar);
+      if (zichtbaar) n++;
+    }
+    [...rijen].sort(volgorde[sorteer.value]).forEach((r) => lijst.appendChild(r));
+    document.getElementById('oz-tel').textContent =
+      n === rijen.length ? `${n} bedrijven` : `${n} van ${rijen.length} bedrijven`;
+  }
+
+  document.getElementById('oz-chips').addEventListener('click', (e) => {
+    const knop = e.target.closest('.chip');
+    if (!knop) return;
+    kies = knop.dataset.kies;
+    document.querySelectorAll('#oz-chips .chip').forEach((c) => c.classList.toggle('chip-aan', c === knop));
+    toepassen();
+  });
+  zoek.addEventListener('input', toepassen);
+  sorteer.addEventListener('change', toepassen);
+  toepassen();
+})();
+</script>
+{% endblock %}

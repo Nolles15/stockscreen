@@ -81,20 +81,40 @@ def verzamel() -> list[dict]:
                 os.path.join(analyses_mod.TUSSENCHECKS_DIR, check["bestand_ticker"] + ".md")
             ),
             "analyse": None, "an_datum": None, "score": None, "an_upside": None,
+            "link_tc": f"/tussenchecks/{check['ticker']}", "link_an": None,
+            "symbolen": [sleutel],
         }
 
-    for analyse in analyses_mod.get_all_summaries():
-        sleutel = analyse["ticker"].upper()
+    analyses = analyses_mod.get_all_summaries()
+    # Zelfde bedrijf, andere schrijfwijze: tussencheck ALFA.L, analyse ALFA.
+    # Zonder deze koppeling staat het bedrijf er twee keer en telt een
+    # voorspelling niet mee in de kalibratie.
+    check_bij = {}
+    for sleutel in per_ticker:
+        a = analyses_mod.analyse_bij_check(sleutel, analyses)
+        if a:
+            check_bij[a["ticker"]] = sleutel
+
+    for analyse in analyses:
+        sleutel = check_bij.get(analyse["ticker"], analyse["ticker"].upper())
         regel = per_ticker.setdefault(sleutel, {
             "ticker": sleutel, "naam": analyse["naam"],
             "tussencheck": None, "tc_datum": None, "tc_koers": None,
-            "tc_valuta": None, "voorspelling": None,
+            "tc_valuta": None, "voorspelling": None, "link_tc": None, "symbolen": [],
         })
         regel.update({
             "analyse": analyse["oordeel"],
             "an_datum": analyse["peildatum"],
             "score": analyse["score"],
             "an_upside": analyse["upside"],
+            "link_an": f"/analyses/{analyse['ticker']}",
+            "kort": analyse["kort"],
+            "sector": analyse["sector"],
+            "waarde": analyse["fair_value_getal"],
+            "an_koers": analyse["koers_getal"],
+            "an_valuta": analyse["valuta"],
+            "symbolen": (oordelen_mod._yahoo_symbolen(analyse.get("yahoo_symbol"))
+                         + regel["symbolen"]),
         })
 
     return sorted(per_ticker.values(),
@@ -166,6 +186,7 @@ def met_koersen(regels: list[dict], dashboard_rijen: list[dict]) -> None:
         return
     oordelen_mod.verrijk(rijen)
 
+    per_symbool = {(rij.get("ticker") or "").upper(): rij for rij in rijen}
     per_link = {}
     for rij in rijen:
         oordeel = rij.get("oordeel")
@@ -175,8 +196,11 @@ def met_koersen(regels: list[dict], dashboard_rijen: list[dict]) -> None:
             per_link.setdefault(oordeel["link"], rij)
 
     for regel in regels:
-        rij = (per_link.get(f"/tussenchecks/{regel['ticker']}")
-               or per_link.get(f"/analyses/{regel['ticker']}"))
+        # Het symbool uit het rapport zelf gaat voor; de link vangt de oudere
+        # tussenchecks op, die alleen een kale ticker noemen.
+        rij = (next((per_symbool[s] for s in regel["symbolen"] if s in per_symbool), None)
+               or per_link.get(regel.get("link_an"))
+               or per_link.get(regel.get("link_tc")))
         if not rij:
             continue
         regel["nu_ticker"] = rij["ticker"]
@@ -186,6 +210,30 @@ def met_koersen(regels: list[dict], dashboard_rijen: list[dict]) -> None:
         if (toen and rij.get("price")
                 and regel.get("tc_valuta") == (rij.get("currency") or "").upper()):
             regel["rendement"] = round((rij["price"] - toen) / toen * 100, 1)
+
+
+def overzicht(dashboard_rijen: list[dict]) -> list[dict]:
+    """Alles wat er onderzocht is, één regel per bedrijf, nieuwste eerst.
+
+    `ruimte` is de waarde uit de analyse tegenover de koers van nu. Alleen
+    berekend als beide in dezelfde valuta staan; staat het aandeel niet in de
+    screener, dan geldt de koers uit het onderzoek zelf (`koers_oud`).
+    """
+    regels = verzamel()
+    met_koersen(regels, dashboard_rijen)
+    for r in regels:
+        r["datum"] = max(r["tc_datum"] or "", r["an_datum"] or "") or None
+        r["valuta"] = r.get("an_valuta") or r.get("tc_valuta") or r.get("nu_valuta")
+        r["koers_oud"] = not r.get("nu_koers")
+        if r["koers_oud"]:
+            r["koers"] = r.get("an_koers") or r.get("tc_koers")
+            r["koers_valuta"] = r["valuta"]
+        else:
+            r["koers"], r["koers_valuta"] = r["nu_koers"], (r.get("nu_valuta") or "").upper()
+        r["ruimte"] = None
+        if r.get("waarde") and r["koers"] and r["koers_valuta"] == r.get("an_valuta"):
+            r["ruimte"] = round((r["waarde"] / r["koers"] - 1) * 100, 1)
+    return sorted(regels, key=lambda r: (r["datum"] or "", r["naam"].lower()), reverse=True)
 
 
 def rendement_per_groep(regels: list[dict]) -> dict:
