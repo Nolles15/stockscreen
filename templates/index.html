@@ -621,6 +621,20 @@ function wachtrijPct(waarde, decimalen) {
   return waarde === null || waarde === undefined ? '—' : waarde.toFixed(decimalen) + '%';
 }
 
+// De koers langs vier ankers, als ruimte in procenten: +12% = dat anker ligt 12%
+// boven de koers. Een eigen regel onder het bedrijf in spoor 2, zodat je zelf ziet
+// waarom iets 'duur' heet; als kolom viel hij op een laptop buiten beeld.
+function wachtrijAnkers(a) {
+  const deel = (naam, v) => {
+    const leeg = v === null || v === undefined;
+    const kleur = leeg ? 'var(--text-3)' : v < 0 ? 'var(--pass)' : 'var(--buy)';
+    const getal = leeg ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v) + '%';
+    return `<span class="whitespace-nowrap" style="color:var(--text-2)">${naam} <span style="color:${kleur}">${getal}</span></span>`;
+  };
+  const x = a || {};
+  return `<div class="flex flex-wrap gap-x-4 text-xs"><span style="color:var(--text-2)">Ruimte tot anker:</span>${deel('model', x.model)}${deel('eigen K/W', x.eigen_kw)}${deel('eigen EV/EBITDA', x.eigen_ev)}${deel('analisten', x.analisten)}</div>`;
+}
+
 function wachtrijRij(r, spoor) {
   const vast = getPins().includes(r.ticker);
   const heeft = _bezit.has(r.ticker);
@@ -629,7 +643,8 @@ function wachtrijRij(r, spoor) {
   const merkStijl = 'style="color:var(--hold); border:1px solid var(--hold-border); border-radius:4px; '
     + 'padding:0 5px; font-size:10px; text-transform:uppercase; letter-spacing:.4px"';
   const krimp = (r.wachtrij_krimper ? ` <span ${merkStijl}>omzet krimpt</span>` : '')
-    + (r.wachtrij_moat_rood ? ` <span ${merkStijl}>moat rood</span>` : '');
+    + (r.wachtrij_moat_rood ? ` <span ${merkStijl}>moat rood</span>` : '')
+    + (r.wachtrij_duur ? ` <span ${merkStijl}>duur</span>` : '');
   const moatKleuren = { groen: 'var(--buy)', geel: 'var(--hold)', rood: 'var(--pass)' };
   const moatTekst = r.moat_niveau && r.moat_niveau !== 'grijs' ? r.moat_niveau : '—';
   const moatCel = `<td class="px-3 py-2 text-right text-xs" style="color:${moatKleuren[r.moat_niveau] || 'var(--text-3)'}">${moatTekst}</td>`;
@@ -653,7 +668,8 @@ function wachtrijRij(r, spoor) {
   return `<tr style="border-top:1px solid var(--border)">${begin}
     <td class="px-3 py-2 text-right" style="color:var(--text-1)">${groei}</td>
     <td class="px-3 py-2 text-right" style="color:var(--text-1)">${wachtrijPct(r.implied_growth, 1)}</td>
-    <td class="px-3 py-2 text-right font-medium" style="color:var(--buy)">${marge}</td></tr>`;
+    <td class="px-3 py-2 text-right font-medium whitespace-nowrap" style="color:var(--buy)">${marge}</td></tr>
+    <tr><td colspan="2"></td><td colspan="7" class="px-3 pb-2">${wachtrijAnkers(r.prijsankers)}</td></tr>`;
 }
 
 function wachtrijSpoor(spoor, regels) {
@@ -663,7 +679,9 @@ function wachtrijSpoor(spoor, regels) {
       + 'op de bestaande rangorde. Krimpende omzet of een rood moat-profiel staat onderaan: goedkoop met een reden.'
     : `Kwaliteit vanaf ${regels.compounder_min_kwaliteit}, de omzet groeit, en de koers prijst minder groei in dan het bedrijf `
       + 'de afgelopen drie jaar liet zien. Een rood moat-profiel valt af, groen staat boven geel. '
-      + 'De modelwaarde telt hier niet mee: die vindt deze bedrijven per constructie te duur.';
+      + 'De modelwaarde alleen beslist hier niets: die vindt deze bedrijven per constructie te duur. '
+      + `Pas als ook de eigen historie (K/W en EV/EBITDA, elk minstens ${regels.duur_marge}% onder de koers) dat zegt, `
+      + 'heet een aandeel duur en zakt het naar onderen. De laatste jaarwinst groeit daarbij mee tot vandaag. Het koersdoel van analisten staat erbij, maar telt niet mee.';
   const koppen = goedkoop
     ? ['Kwaliteit', 'Moat', 'Korting', 'Omzetgroei']
     : ['Kwaliteit', 'Moat', 'Omzetgroei', 'Ingeprijsd', 'Marge'];
@@ -676,6 +694,11 @@ function wachtrijSpoor(spoor, regels) {
     : `${spoor.kandidaten} kandidaten.`;
   const krimp = spoor.krimpers
     ? ` Daarnaast ${spoor.krimpers} met krimpende omzet of een rode moat, waarvan de eerste ${Math.min(spoor.krimpers, regels.krimpers_onderaan)} onderaan.`
+    : '';
+  const duurGetoond = spoor.rijen.filter(r => r.wachtrij_duur).length;
+  const duur = spoor.duur
+    ? ` Daarnaast ${spoor.duur} die duur ${spoor.duur === 1 ? 'is' : 'zijn'} tegen het model én de eigen historie`
+      + (duurGetoond ? `, waarvan ${duurGetoond} onderaan.` : '.')
     : '';
   return `<section class="rounded-lg overflow-x-auto" style="border:1px solid var(--border)">
     <div class="px-4 pt-3 pb-2">
@@ -690,7 +713,7 @@ function wachtrijSpoor(spoor, regels) {
       </tr></thead>
       <tbody>${rijen}</tbody>
     </table>
-    <p class="px-4 py-2 text-xs" style="color:var(--text-2)">${meer}${krimp}</p>
+    <p class="px-4 py-2 text-xs" style="color:var(--text-2)">${meer}${krimp}${duur}</p>
   </section>`;
 }
 
@@ -727,7 +750,8 @@ async function renderWachtrij() {
         Niet getoond: ${t.al_onderzocht} bedrijven met een tussencheck of analyse van minder dan een jaar oud,
         ${t.tweede_noteringen === 1 ? '1 tweede notering' : t.tweede_noteringen + ' tweede noteringen'}, en alle banken en verzekeraars (de kwaliteitsscore meet daar niets).
         Gekozen uit ${t.beoordeelbaar} beoordeelbare aandelen${filter}. Peildatum ${d.peildatum}.
-        ${t.beoordeelbaar && t.zonder_moat === t.beoordeelbaar ? '<br>Het moat-profiel is nog niet berekend en weegt nog niet mee; dat gebeurt bij de eerstvolgende herberekening.' : ''}</p>`;
+        ${t.beoordeelbaar && t.zonder_moat === t.beoordeelbaar ? '<br>Het moat-profiel is nog niet berekend en weegt nog niet mee; dat gebeurt bij de eerstvolgende herberekening.' : ''}
+        ${t.beoordeelbaar && t.zonder_ankers === t.beoordeelbaar ? '<br>De ankers uit de eigen historie zijn nog niet berekend, dus nog niets heet duur; dat gebeurt bij de eerstvolgende herberekening.' : ''}</p>`;
 }
 
 // ---- Weergave "Ik bezit" ---------------------------------------------------
